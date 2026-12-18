@@ -1,6 +1,6 @@
 # Inputs and attribution
 
-The [numeric table](../textual/scores.csv.gz) and [27 source hashes](../textual/source_hashes.csv) come from Matthew Scott Gibson, [Inside the Logos Invariant](https://doi.org/10.5281/zenodo.25332741), via [Zero Drift Information Audit](https://github.com/ultranetcommand-neo/zero-drift-information-audit/tree/eb6f5d7318d42f02b51bb14db230cea76e7d878e). See [format and attribution](../textual/README.md).
+The [numeric table](../textual/scores.csv.gz) and [27 source hashes](../textual/source_hashes.csv) come from Matthew Scott Gibson, [Inside the Logos Invariant](https://doi.org/10.5281/zenodo.25332606), via [Zero Drift Information Audit](https://github.com/ultranetcommand-neo/zero-drift-information-audit/tree/eb6f5d7318d42f02b51bb14db230cea76e7d878e). See [format and attribution](../textual/README.md).
 
 The printed Greek words are from Michael W. Holmes, ed., The Greek New Testament, SBL Edition, © 2010 Society of Biblical Literature and Logos Bible Software. The [pinned MorphGNT edition](https://github.com/morphgnt/sblgnt/tree/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d), edited by James K. Tauber, supplies word segmentation and lemmas. The marker extract stores only six-digit book/chapter/verse keys and distinct selected lemmas in sorted order. See [extraction code](../controls/markers.py). MorphGNT analyses retain their [CC BY-SA terms](https://creativecommons.org/licenses/by-sa/3.0/).
 

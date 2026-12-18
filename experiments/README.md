@@ -15,7 +15,7 @@ Reproduction and discovery are separate questions. Every entry below is explorat
 
 ## Discovery history and negative checks
 
-The [checksum paper](https://doi.org/10.5281/zenodo.24849764) discusses prior work on the Genesis–John pair and its orthographic basis. The [research supplement](https://doi.org/10.5281/zenodo.25332741) reports the individual 1 Peter matches. The chapter intersection and the moving-target check came later.
+The [checksum paper](https://doi.org/10.5281/zenodo.24849764) discusses prior work on the Genesis–John pair and its orthographic basis. The [research supplement](https://doi.org/10.5281/zenodo.25332606) reports the individual 1 Peter matches. The chapter intersection and the moving-target check came later.
 
 Matthew 16:18 was already an endpoint in the ordered chain scan when examined separately. The 2,701 prefix and earlier verse targets did not recur there. Peter (755) and rock (496 or 486) neither match nor differ by ten. The perfect-number criterion was added after seeing the word score. Of 7,927 verses, 51 are triangular and 47 contain a perfect-number word with iota. The comparison omitting iota gives 61 and 55 respectively. A perfect number equals the sum of its positive proper divisors. The program derives all such values up to the largest observed word score.
 

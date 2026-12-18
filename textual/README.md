@@ -1,6 +1,6 @@
 # The chapter test in 1 Peter 2
 
-Matthew Scott Gibson’s *Inside the Logos Invariant*, [p. 11](https://doi.org/10.5281/zenodo.25332741), reports the two individual matches. Here we ask which chapters contain both of them. The search covers 137,554 printed word tokens in 7,927 verses, 260 chapters and 27 books of the SBL Greek New Testament as segmented by MorphGNT.
+Matthew Scott Gibson’s *Inside the Logos Invariant*, [p. 11](https://doi.org/10.5281/zenodo.25332606), reports the two individual matches. Here we ask which chapters contain both of them. The search covers 137,554 printed word tokens in 7,927 verses, 260 chapters and 27 books of the SBL Greek New Testament as segmented by MorphGNT.
 
 ## An exact question
 
@@ -45,7 +45,7 @@ The script checks [all 27 SHA-256 digests](source_hashes.csv). It uses field 5, 
 
 ## Provenance and terms
 
-- `scores.csv.gz` is a losslessly compressed copy of `results/scores.csv` from Matthew Scott Gibson's *Inside the Logos Invariant* research supplement, v1.0 (2026), [10.5281/zenodo.25332741](https://doi.org/10.5281/zenodo.25332741). Its columns are a six-digit book/chapter/verse key, a book label, two ordered lists of word scores and the letter count with iota counted. The source hashes also come from the supplement. The uncompressed CSV has SHA-256 `4e819995725ee2399a38a72e5bc922f1eb632f3b2e0da5ba904cc65d1b6b7add`.
+- `scores.csv.gz` is a losslessly compressed copy of `results/scores.csv` from Matthew Scott Gibson's *Inside the Logos Invariant* research supplement, v1.0 (2026), [10.5281/zenodo.25332606](https://doi.org/10.5281/zenodo.25332606). Its columns are a six-digit book/chapter/verse key, a book label, two ordered lists of word scores and the letter count with iota counted. The source hashes also come from the supplement. The uncompressed CSV has SHA-256 `4e819995725ee2399a38a72e5bc922f1eb632f3b2e0da5ba904cc65d1b6b7add`.
 - The original scores, documentation and new numerical analysis are [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The new analysis groups by chapter, intersects two hit sets and changes the boundary and iota rules for comparison. The Python script is Apache-2.0.
 - Michael W. Holmes, ed., *The Greek New Testament: SBL Edition*, © 2010 Society of Biblical Literature and Logos Bible Software, [CC BY 4.0](https://github.com/Faithlife/SBLGNT). Printed words were normalized and converted to scores. James K. Tauber, ed., [MorphGNT: SBLGNT Edition](https://github.com/morphgnt/sblgnt), supplies the segmentation. The revision above pins the exact files. The separate datasets directory contains a sparse keyword extract.
 

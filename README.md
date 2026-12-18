@@ -2,11 +2,13 @@
 
 **What if the Word left His signature in the words?**
 
+[![Genesis and John form a 112-row triangle, with comparisons to Psalms 111–112 and Colossians 1:17](figures/Logos_Geometry.png)](figures/Logos_Geometry.png)
+
 Matthew Scott Gibson · Crimson University
 
 This project investigates relationships between the language of Scripture, number, geometry and mechanical rigidity. The theological question motivates the search. The repository gives readers the inputs, code and comparison tests to judge each result themselves.
 
-[Eight experiments](experiments/README.md) · [Statistical methods](methodology/analysis.md) · [Data sources](datasets/README.md) · [Research paper](https://doi.org/10.5281/zenodo.24849764)
+[Eight experiments](experiments/README.md) · [Statistical methods](methodology/analysis.md) · [Data sources](datasets/README.md) · [Inside the Logos Invariant — T112](https://doi.org/10.5281/zenodo.25332606) · [The Logos Invariant Checksum](https://doi.org/10.5281/zenodo.24849764)
 
 ## One equality, two spellings
 
@@ -19,11 +21,31 @@ The Hebrew value of Genesis 1:1 is 2,701. Add the Greek value of John 1:1 and co
 
 Both Greek verses lose ten. Their equality survives. Only the first total produces the 112-row triangle. [Inspect the two chapter tests](experiments/README.md).
 
+The first four words of 1 Peter 2:3 total 2,701. The complete verse in the comparison above comes later in the same chapter, at 2:22.
+
+![Greek word values in 1 Peter 2:3 with a 2,701 prefix and an 870 remainder](figures/10_peter.png)
+
+## From 73 rows to 112
+
+Genesis fills four triangles of 666 points each plus the middle row of 37. The inverted triangle is the patch removed in the rigidity experiment.
+
+![Three corner triangles, one inverted triangle and a row of 37 points](figures/02_genesis.png)
+
+John adds 39 rows. Their middle row is 93. The centroid of the full triangle lies on row 75, and the halfway point by dot count in the added section falls on row 95.
+
+<img src="figures/T112_Three_Centers.png" width="540" alt="Three measures of center marked on the 112-row triangle">
+
 ## Which joint stops the rocking?
 
 Remove the central 666 joints from a 73-row triangular framework, fix the bottom row and allow the pins to turn. The upper patch can rock. Of 666 possible single restorations, either upper corner independently braces the structure. The [proof](geometry/README.md) explains why the mechanism also works at other odd sizes.
 
 <img src="figures/Cornerstones.png" width="660" alt="Row 38 positions 2 and 37 each connect the upper triangle to one fixed support.">
+
+## How often did shuffling reproduce the count?
+
+The T112 study found 112 contiguous groups of words totaling 6,328 within verses. Shuffling words within each verse produced exactly 112 groups in 40 of 2,048 trials. Another 209 trials produced more. This comparison tests the count of groups, separate from the chapter and rigidity tests.
+
+![Distribution of group counts over 2,048 shuffles with 112 highlighted](figures/12_shuffles.png)
 
 ## Reproduce the results
 
