@@ -1,0 +1,57 @@
+"""Recompute the published tables. Requires Python 3.11+."""
+import argparse
+import hashlib
+import json
+import os
+from pathlib import Path
+import shutil
+import subprocess
+import sys
+import tempfile
+
+from controls.markers import markers
+from experiments.audit import compute
+from textual.verify import verify as verify_text
+
+ROOT = Path(__file__).resolve().parent
+
+
+def run(script, directory):
+    return subprocess.check_output([sys.executable, '-X', 'utf8', '-B', ROOT/script],
+                                   cwd=directory, text=True, encoding='utf8')
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--source', type=Path, help='Pinned MorphGNT checkout')
+    args = parser.parse_args()
+    source = args.source.resolve() if args.source else None
+    os.chdir(ROOT)
+    for line in Path('SHA256SUMS').read_text().splitlines():
+        digest, path = line.split('  ', 1)
+        if hashlib.sha256(Path(path).read_bytes()).hexdigest() != digest:
+            raise ValueError('Digest mismatch: '+path)
+    verify_text(source)
+    if source and markers(source) != Path('datasets/markers.txt').read_text(encoding='utf8'):
+        raise ValueError('Marker extraction differs')
+    print('PASS Greek scores and chapter controls' + (' including 27 sources and markers' if source else ''))
+    result = json.loads(json.dumps(compute()))
+    if result != json.loads(Path('results/audit.json').read_text(encoding='utf8')):
+        raise ValueError('Text or geometry totals differ')
+    print('PASS Hebrew samples, iota comparison and Matthew controls')
+    print(run('geometry/verify.py', ROOT).strip())
+    with tempfile.TemporaryDirectory() as tmp:
+        tmp = Path(tmp)
+        for path in ('textual','datasets'):
+            shutil.copytree(path,tmp/path)
+        for script in ('compare','odds','check'):
+            output = run('controls/'+script+'.py',tmp)
+            (tmp/(script+'.txt')).write_text(output,encoding='utf8')
+        for path in ('chains_counted.csv','chains_omitted.csv','check.txt','compare.txt'):
+            if (tmp/path).read_text(encoding='utf8') != (ROOT/'results'/path).read_text(encoding='utf8'):
+                raise ValueError('Changed output: '+path)
+    print('PASS chains, placement controls and exact model comparisons')
+
+
+if __name__ == '__main__':
+    main()

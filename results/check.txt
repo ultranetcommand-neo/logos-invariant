@@ -1,0 +1,14 @@
+counted general 3 null P(K>=k) 0.029106576559170566 BF 6.955844858175973 posterior 0.8743062468127025
+counted exclude_discovery_books 0 null P(K>=k) 1.0 BF 0.28207554490439735 posterior 0.2200147612404785
+counted exact 3 null P(K>=k) 2.8094411463732605e-05 BF 108.62903070589444 posterior 0.990878328545267
+counted chapter 3 null P(K>=k) 0.28593190520893347 BF 0.9896829506052316 posterior 0.4974073634717456
+counted no_cohesion 2 null P(K>=k) 0.13438896704786127 BF 1.90121504740528 posterior 0.6553168297902093
+counted no_creation 2 null P(K>=k) 0.07709480311805174 BF 3.8394150593926097 posterior 0.7933634565898323
+counted no_corner 2 null P(K>=k) 0.030840758834307713 BF 7.321531434874966 posterior 0.8798298116367056
+omitted general 0 null P(K>=k) 1.0 BF 0.2859273115204265 posterior 0.22235106833710377
+omitted exclude_discovery_books 0 null P(K>=k) 1.0 BF 0.2884907930108889 posterior 0.22389821842401858
+omitted exact 0 null P(K>=k) 1.0 BF 1.0 posterior 0.5
+omitted chapter 0 null P(K>=k) 1.0 BF 0.19444791921527776 posterior 0.16279313320167627
+omitted no_cohesion 0 null P(K>=k) 1.0 BF 0.2939164704980134 posterior 0.22715258457517612
+omitted no_creation 0 null P(K>=k) 1.0 BF 0.5548525006541575 posterior 0.3568521775671454
+omitted no_corner 0 null P(K>=k) 1.0 BF 0.38498993896362954 posterior 0.2779730943401023

@@ -1,0 +1,105 @@
+Corner verses ['Mt 21:42', 'Mk 12:10', 'Lk 20:17', 'Ac 4:11', 'Eph 2:20', '1Pe 2:6', '1Pe 2:7']
+
+ counted
+2701 []
+3627 ['Jn 1:1']
+6328 ['Mt 27:34', '1Pe 2:22']
+6666 ['1Co 1:5', 'Col 1:17', '1Ti 3:10']
+Chapter intersection ['1Pe 2']
+corner chapters, A, B, both 6 2 1 1
+stone chapters, A, B, both 35 4 2 1
+building chapters, A, B, both 64 5 2 1
+Any triangular verse 51
+Completers [('Mt 4:11', 6210, 133), ('Mt 11:25', 18414, 205), ('Mt 12:3', 6479, 135), ('Mt 18:13', 8775, 151), ('Mk 1:15', 9389, 155), ('Mk 6:15', 7739, 144), ('Mk 15:18', 5814, 130), ('Mk 16:2', 8177, 147), ('Lk 1:60', 5174, 125), ('Lk 2:29', 5427, 127), ('Lk 2:33', 6344, 134), ('Lk 3:13', 5174, 125), ('Lk 8:24', 14319, 184), ('Lk 10:5', 6890, 138), ('Lk 10:35', 14135, 183), ('Jn 1:1', 3627, 112), ('Jn 1:25', 10665, 163), ('Jn 5:8', 5427, 127), ('Jn 5:39', 9860, 158), ('Jn 6:39', 12177, 172), ('Jn 8:24', 10502, 162), ('Jn 12:24', 9234, 154), ('Ac 4:32', 15254, 189), ('Ac 5:5', 12005, 171), ('Ac 5:32', 12524, 174), ('Ac 6:11', 8775, 151), ('Ac 18:20', 7452, 142), ('Ac 20:7', 14504, 185), ('Ac 20:15', 9545, 156), ('Ro 8:23', 16214, 194), ('Ro 10:14', 16409, 195), ('Ro 11:35', 5814, 130), ('1Co 15:40', 9545, 156), ('2Co 5:11', 14135, 183), ('2Co 7:5', 10019, 159), ('Php 1:29', 10829, 164), ('1Ti 3:2', 7739, 144), ('Heb 4:9', 4925, 123), ('Heb 11:37', 10179, 160), ('Jas 1:15', 5814, 130), ('1Jn 1:7', 18414, 205), ('Re 3:9', 24794, 234), ('Re 19:10', 25979, 239), ('Re 20:12', 20519, 215)]
+Repdigits [('Lk 20:37', 8888), ('Jn 4:49', 4444), ('Jn 6:41', 7777), ('1Co 1:5', 6666), ('Php 2:16', 8888), ('Col 1:17', 6666), ('1Ti 3:10', 6666)]
+Excluded 0 verses. Test, hits, size, others hits, others size, expected hits from matched others
+creation 0 35 44 7892 0.327 unmatched 0
+beginning+word 1 8 43 7919 0.041 unmatched 0
+combined 1 43 43 7884 0.367 unmatched 0
+cohesion 1 36 6 7891 0.024 unmatched 0
+stone 0 54 44 7873 0.511 unmatched 0
+building 0 111 44 7816 0.787 unmatched 0
+Excluded 27 verses. Test, hits, size, others hits, others size, expected hits from matched others
+creation 0 34 43 7866 0.324 unmatched 0
+beginning+word 0 7 43 7893 0.032 unmatched 0
+combined 0 41 43 7859 0.357 unmatched 0
+cohesion 0 35 6 7865 0.022 unmatched 0
+stone 0 49 43 7851 0.473 unmatched 0
+building 0 106 43 7794 0.749 unmatched 0
+general chapter matches 184 distinct chapters 48 corner chapters [('Mk 12', 55, 146), ('Mk 12', 101, 146), ('Mk 12', 105, 146), ('1Pe 2', 5, 112), ('1Pe 2', 31, 112), ('1Pe 2', 73, 112), ('1Pe 2', 91, 112), ('1Pe 2', 99, 112)]
+Uniform overlap benchmark 0.13391743391743394
+B strata [('Mt 27:34', 947, 89), ('1Pe 2:22', 515, 49)]
+A hits [('Mt 25:17', 1), ('Mk 4:34', 4), ('Lk 2:18', 5), ('Lk 3:12', 8), ('Lk 6:22', 4), ('Lk 10:16', 3), ('Lk 19:19', 6), ('Lk 20:36', 8), ('Ac 21:23', 6), ('Ro 7:12', 9), ('Ro 8:26', 1), ('1Co 11:25', 1), ('2Co 11:5', 5), ('1Ti 2:9', 1), ('1Ti 5:25', 1), ('Heb 7:4', 4), ('1Pe 2:3', 4), ('Re 8:7', 6)]
+section and length any [(89, 947), (49, 515)] 0.18018474282609365
+section and length corner chapter [(9, 947), (3, 515)] 0.015273577264945049
+section and length in sequence [(0, 947), (3, 515)] 0.005825242718446644
+book and length any [(11, 276), (3, 14)] 0.24560041407867494
+book and length corner chapter [(0, 276), (3, 14)] 0.2142857142857143
+book and length in sequence [(0, 276), (3, 14)] 0.2142857142857143
+section and word count any [(28, 231), (16, 142)] 0.22023047375160043
+section and word count corner chapter [(3, 231), (3, 142)] 0.033839400036583145
+section and word count in sequence [(0, 231), (3, 142)] 0.021126760563380254
+Mt 21:42 whole 16469 prefix 2701? False
+Mk 12:10 whole 8953 prefix 2701? False
+Lk 20:17 whole 10646 prefix 2701? False
+Ac 4:11 whole 9825 prefix 2701? False
+Eph 2:20 whole 13514 prefix 2701? False
+1Pe 2:6 whole 11910 prefix 2701? False
+1Pe 2:7 whole 10352 prefix 2701? False
+Mt 21 prefixes [] whole triangular []
+Mk 12 prefixes [] whole triangular [('Mk 12:41', 146)]
+Lk 20 prefixes [('Lk 20:36', 8)] whole triangular []
+Ac 4 prefixes [] whole triangular []
+Eph 2 prefixes [] whole triangular []
+1Pe 2 prefixes [('1Pe 2:3', 4)] whole triangular [('1Pe 2:22', 112)]
+Jn 1:1 length controls [(1, 719), (1, 166)]
+Col 1:17 length controls [(2, 515), (1, 20)]
+cohesion terms [('Mt 4:24', 18777), ('Lk 4:38', 15399), ('Lk 8:37', 18088), ('Lk 8:45', 12037), ('Lk 9:32', 14691), ('Lk 12:50', 7618), ('Lk 19:43', 10086), ('Lk 22:63', 5775), ('Ac 7:57', 9629), ('Ac 8:23', 4390), ('Ac 9:22', 15092), ('Ac 16:10', 9711), ('Ac 18:5', 14002), ('Ac 19:33', 13315), ('Ac 28:8', 16553), ('Ro 3:5', 9927), ('Ro 5:8', 12081), ('Ro 16:1', 7757), ('1Co 2:16', 8295), ('2Co 3:1', 12440), ('2Co 4:2', 20948), ('2Co 5:12', 16450), ('2Co 5:14', 9792), ('2Co 6:4', 10310), ('2Co 7:11', 15675), ('2Co 10:12', 19785), ('2Co 10:18', 7350), ('2Co 12:11', 14734), ('Eph 4:3', 8631), ('Eph 4:16', 17353), ('Php 1:23', 11507), ('Col 1:17', 6666), ('Col 2:2', 16887), ('Col 2:19', 14473), ('Col 3:14', 5906), ('2Pe 3:5', 12458)]
+logos [('Lk 1:2', 6462), ('Lk 20:20', 16107), ('Jn 1:1', 3627), ('Php 4:15', 12804), ('Heb 6:1', 14331), ('1Jn 1:1', 11673), ('1Jn 2:7', 8973), ('1Jn 2:14', 16609)]
+all ordered linked triples 57 chapters 23 increments 49
+case 5 112 1Pe 2:3 1Pe 2:22 Jn 16:10 corner inside True
+case 73 112 1Pe 2:3 1Pe 2:22 Jn 1:1 corner inside True
+case 99 112 1Pe 2:1 1Pe 2:22 Mt 24:25 corner inside True
+fixed 73 ordered linked triples 1 chapters 1 increments 1
+case 73 112 1Pe 2:3 1Pe 2:22 Jn 1:1 corner inside True
+all ordered spans including a corner [('1Pe 2:3', '1Pe 2:22', 'Jn 16:10'), ('1Pe 2:3', '1Pe 2:22', 'Jn 1:1'), ('1Pe 2:1', '1Pe 2:22', 'Mt 24:25')]
+building triples 5 chapters ['1Pe 2', 'Ac 9'] increment with creation or word+beginning ['Jn 1:1']
+stone triples 3 chapters ['1Pe 2'] increment with creation or word+beginning ['Jn 1:1']
+corner triples 3 chapters ['1Pe 2'] increment with creation or word+beginning ['Jn 1:1']
+verse candidates in section-length control [('1Pe 2:10', 4522), ('1Pe 2:19', 8763), ('1Pe 2:22', 6328)]
+
+ omitted
+2701 []
+3627 []
+6328 ['Lk 1:75']
+6666 ['1Ti 3:10']
+Chapter intersection []
+corner chapters, A, B, both 6 2 0 0
+stone chapters, A, B, both 35 3 0 0
+building chapters, A, B, both 64 4 0 0
+Any triangular verse 61
+Completers [('Mt 3:12', 15065, 188), ('Mt 12:3', 6479, 135), ('Mt 16:4', 8927, 152), ('Mt 24:28', 4680, 121), ('Mt 27:52', 7310, 141), ('Mk 6:15', 7739, 144), ('Mk 10:28', 5814, 130), ('Mk 15:18', 5814, 130), ('Lk 1:60', 5174, 125), ('Lk 2:25', 13589, 180), ('Lk 2:33', 6344, 134), ('Lk 3:13', 5174, 125), ('Lk 5:12', 15065, 188), ('Lk 14:29', 10829, 164), ('Jn 4:26', 3854, 114), ('Jn 5:33', 4439, 119), ('Jn 5:39', 9860, 158), ('Jn 8:24', 10502, 162), ('Ac 5:5', 12005, 171), ('Ac 6:11', 8775, 151), ('Ac 15:35', 9545, 156), ('Ac 16:33', 12875, 176), ('Ac 18:9', 7884, 145), ('Ac 18:20', 7452, 142), ('Ro 8:23', 16214, 194), ('Ro 10:14', 16409, 195), ('Ro 16:13', 6752, 137), ('1Co 5:5', 10019, 159), ('1Co 11:13', 8325, 148), ('1Co 15:40', 9545, 156), ('2Co 2:12', 9702, 157), ('2Co 3:11', 3969, 115), ('2Co 7:5', 10019, 159), ('Eph 3:3', 7595, 143), ('Php 1:29', 10829, 164), ('Php 3:19', 9702, 157), ('1Th 2:5', 7884, 145), ('1Th 5:4', 5814, 130), ('2Th 2:8', 14319, 184), ('1Ti 3:2', 7739, 144), ('Heb 3:17', 10502, 162), ('Heb 6:13', 7310, 141), ('Jas 1:15', 5814, 130), ('1Jn 3:9', 10829, 164), ('1Jn 5:16', 17199, 199), ('Re 3:9', 24794, 234), ('Re 9:1', 12350, 173), ('Re 20:12', 20519, 215)]
+Repdigits [('Lk 20:37', 8888), ('Jn 4:49', 4444), ('Jn 6:41', 7777), ('Php 2:16', 8888), ('1Ti 3:10', 6666)]
+Excluded 0 verses. Test, hits, size, others hits, others size, expected hits from matched others
+creation 0 35 48 7892 0.363 unmatched 0
+beginning+word 0 8 48 7919 0.051 unmatched 0
+combined 0 43 48 7884 0.416 unmatched 0
+cohesion 0 36 5 7891 0.02 unmatched 0
+stone 0 54 48 7873 0.393 unmatched 0
+building 1 111 47 7816 0.714 unmatched 0
+Excluded 27 verses. Test, hits, size, others hits, others size, expected hits from matched others
+creation 0 34 48 7866 0.355 unmatched 0
+beginning+word 0 7 48 7893 0.046 unmatched 0
+combined 0 41 48 7859 0.402 unmatched 0
+cohesion 0 35 5 7865 0.02 unmatched 0
+stone 0 49 48 7851 0.359 unmatched 0
+building 1 106 47 7794 0.681 unmatched 0
+general chapter matches 217 distinct chapters 54 corner chapters [('Mk 12', 55, 146), ('Mk 12', 105, 146), ('Lk 20', 35, 124), ('Lk 20', 47, 124), ('Lk 20', 61, 124), ('Lk 20', 73, 124), ('Lk 20', 87, 124)]
+Uniform overlap benchmark 0.06538461538461537
+B strata [('Lk 1:75', 719, 65)]
+all ordered linked triples 74 chapters 24 increments 59
+fixed 73 ordered linked triples 0 chapters 0 increments 0
+all ordered spans including a corner []
+building triples 3 chapters ['1Co 14'] increment with creation or word+beginning []
+stone triples 0 chapters [] increment with creation or word+beginning []
+corner triples 0 chapters [] increment with creation or word+beginning []
