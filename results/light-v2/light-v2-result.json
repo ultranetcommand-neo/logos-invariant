@@ -1,0 +1,6320 @@
+{
+  "P1": {
+    "form": "אור",
+    "hit": false,
+    "position": 4,
+    "triangular_index": null,
+    "value": 207,
+    "verse": "Gen.1.3"
+  },
+  "P2": {
+    "control_mean": "971359/26306280",
+    "controls": 73,
+    "forms": [
+      {
+        "form": "אורהו",
+        "hit": false,
+        "locations": [
+          [
+            "Job.25.3",
+            8
+          ]
+        ],
+        "occurrences": 1,
+        "triangular_index": null,
+        "value": 218
+      },
+      {
+        "form": "אורו",
+        "hit": false,
+        "locations": [
+          [
+            "Ezek.32.7",
+            13
+          ],
+          [
+            "Isa.13.10",
+            14
+          ],
+          [
+            "Job.36.30",
+            4
+          ],
+          [
+            "Job.37.11",
+            7
+          ]
+        ],
+        "occurrences": 4,
+        "triangular_index": null,
+        "value": 213
+      },
+      {
+        "form": "אורכ",
+        "hit": false,
+        "locations": [
+          [
+            "Isa.58.8",
+            4
+          ],
+          [
+            "Isa.58.10",
+            9
+          ],
+          [
+            "Isa.60.1",
+            5
+          ]
+        ],
+        "occurrences": 3,
+        "triangular_index": null,
+        "value": 227
+      },
+      {
+        "form": "אורמ",
+        "hit": false,
+        "locations": [
+          [
+            "Isa.13.10",
+            7
+          ],
+          [
+            "Jer.4.23",
+            10
+          ],
+          [
+            "Job.38.15",
+            3
+          ]
+        ],
+        "occurrences": 3,
+        "triangular_index": null,
+        "value": 247
+      },
+      {
+        "form": "באור",
+        "hit": false,
+        "locations": [
+          [
+            "Isa.2.5",
+            5
+          ],
+          [
+            "Job.33.28",
+            6
+          ],
+          [
+            "Job.33.30",
+            6
+          ],
+          [
+            "Mic.2.1",
+            8
+          ],
+          [
+            "Prov.16.15",
+            1
+          ]
+        ],
+        "occurrences": 5,
+        "triangular_index": null,
+        "value": 209
+      },
+      {
+        "form": "האור",
+        "hit": false,
+        "locations": [
+          [
+            "Eccl.2.13",
+            9
+          ],
+          [
+            "Eccl.11.7",
+            2
+          ],
+          [
+            "Judg.19.26",
+            13
+          ],
+          [
+            "Neh.8.3",
+            10
+          ]
+        ],
+        "occurrences": 4,
+        "triangular_index": null,
+        "value": 212
+      },
+      {
+        "form": "ואור",
+        "hit": false,
+        "locations": [
+          [
+            "Isa.5.20",
+            10
+          ],
+          [
+            "Isa.5.30",
+            12
+          ],
+          [
+            "Isa.30.26",
+            6
+          ],
+          [
+            "Jer.25.10",
+            13
+          ],
+          [
+            "Job.29.24",
+            5
+          ]
+        ],
+        "occurrences": 5,
+        "triangular_index": null,
+        "value": 213
+      },
+      {
+        "form": "ואורו",
+        "hit": false,
+        "locations": [
+          [
+            "Job.37.3",
+            5
+          ]
+        ],
+        "occurrences": 1,
+        "triangular_index": null,
+        "value": 219
+      },
+      {
+        "form": "והאור",
+        "hit": false,
+        "locations": [
+          [
+            "Eccl.12.2",
+            6
+          ]
+        ],
+        "occurrences": 1,
+        "triangular_index": null,
+        "value": 218
+      },
+      {
+        "form": "וכאור",
+        "hit": false,
+        "locations": [
+          [
+            "2Sam.23.4",
+            1
+          ]
+        ],
+        "occurrences": 1,
+        "triangular_index": null,
+        "value": 233
+      },
+      {
+        "form": "כאור",
+        "hit": false,
+        "locations": [
+          [
+            "Hab.3.4",
+            2
+          ],
+          [
+            "Isa.30.26",
+            4
+          ],
+          [
+            "Isa.30.26",
+            10
+          ],
+          [
+            "Prov.4.18",
+            3
+          ]
+        ],
+        "occurrences": 4,
+        "triangular_index": null,
+        "value": 227
+      },
+      {
+        "form": "לאור",
+        "hit": false,
+        "locations": [
+          [
+            "Hab.3.11",
+            5
+          ],
+          [
+            "Isa.5.20",
+            9
+          ],
+          [
+            "Isa.42.6",
+            11
+          ],
+          [
+            "Isa.42.16",
+            13
+          ],
+          [
+            "Isa.49.6",
+            14
+          ],
+          [
+            "Isa.51.4",
+            12
+          ],
+          [
+            "Isa.59.9",
+            10
+          ],
+          [
+            "Isa.60.19",
+            6
+          ],
+          [
+            "Isa.60.19",
+            16
+          ],
+          [
+            "Isa.60.20",
+            12
+          ],
+          [
+            "Jer.13.16",
+            14
+          ],
+          [
+            "Jer.31.35",
+            6
+          ],
+          [
+            "Jer.31.35",
+            11
+          ],
+          [
+            "Job.3.9",
+            5
+          ],
+          [
+            "Job.12.22",
+            6
+          ],
+          [
+            "Job.24.14",
+            1
+          ],
+          [
+            "Job.30.26",
+            7
+          ],
+          [
+            "Mic.7.9",
+            14
+          ],
+          [
+            "Zeph.3.5",
+            11
+          ]
+        ],
+        "occurrences": 19,
+        "triangular_index": null,
+        "value": 237
+      },
+      {
+        "form": "לאורו",
+        "hit": false,
+        "locations": [
+          [
+            "Job.29.3",
+            5
+          ]
+        ],
+        "occurrences": 1,
+        "triangular_index": null,
+        "value": 243
+      },
+      {
+        "form": "לאורכ",
+        "hit": false,
+        "locations": [
+          [
+            "Isa.60.3",
+            3
+          ]
+        ],
+        "occurrences": 1,
+        "triangular_index": null,
+        "value": 257
+      },
+      {
+        "form": "מאור",
+        "hit": false,
+        "locations": [
+          [
+            "Job.18.18",
+            2
+          ]
+        ],
+        "occurrences": 1,
+        "triangular_index": null,
+        "value": 247
+      }
+    ],
+    "higher": 20,
+    "hits": 0,
+    "matched_nouns": [
+      {
+        "forms": [
+          {
+            "form": "באדמ",
+            "hit": false,
+            "occurrences": 18,
+            "triangular_index": null,
+            "value": 47
+          },
+          {
+            "form": "האדמ",
+            "hit": false,
+            "occurrences": 99,
+            "triangular_index": null,
+            "value": 50
+          },
+          {
+            "form": "ואדמ",
+            "hit": false,
+            "occurrences": 7,
+            "triangular_index": null,
+            "value": 51
+          },
+          {
+            "form": "ובאדמ",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 53
+          },
+          {
+            "form": "ולאדמ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 81
+          },
+          {
+            "form": "לאדמ",
+            "hit": false,
+            "occurrences": 23,
+            "triangular_index": null,
+            "value": 75
+          },
+          {
+            "form": "למאדמ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 115
+          },
+          {
+            "form": "מאדמ",
+            "hit": false,
+            "occurrences": 9,
+            "triangular_index": null,
+            "value": 85
+          }
+        ],
+        "hits": 0,
+        "lemma": 120,
+        "size": 8
+      },
+      {
+        "forms": [
+          {
+            "form": "באיי",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 23
+          },
+          {
+            "form": "באיימ",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 63
+          },
+          {
+            "form": "האי",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 16
+          },
+          {
+            "form": "האיימ",
+            "hit": true,
+            "occurrences": 5,
+            "triangular_index": 11,
+            "value": 66
+          },
+          {
+            "form": "האינ",
+            "hit": true,
+            "occurrences": 1,
+            "triangular_index": 11,
+            "value": 66
+          },
+          {
+            "form": "ואיי",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 27
+          },
+          {
+            "form": "ומאיי",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 67
+          },
+          {
+            "form": "לאיימ",
+            "hit": true,
+            "occurrences": 3,
+            "triangular_index": 13,
+            "value": 91
+          },
+          {
+            "form": "מאיי",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 61
+          }
+        ],
+        "hits": 3,
+        "lemma": 339,
+        "size": 9
+      },
+      {
+        "forms": [
+          {
+            "form": "אידו",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": 6,
+            "value": 21
+          },
+          {
+            "form": "אידי",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 25
+          },
+          {
+            "form": "אידכ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 35
+          },
+          {
+            "form": "אידמ",
+            "hit": false,
+            "occurrences": 9,
+            "triangular_index": 10,
+            "value": 55
+          },
+          {
+            "form": "באידכמ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 77
+          },
+          {
+            "form": "ואיד",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": 6,
+            "value": 21
+          },
+          {
+            "form": "ואידכמ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 81
+          },
+          {
+            "form": "לאיד",
+            "hit": true,
+            "occurrences": 1,
+            "triangular_index": 9,
+            "value": 45
+          }
+        ],
+        "hits": 1,
+        "lemma": 343,
+        "size": 8
+      },
+      {
+        "forms": [
+          {
+            "form": "אלתו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 437
+          },
+          {
+            "form": "אלתי",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 441
+          },
+          {
+            "form": "באלה",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 38
+          },
+          {
+            "form": "האלה",
+            "hit": false,
+            "occurrences": 6,
+            "triangular_index": null,
+            "value": 41
+          },
+          {
+            "form": "האלות",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 442
+          },
+          {
+            "form": "האלת",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 436
+          },
+          {
+            "form": "ובאלתו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 445
+          },
+          {
+            "form": "לאלה",
+            "hit": true,
+            "occurrences": 5,
+            "triangular_index": 11,
+            "value": 66
+          }
+        ],
+        "hits": 1,
+        "lemma": 423,
+        "size": 8
+      },
+      {
+        "forms": [
+          {
+            "form": "אמתכ",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 461
+          },
+          {
+            "form": "באמת",
+            "hit": false,
+            "occurrences": 18,
+            "triangular_index": null,
+            "value": 443
+          },
+          {
+            "form": "באמתכ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 463
+          },
+          {
+            "form": "האמת",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 446
+          },
+          {
+            "form": "ואמת",
+            "hit": false,
+            "occurrences": 14,
+            "triangular_index": null,
+            "value": 447
+          },
+          {
+            "form": "ובאמת",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 449
+          },
+          {
+            "form": "והאמת",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 452
+          },
+          {
+            "form": "לאמת",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 471
+          }
+        ],
+        "hits": 0,
+        "lemma": 571,
+        "size": 8
+      },
+      {
+        "forms": [
+          {
+            "form": "ארכה",
+            "hit": false,
+            "occurrences": 6,
+            "triangular_index": null,
+            "value": 226
+          },
+          {
+            "form": "ארכו",
+            "hit": false,
+            "occurrences": 21,
+            "triangular_index": null,
+            "value": 227
+          },
+          {
+            "form": "ארכמ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 261
+          },
+          {
+            "form": "בארכ",
+            "hit": false,
+            "occurrences": 5,
+            "triangular_index": null,
+            "value": 223
+          },
+          {
+            "form": "הארכ",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 226
+          },
+          {
+            "form": "וארכ",
+            "hit": false,
+            "occurrences": 5,
+            "triangular_index": null,
+            "value": 227
+          },
+          {
+            "form": "וארכו",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 233
+          },
+          {
+            "form": "כארכנ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 291
+          },
+          {
+            "form": "לארכ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 251
+          }
+        ],
+        "hits": 0,
+        "lemma": 753,
+        "size": 9
+      },
+      {
+        "forms": [
+          {
+            "form": "אשמו",
+            "hit": false,
+            "occurrences": 6,
+            "triangular_index": null,
+            "value": 347
+          },
+          {
+            "form": "אשממ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 381
+          },
+          {
+            "form": "האשמ",
+            "hit": false,
+            "occurrences": 15,
+            "triangular_index": null,
+            "value": 346
+          },
+          {
+            "form": "והאשמ",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 352
+          },
+          {
+            "form": "וכאשמ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 367
+          },
+          {
+            "form": "ולאשמ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 377
+          },
+          {
+            "form": "כאשמ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 361
+          },
+          {
+            "form": "לאשמ",
+            "hit": false,
+            "occurrences": 5,
+            "triangular_index": null,
+            "value": 371
+          }
+        ],
+        "hits": 0,
+        "lemma": 817,
+        "size": 8
+      },
+      {
+        "forms": [
+          {
+            "form": "בבור",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": 20,
+            "value": 210
+          },
+          {
+            "form": "בורו",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 214
+          },
+          {
+            "form": "הבאר",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 208
+          },
+          {
+            "form": "הבור",
+            "hit": false,
+            "occurrences": 12,
+            "triangular_index": null,
+            "value": 213
+          },
+          {
+            "form": "ובבור",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 216
+          },
+          {
+            "form": "ובברות",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 616
+          },
+          {
+            "form": "ובור",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 214
+          },
+          {
+            "form": "וברת",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 608
+          },
+          {
+            "form": "והבור",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 219
+          },
+          {
+            "form": "מבור",
+            "hit": false,
+            "occurrences": 4,
+            "triangular_index": null,
+            "value": 248
+          },
+          {
+            "form": "מבורכ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 268
+          }
+        ],
+        "hits": 0,
+        "lemma": 953,
+        "size": 11
+      },
+      {
+        "forms": [
+          {
+            "form": "בבטנ",
+            "hit": false,
+            "occurrences": 4,
+            "triangular_index": null,
+            "value": 63
+          },
+          {
+            "form": "בבטנו",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 69
+          },
+          {
+            "form": "בבטנכ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 83
+          },
+          {
+            "form": "בטנה",
+            "hit": true,
+            "occurrences": 2,
+            "triangular_index": 11,
+            "value": 66
+          },
+          {
+            "form": "בטנו",
+            "hit": false,
+            "occurrences": 4,
+            "triangular_index": null,
+            "value": 67
+          },
+          {
+            "form": "בטני",
+            "hit": false,
+            "occurrences": 7,
+            "triangular_index": null,
+            "value": 71
+          },
+          {
+            "form": "בטנכ",
+            "hit": false,
+            "occurrences": 9,
+            "triangular_index": null,
+            "value": 81
+          },
+          {
+            "form": "בטנמ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 101
+          },
+          {
+            "form": "הבטנ",
+            "hit": true,
+            "occurrences": 3,
+            "triangular_index": 11,
+            "value": 66
+          },
+          {
+            "form": "ובטנ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 67
+          },
+          {
+            "form": "ובטנמ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 107
+          },
+          {
+            "form": "ומבטנ",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 107
+          },
+          {
+            "form": "מבטנ",
+            "hit": false,
+            "occurrences": 12,
+            "triangular_index": null,
+            "value": 101
+          },
+          {
+            "form": "מבטנו",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 107
+          }
+        ],
+        "hits": 2,
+        "lemma": 990,
+        "size": 14
+      },
+      {
+        "forms": [
+          {
+            "form": "בבכר",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 224
+          },
+          {
+            "form": "בבכרו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 230
+          },
+          {
+            "form": "בכורו",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 234
+          },
+          {
+            "form": "בכורי",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 238
+          },
+          {
+            "form": "בכרו",
+            "hit": false,
+            "occurrences": 6,
+            "triangular_index": null,
+            "value": 228
+          },
+          {
+            "form": "בכרי",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 232
+          },
+          {
+            "form": "בכרכ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 242
+          },
+          {
+            "form": "הבכור",
+            "hit": false,
+            "occurrences": 21,
+            "triangular_index": null,
+            "value": 233
+          },
+          {
+            "form": "הבכר",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 227
+          },
+          {
+            "form": "מבכור",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 268
+          },
+          {
+            "form": "מבכר",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 262
+          }
+        ],
+        "hits": 0,
+        "lemma": 1060,
+        "size": 11
+      },
+      {
+        "forms": [
+          {
+            "form": "בבקר",
+            "hit": false,
+            "occurrences": 88,
+            "triangular_index": null,
+            "value": 304
+          },
+          {
+            "form": "הבקר",
+            "hit": false,
+            "occurrences": 32,
+            "triangular_index": null,
+            "value": 307
+          },
+          {
+            "form": "ובבקר",
+            "hit": false,
+            "occurrences": 5,
+            "triangular_index": null,
+            "value": 310
+          },
+          {
+            "form": "ובקר",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 308
+          },
+          {
+            "form": "והבקר",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 313
+          },
+          {
+            "form": "ולבקר",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 338
+          },
+          {
+            "form": "כבקר",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 322
+          },
+          {
+            "form": "לבקר",
+            "hit": false,
+            "occurrences": 11,
+            "triangular_index": null,
+            "value": 332
+          },
+          {
+            "form": "לבקרימ",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 382
+          },
+          {
+            "form": "מבקר",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 342
+          },
+          {
+            "form": "מהבקר",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 347
+          }
+        ],
+        "hits": 0,
+        "lemma": 1242,
+        "size": 11
+      },
+      {
+        "forms": [
+          {
+            "form": "הגבר",
+            "hit": false,
+            "occurrences": 7,
+            "triangular_index": 20,
+            "value": 210
+          },
+          {
+            "form": "הגברימ",
+            "hit": false,
+            "occurrences": 6,
+            "triangular_index": null,
+            "value": 260
+          },
+          {
+            "form": "וגבר",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 211
+          },
+          {
+            "form": "וכגבר",
+            "hit": true,
+            "occurrences": 1,
+            "triangular_index": 21,
+            "value": 231
+          },
+          {
+            "form": "כגבר",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 225
+          },
+          {
+            "form": "לגבר",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 235
+          },
+          {
+            "form": "לגברימ",
+            "hit": false,
+            "occurrences": 4,
+            "triangular_index": null,
+            "value": 285
+          },
+          {
+            "form": "מגבר",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 245
+          }
+        ],
+        "hits": 1,
+        "lemma": 1397,
+        "size": 8
+      },
+      {
+        "forms": [
+          {
+            "form": "גגו",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 12
+          },
+          {
+            "form": "גגותיה",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 427
+          },
+          {
+            "form": "גגותיהמ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 467
+          },
+          {
+            "form": "גגתיהמ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 461
+          },
+          {
+            "form": "הגג",
+            "hit": false,
+            "occurrences": 8,
+            "triangular_index": null,
+            "value": 11
+          },
+          {
+            "form": "הגגה",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 16
+          },
+          {
+            "form": "הגגות",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 417
+          },
+          {
+            "form": "לגגו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 42
+          },
+          {
+            "form": "לגגות",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 442
+          },
+          {
+            "form": "לגגכ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 56
+          },
+          {
+            "form": "מגג",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 46
+          }
+        ],
+        "hits": 0,
+        "lemma": 1406,
+        "size": 11
+      },
+      {
+        "forms": [
+          {
+            "form": "בגי",
+            "hit": true,
+            "occurrences": 3,
+            "triangular_index": 5,
+            "value": 15
+          },
+          {
+            "form": "בגיא",
+            "hit": false,
+            "occurrences": 8,
+            "triangular_index": null,
+            "value": 16
+          },
+          {
+            "form": "הגאיות",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 425
+          },
+          {
+            "form": "הגיא",
+            "hit": false,
+            "occurrences": 6,
+            "triangular_index": null,
+            "value": 19
+          },
+          {
+            "form": "הגיאות",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 425
+          },
+          {
+            "form": "ובגי",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": 6,
+            "value": 21
+          },
+          {
+            "form": "וגאותיכ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 446
+          },
+          {
+            "form": "וגיא",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 20
+          },
+          {
+            "form": "והגי",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 24
+          },
+          {
+            "form": "והגיא",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 25
+          },
+          {
+            "form": "ולגאיות",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 456
+          },
+          {
+            "form": "ולגאית",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 450
+          },
+          {
+            "form": "לגי",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 43
+          }
+        ],
+        "hits": 1,
+        "lemma": 1516,
+        "size": 13
+      },
+      {
+        "forms": [
+          {
+            "form": "בגפנ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 135
+          },
+          {
+            "form": "בגפנימ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 185
+          },
+          {
+            "form": "גפנה",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 138
+          },
+          {
+            "form": "גפנו",
+            "hit": false,
+            "occurrences": 4,
+            "triangular_index": null,
+            "value": 139
+          },
+          {
+            "form": "גפני",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 143
+          },
+          {
+            "form": "גפנכ",
+            "hit": true,
+            "occurrences": 1,
+            "triangular_index": 17,
+            "value": 153
+          },
+          {
+            "form": "גפנמ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 173
+          },
+          {
+            "form": "הגפנ",
+            "hit": false,
+            "occurrences": 13,
+            "triangular_index": null,
+            "value": 138
+          },
+          {
+            "form": "וגפנ",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 139
+          },
+          {
+            "form": "והגפנימ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 194
+          },
+          {
+            "form": "כגפנ",
+            "hit": true,
+            "occurrences": 4,
+            "triangular_index": 17,
+            "value": 153
+          },
+          {
+            "form": "לגפנ",
+            "hit": false,
+            "occurrences": 4,
+            "triangular_index": null,
+            "value": 163
+          },
+          {
+            "form": "מגפנ",
+            "hit": false,
+            "occurrences": 4,
+            "triangular_index": null,
+            "value": 173
+          }
+        ],
+        "hits": 2,
+        "lemma": 1612,
+        "size": 13
+      },
+      {
+        "forms": [
+          {
+            "form": "בגרנ",
+            "hit": false,
+            "occurrences": 7,
+            "triangular_index": null,
+            "value": 255
+          },
+          {
+            "form": "גרנה",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 258
+          },
+          {
+            "form": "גרני",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 263
+          },
+          {
+            "form": "הגרנ",
+            "hit": false,
+            "occurrences": 9,
+            "triangular_index": null,
+            "value": 258
+          },
+          {
+            "form": "הגרנות",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 664
+          },
+          {
+            "form": "וגורנכ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 285
+          },
+          {
+            "form": "וגרנכ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 279
+          },
+          {
+            "form": "ומגרנכ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 319
+          },
+          {
+            "form": "כגרנ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 273
+          },
+          {
+            "form": "מגרנ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 293
+          },
+          {
+            "form": "מגרנכ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 313
+          }
+        ],
+        "hits": 0,
+        "lemma": 1637,
+        "size": 11
+      },
+      {
+        "forms": [
+          {
+            "form": "דדו",
+            "hit": false,
+            "occurrences": 5,
+            "triangular_index": null,
+            "value": 14
+          },
+          {
+            "form": "דדי",
+            "hit": false,
+            "occurrences": 4,
+            "triangular_index": null,
+            "value": 18
+          },
+          {
+            "form": "דדיהנ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 73
+          },
+          {
+            "form": "דדיכ",
+            "hit": false,
+            "occurrences": 4,
+            "triangular_index": null,
+            "value": 38
+          },
+          {
+            "form": "דדכ",
+            "hit": true,
+            "occurrences": 1,
+            "triangular_index": 7,
+            "value": 28
+          },
+          {
+            "form": "דודה",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 19
+          },
+          {
+            "form": "דודו",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 20
+          },
+          {
+            "form": "דודי",
+            "hit": false,
+            "occurrences": 20,
+            "triangular_index": null,
+            "value": 24
+          },
+          {
+            "form": "דודכ",
+            "hit": false,
+            "occurrences": 4,
+            "triangular_index": null,
+            "value": 34
+          },
+          {
+            "form": "ודודי",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 30
+          },
+          {
+            "form": "לדודי",
+            "hit": false,
+            "occurrences": 5,
+            "triangular_index": null,
+            "value": 54
+          },
+          {
+            "form": "מדוד",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 54
+          }
+        ],
+        "hits": 1,
+        "lemma": 1730,
+        "size": 12
+      },
+      {
+        "forms": [
+          {
+            "form": "דורו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 216
+          },
+          {
+            "form": "דורי",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 220
+          },
+          {
+            "form": "דרותינו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 676
+          },
+          {
+            "form": "דרתיכמ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 674
+          },
+          {
+            "form": "דרתינו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 670
+          },
+          {
+            "form": "הדור",
+            "hit": false,
+            "occurrences": 7,
+            "triangular_index": null,
+            "value": 215
+          },
+          {
+            "form": "הדרות",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 615
+          },
+          {
+            "form": "ודור",
+            "hit": false,
+            "occurrences": 12,
+            "triangular_index": null,
+            "value": 216
+          },
+          {
+            "form": "לדור",
+            "hit": false,
+            "occurrences": 6,
+            "triangular_index": null,
+            "value": 240
+          },
+          {
+            "form": "לדר",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 234
+          },
+          {
+            "form": "לדרתיו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 650
+          },
+          {
+            "form": "לדרתיכמ",
+            "hit": false,
+            "occurrences": 26,
+            "triangular_index": null,
+            "value": 704
+          },
+          {
+            "form": "לדרתמ",
+            "hit": false,
+            "occurrences": 9,
+            "triangular_index": null,
+            "value": 674
+          },
+          {
+            "form": "מדור",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 250
+          },
+          {
+            "form": "מדר",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 244
+          }
+        ],
+        "hits": 0,
+        "lemma": 1755,
+        "size": 15
+      },
+      {
+        "forms": [
+          {
+            "form": "בהבל",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 39
+          },
+          {
+            "form": "בהבלי",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 49
+          },
+          {
+            "form": "בהבליהמ",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 94
+          },
+          {
+            "form": "הבלו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 43
+          },
+          {
+            "form": "הבלי",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 47
+          },
+          {
+            "form": "הבלכ",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 57
+          },
+          {
+            "form": "ההבל",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 42
+          },
+          {
+            "form": "והבל",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 43
+          },
+          {
+            "form": "והבלימ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 93
+          },
+          {
+            "form": "מהבל",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 77
+          }
+        ],
+        "hits": 0,
+        "lemma": 1892,
+        "size": 10
+      },
+      {
+        "forms": [
+          {
+            "form": "בזקנ",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 159
+          },
+          {
+            "form": "בזקנו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 165
+          },
+          {
+            "form": "הזקנ",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 162
+          },
+          {
+            "form": "וזקני",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 173
+          },
+          {
+            "form": "זקנו",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 163
+          },
+          {
+            "form": "זקנכ",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 177
+          },
+          {
+            "form": "זקנכמ",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 217
+          },
+          {
+            "form": "זקנמ",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 197
+          }
+        ],
+        "hits": 0,
+        "lemma": 2206,
+        "size": 8
+      },
+      {
+        "forms": [
+          {
+            "form": "בחג",
+            "hit": false,
+            "occurrences": 7,
+            "triangular_index": null,
+            "value": 13
+          },
+          {
+            "form": "בחגימ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 63
+          },
+          {
+            "form": "בחגכ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 33
+          },
+          {
+            "form": "החג",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 16
+          },
+          {
+            "form": "ובחג",
+            "hit": false,
+            "occurrences": 4,
+            "triangular_index": null,
+            "value": 19
+          },
+          {
+            "form": "ובחגימ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 69
+          },
+          {
+            "form": "והחג",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 22
+          },
+          {
+            "form": "וחג",
+            "hit": false,
+            "occurrences": 4,
+            "triangular_index": null,
+            "value": 17
+          },
+          {
+            "form": "חגה",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 16
+          },
+          {
+            "form": "חגי",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": 6,
+            "value": 21
+          },
+          {
+            "form": "חגיכ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 41
+          },
+          {
+            "form": "חגיכמ",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 81
+          },
+          {
+            "form": "כחג",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 31
+          }
+        ],
+        "hits": 0,
+        "lemma": 2282,
+        "size": 13
+      },
+      {
+        "forms": [
+          {
+            "form": "בחלבו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 48
+          },
+          {
+            "form": "בחלבי",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 52
+          },
+          {
+            "form": "החלב",
+            "hit": true,
+            "occurrences": 31,
+            "triangular_index": 9,
+            "value": 45
+          },
+          {
+            "form": "החלבימ",
+            "hit": false,
+            "occurrences": 7,
+            "triangular_index": null,
+            "value": 95
+          },
+          {
+            "form": "והחלבימ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 101
+          },
+          {
+            "form": "וחלב",
+            "hit": false,
+            "occurrences": 4,
+            "triangular_index": null,
+            "value": 46
+          },
+          {
+            "form": "חלבה",
+            "hit": true,
+            "occurrences": 2,
+            "triangular_index": 9,
+            "value": 45
+          },
+          {
+            "form": "חלבהנ",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 95
+          },
+          {
+            "form": "חלבו",
+            "hit": false,
+            "occurrences": 7,
+            "triangular_index": null,
+            "value": 46
+          },
+          {
+            "form": "חלבמ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 80
+          },
+          {
+            "form": "כחלב",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 60
+          },
+          {
+            "form": "מחלב",
+            "hit": false,
+            "occurrences": 5,
+            "triangular_index": null,
+            "value": 80
+          }
+        ],
+        "hits": 2,
+        "lemma": 2459,
+        "size": 12
+      },
+      {
+        "forms": [
+          {
+            "form": "בחלק",
+            "hit": false,
+            "occurrences": 4,
+            "triangular_index": null,
+            "value": 140
+          },
+          {
+            "form": "החלק",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 143
+          },
+          {
+            "form": "החלקימ",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 193
+          },
+          {
+            "form": "וחלק",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 144
+          },
+          {
+            "form": "וכחלק",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 164
+          },
+          {
+            "form": "חלקו",
+            "hit": false,
+            "occurrences": 6,
+            "triangular_index": null,
+            "value": 144
+          },
+          {
+            "form": "חלקי",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 148
+          },
+          {
+            "form": "חלקיהמ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 193
+          },
+          {
+            "form": "חלקכ",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 158
+          },
+          {
+            "form": "חלקמ",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 178
+          },
+          {
+            "form": "כחלק",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 158
+          },
+          {
+            "form": "לחלק",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 168
+          }
+        ],
+        "hits": 0,
+        "lemma": 2506,
+        "size": 12
+      },
+      {
+        "forms": [
+          {
+            "form": "בחפצ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 180
+          },
+          {
+            "form": "החפצ",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 183
+          },
+          {
+            "form": "וחפצ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 184
+          },
+          {
+            "form": "חפצה",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 183
+          },
+          {
+            "form": "חפצו",
+            "hit": false,
+            "occurrences": 4,
+            "triangular_index": null,
+            "value": 184
+          },
+          {
+            "form": "חפצי",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 188
+          },
+          {
+            "form": "חפציכ",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 208
+          },
+          {
+            "form": "חפצכ",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 198
+          },
+          {
+            "form": "מחפצ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 218
+          }
+        ],
+        "hits": 0,
+        "lemma": 2656,
+        "size": 9
+      },
+      {
+        "forms": [
+          {
+            "form": "בחצימ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 150
+          },
+          {
+            "form": "החצימ",
+            "hit": true,
+            "occurrences": 1,
+            "triangular_index": 17,
+            "value": 153
+          },
+          {
+            "form": "ובחצימ",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 156
+          },
+          {
+            "form": "וחצ",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 104
+          },
+          {
+            "form": "וחציו",
+            "hit": true,
+            "occurrences": 1,
+            "triangular_index": 15,
+            "value": 120
+          },
+          {
+            "form": "וחציכ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 134
+          },
+          {
+            "form": "וחצימ",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 154
+          },
+          {
+            "form": "חצו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 104
+          },
+          {
+            "form": "חצי",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 108
+          },
+          {
+            "form": "חציו",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 114
+          },
+          {
+            "form": "חציכ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 128
+          },
+          {
+            "form": "לחצ",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 128
+          }
+        ],
+        "hits": 2,
+        "lemma": 2671,
+        "size": 12
+      },
+      {
+        "forms": [
+          {
+            "form": "בחרמ",
+            "hit": false,
+            "occurrences": 4,
+            "triangular_index": null,
+            "value": 250
+          },
+          {
+            "form": "בחרמו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 256
+          },
+          {
+            "form": "בחרמי",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 260
+          },
+          {
+            "form": "החרמ",
+            "hit": false,
+            "occurrences": 9,
+            "triangular_index": 22,
+            "value": 253
+          },
+          {
+            "form": "וחרמ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 254
+          },
+          {
+            "form": "וחרמימ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 304
+          },
+          {
+            "form": "חרמו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 254
+          },
+          {
+            "form": "חרמי",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 258
+          },
+          {
+            "form": "לחרמ",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 278
+          },
+          {
+            "form": "לחרמו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 284
+          },
+          {
+            "form": "לחרמימ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 328
+          }
+        ],
+        "hits": 0,
+        "lemma": 2764,
+        "size": 11
+      },
+      {
+        "forms": [
+          {
+            "form": "בחשכ",
+            "hit": false,
+            "occurrences": 12,
+            "triangular_index": null,
+            "value": 330
+          },
+          {
+            "form": "החשכ",
+            "hit": false,
+            "occurrences": 4,
+            "triangular_index": null,
+            "value": 333
+          },
+          {
+            "form": "ובחשכ",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 336
+          },
+          {
+            "form": "והחשכ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 339
+          },
+          {
+            "form": "וחשכ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 334
+          },
+          {
+            "form": "ומחשכ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 374
+          },
+          {
+            "form": "חשכי",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 338
+          },
+          {
+            "form": "לחשכ",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 358
+          }
+        ],
+        "hits": 0,
+        "lemma": 2822,
+        "size": 8
+      },
+      {
+        "forms": [
+          {
+            "form": "בטוב",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 19
+          },
+          {
+            "form": "בטובכ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 39
+          },
+          {
+            "form": "ובטוב",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 25
+          },
+          {
+            "form": "ובטובכ",
+            "hit": true,
+            "occurrences": 1,
+            "triangular_index": 9,
+            "value": 45
+          },
+          {
+            "form": "וטובה",
+            "hit": true,
+            "occurrences": 1,
+            "triangular_index": 7,
+            "value": 28
+          },
+          {
+            "form": "טובה",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 22
+          },
+          {
+            "form": "טובו",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 23
+          },
+          {
+            "form": "טובי",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 27
+          },
+          {
+            "form": "טובמ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 57
+          },
+          {
+            "form": "מטוב",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 57
+          }
+        ],
+        "hits": 2,
+        "lemma": 2898,
+        "size": 10
+      },
+      {
+        "forms": [
+          {
+            "form": "בטפ",
+            "hit": true,
+            "occurrences": 1,
+            "triangular_index": 13,
+            "value": 91
+          },
+          {
+            "form": "הטפ",
+            "hit": false,
+            "occurrences": 4,
+            "triangular_index": null,
+            "value": 94
+          },
+          {
+            "form": "והטפ",
+            "hit": false,
+            "occurrences": 6,
+            "triangular_index": null,
+            "value": 100
+          },
+          {
+            "form": "וטפ",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 95
+          },
+          {
+            "form": "וטפכמ",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 155
+          },
+          {
+            "form": "וטפמ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 135
+          },
+          {
+            "form": "וטפנו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 151
+          },
+          {
+            "form": "ולטפנו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 181
+          },
+          {
+            "form": "טפכמ",
+            "hit": false,
+            "occurrences": 4,
+            "triangular_index": null,
+            "value": 149
+          },
+          {
+            "form": "טפמ",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 129
+          },
+          {
+            "form": "טפנו",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 145
+          },
+          {
+            "form": "לטפכמ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 179
+          },
+          {
+            "form": "לטפנו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 175
+          },
+          {
+            "form": "מטפ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 129
+          }
+        ],
+        "hits": 1,
+        "lemma": 2945,
+        "size": 14
+      },
+      {
+        "forms": [
+          {
+            "form": "ביינ",
+            "hit": false,
+            "occurrences": 7,
+            "triangular_index": null,
+            "value": 72
+          },
+          {
+            "form": "היינ",
+            "hit": false,
+            "occurrences": 18,
+            "triangular_index": null,
+            "value": 75
+          },
+          {
+            "form": "וביינ",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": 12,
+            "value": 78
+          },
+          {
+            "form": "והיינ",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 81
+          },
+          {
+            "form": "ויינ",
+            "hit": false,
+            "occurrences": 24,
+            "triangular_index": null,
+            "value": 76
+          },
+          {
+            "form": "ומיינ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 116
+          },
+          {
+            "form": "יינה",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 75
+          },
+          {
+            "form": "ייני",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 80
+          },
+          {
+            "form": "יינכ",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 90
+          },
+          {
+            "form": "יינמ",
+            "hit": false,
+            "occurrences": 4,
+            "triangular_index": null,
+            "value": 110
+          },
+          {
+            "form": "כיינ",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 90
+          },
+          {
+            "form": "ליינ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 100
+          },
+          {
+            "form": "מיינ",
+            "hit": false,
+            "occurrences": 7,
+            "triangular_index": null,
+            "value": 110
+          },
+          {
+            "form": "מיינה",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 115
+          }
+        ],
+        "hits": 0,
+        "lemma": 3196,
+        "size": 14
+      },
+      {
+        "forms": [
+          {
+            "form": "ביער",
+            "hit": false,
+            "occurrences": 8,
+            "triangular_index": null,
+            "value": 282
+          },
+          {
+            "form": "ביערה",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 287
+          },
+          {
+            "form": "ביערימ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 332
+          },
+          {
+            "form": "היער",
+            "hit": false,
+            "occurrences": 11,
+            "triangular_index": null,
+            "value": 285
+          },
+          {
+            "form": "היערה",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 290
+          },
+          {
+            "form": "היערימ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 335
+          },
+          {
+            "form": "יערה",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 285
+          },
+          {
+            "form": "יערו",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 286
+          },
+          {
+            "form": "יערי",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 290
+          },
+          {
+            "form": "ליער",
+            "hit": false,
+            "occurrences": 4,
+            "triangular_index": null,
+            "value": 310
+          },
+          {
+            "form": "מיער",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 320
+          }
+        ],
+        "hits": 0,
+        "lemma": 3293,
+        "size": 11
+      },
+      {
+        "forms": [
+          {
+            "form": "בכבשימ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 374
+          },
+          {
+            "form": "הכבש",
+            "hit": false,
+            "occurrences": 9,
+            "triangular_index": null,
+            "value": 327
+          },
+          {
+            "form": "הכבשימ",
+            "hit": false,
+            "occurrences": 6,
+            "triangular_index": null,
+            "value": 377
+          },
+          {
+            "form": "וכבש",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 328
+          },
+          {
+            "form": "וכבשימ",
+            "hit": true,
+            "occurrences": 2,
+            "triangular_index": 27,
+            "value": 378
+          },
+          {
+            "form": "ולכבשימ",
+            "hit": false,
+            "occurrences": 10,
+            "triangular_index": null,
+            "value": 408
+          },
+          {
+            "form": "כבשי",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 332
+          },
+          {
+            "form": "ככבש",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 342
+          },
+          {
+            "form": "לכבש",
+            "hit": false,
+            "occurrences": 10,
+            "triangular_index": null,
+            "value": 352
+          }
+        ],
+        "hits": 1,
+        "lemma": 3532,
+        "size": 9
+      },
+      {
+        "forms": [
+          {
+            "form": "הכסא",
+            "hit": false,
+            "occurrences": 6,
+            "triangular_index": null,
+            "value": 86
+          },
+          {
+            "form": "וכסא",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 87
+          },
+          {
+            "form": "וכסאו",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 93
+          },
+          {
+            "form": "ולכסאו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 123
+          },
+          {
+            "form": "כסאו",
+            "hit": false,
+            "occurrences": 27,
+            "triangular_index": null,
+            "value": 87
+          },
+          {
+            "form": "כסאותמ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 527
+          },
+          {
+            "form": "כסאי",
+            "hit": true,
+            "occurrences": 10,
+            "triangular_index": 13,
+            "value": 91
+          },
+          {
+            "form": "כסאכ",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 101
+          },
+          {
+            "form": "לכסא",
+            "hit": false,
+            "occurrences": 6,
+            "triangular_index": null,
+            "value": 111
+          },
+          {
+            "form": "לכסה",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 115
+          },
+          {
+            "form": "מכסא",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 121
+          },
+          {
+            "form": "מכסאו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 127
+          },
+          {
+            "form": "מכסאותמ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 567
+          },
+          {
+            "form": "מכסאכ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 141
+          }
+        ],
+        "hits": 1,
+        "lemma": 3678,
+        "size": 14
+      },
+      {
+        "forms": [
+          {
+            "form": "בכעסו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 158
+          },
+          {
+            "form": "הכעס",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 155
+          },
+          {
+            "form": "הכעסימ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 205
+          },
+          {
+            "form": "וכעס",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 156
+          },
+          {
+            "form": "וכעסי",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 166
+          },
+          {
+            "form": "כעסו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 156
+          },
+          {
+            "form": "כעשי",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 400
+          },
+          {
+            "form": "כעשכ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 410
+          },
+          {
+            "form": "מכעס",
+            "hit": true,
+            "occurrences": 1,
+            "triangular_index": 19,
+            "value": 190
+          },
+          {
+            "form": "מכעש",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 430
+          }
+        ],
+        "hits": 1,
+        "lemma": 3708,
+        "size": 10
+      },
+      {
+        "forms": [
+          {
+            "form": "בלחי",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 50
+          },
+          {
+            "form": "בלחייכ",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 80
+          },
+          {
+            "form": "הלחי",
+            "hit": false,
+            "occurrences": 4,
+            "triangular_index": null,
+            "value": 53
+          },
+          {
+            "form": "והלחיימ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 109
+          },
+          {
+            "form": "ולחיי",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 64
+          },
+          {
+            "form": "לחיה",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 53
+          },
+          {
+            "form": "לחיהמ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 93
+          },
+          {
+            "form": "לחיו",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 54
+          },
+          {
+            "form": "לחיי",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 58
+          },
+          {
+            "form": "לחייכ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": 12,
+            "value": 78
+          }
+        ],
+        "hits": 0,
+        "lemma": 3895,
+        "size": 10
+      },
+      {
+        "forms": [
+          {
+            "form": "במעי",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 122
+          },
+          {
+            "form": "במעיו",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 128
+          },
+          {
+            "form": "במעיכ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 142
+          },
+          {
+            "form": "ומעי",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 126
+          },
+          {
+            "form": "ומעיהמ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": 18,
+            "value": 171
+          },
+          {
+            "form": "ומעיכ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 146
+          },
+          {
+            "form": "ממעי",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 160
+          },
+          {
+            "form": "ממעיכ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 180
+          },
+          {
+            "form": "מעי",
+            "hit": true,
+            "occurrences": 7,
+            "triangular_index": 15,
+            "value": 120
+          },
+          {
+            "form": "מעיו",
+            "hit": false,
+            "occurrences": 4,
+            "triangular_index": null,
+            "value": 126
+          },
+          {
+            "form": "מעיכ",
+            "hit": false,
+            "occurrences": 4,
+            "triangular_index": null,
+            "value": 140
+          }
+        ],
+        "hits": 1,
+        "lemma": 4578,
+        "size": 11
+      },
+      {
+        "forms": [
+          {
+            "form": "במשא",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 343
+          },
+          {
+            "form": "המשא",
+            "hit": false,
+            "occurrences": 9,
+            "triangular_index": null,
+            "value": 346
+          },
+          {
+            "form": "ולמשא",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 377
+          },
+          {
+            "form": "ומשא",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 347
+          },
+          {
+            "form": "ומשאכמ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 407
+          },
+          {
+            "form": "למשא",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 371
+          },
+          {
+            "form": "ממשא",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 381
+          },
+          {
+            "form": "משאו",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 347
+          },
+          {
+            "form": "משאמ",
+            "hit": false,
+            "occurrences": 4,
+            "triangular_index": null,
+            "value": 381
+          }
+        ],
+        "hits": 0,
+        "lemma": 4853,
+        "size": 9
+      },
+      {
+        "forms": [
+          {
+            "form": "בנוה",
+            "hit": false,
+            "occurrences": 5,
+            "triangular_index": null,
+            "value": 63
+          },
+          {
+            "form": "הנוה",
+            "hit": true,
+            "occurrences": 2,
+            "triangular_index": 11,
+            "value": 66
+          },
+          {
+            "form": "ונוה",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 67
+          },
+          {
+            "form": "לנוה",
+            "hit": true,
+            "occurrences": 3,
+            "triangular_index": 13,
+            "value": 91
+          },
+          {
+            "form": "נוהו",
+            "hit": false,
+            "occurrences": 6,
+            "triangular_index": null,
+            "value": 67
+          },
+          {
+            "form": "נוהמ",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 101
+          },
+          {
+            "form": "נוהנ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 111
+          },
+          {
+            "form": "נוכ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 76
+          }
+        ],
+        "hits": 2,
+        "lemma": 5116,
+        "size": 8
+      },
+      {
+        "forms": [
+          {
+            "form": "בסכה",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 87
+          },
+          {
+            "form": "בסכות",
+            "hit": false,
+            "occurrences": 6,
+            "triangular_index": null,
+            "value": 488
+          },
+          {
+            "form": "בסכת",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 482
+          },
+          {
+            "form": "הסכות",
+            "hit": false,
+            "occurrences": 8,
+            "triangular_index": null,
+            "value": 491
+          },
+          {
+            "form": "הסכת",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 485
+          },
+          {
+            "form": "וכסכה",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 111
+          },
+          {
+            "form": "וסכה",
+            "hit": true,
+            "occurrences": 1,
+            "triangular_index": 13,
+            "value": 91
+          },
+          {
+            "form": "כסכה",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": 14,
+            "value": 105
+          },
+          {
+            "form": "סכתו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 486
+          }
+        ],
+        "hits": 1,
+        "lemma": 5521,
+        "size": 9
+      },
+      {
+        "forms": [
+          {
+            "form": "בעב",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 74
+          },
+          {
+            "form": "בעבי",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 84
+          },
+          {
+            "form": "בעביו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 90
+          },
+          {
+            "form": "בעבימ",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 124
+          },
+          {
+            "form": "העבימ",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 127
+          },
+          {
+            "form": "וכעב",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 98
+          },
+          {
+            "form": "כעב",
+            "hit": false,
+            "occurrences": 4,
+            "triangular_index": null,
+            "value": 92
+          },
+          {
+            "form": "לעב",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 102
+          }
+        ],
+        "hits": 0,
+        "lemma": 5645,
+        "size": 8
+      },
+      {
+        "forms": [
+          {
+            "form": "העד",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 79
+          },
+          {
+            "form": "העדימ",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 129
+          },
+          {
+            "form": "ולעד",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 110
+          },
+          {
+            "form": "ועד",
+            "hit": false,
+            "occurrences": 5,
+            "triangular_index": null,
+            "value": 80
+          },
+          {
+            "form": "ועדיהמ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 135
+          },
+          {
+            "form": "לעד",
+            "hit": false,
+            "occurrences": 7,
+            "triangular_index": null,
+            "value": 104
+          },
+          {
+            "form": "עדי",
+            "hit": false,
+            "occurrences": 4,
+            "triangular_index": null,
+            "value": 84
+          },
+          {
+            "form": "עדיהמ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 129
+          },
+          {
+            "form": "עדיכ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 104
+          }
+        ],
+        "hits": 0,
+        "lemma": 5707,
+        "size": 9
+      },
+      {
+        "forms": [
+          {
+            "form": "בעדה",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 81
+          },
+          {
+            "form": "בעדת",
+            "hit": false,
+            "occurrences": 4,
+            "triangular_index": null,
+            "value": 476
+          },
+          {
+            "form": "העדה",
+            "hit": false,
+            "occurrences": 78,
+            "triangular_index": null,
+            "value": 84
+          },
+          {
+            "form": "וכעדתו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 506
+          },
+          {
+            "form": "ועדה",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 85
+          },
+          {
+            "form": "ועדתו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 486
+          },
+          {
+            "form": "לעדה",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 109
+          },
+          {
+            "form": "לעדת",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 504
+          },
+          {
+            "form": "לעדתמ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 544
+          },
+          {
+            "form": "מעדת",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 514
+          },
+          {
+            "form": "עדתו",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 480
+          },
+          {
+            "form": "עדתי",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 484
+          },
+          {
+            "form": "עדתכ",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 494
+          }
+        ],
+        "hits": 0,
+        "lemma": 5712,
+        "size": 13
+      },
+      {
+        "forms": [
+          {
+            "form": "העופ",
+            "hit": false,
+            "occurrences": 9,
+            "triangular_index": null,
+            "value": 161
+          },
+          {
+            "form": "ובעופ",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 164
+          },
+          {
+            "form": "והעופ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 167
+          },
+          {
+            "form": "ולעופ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 192
+          },
+          {
+            "form": "ומעופ",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 202
+          },
+          {
+            "form": "ועופ",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 162
+          },
+          {
+            "form": "כעופ",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 176
+          },
+          {
+            "form": "לעופ",
+            "hit": false,
+            "occurrences": 7,
+            "triangular_index": null,
+            "value": 186
+          },
+          {
+            "form": "מעופ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 196
+          }
+        ],
+        "hits": 0,
+        "lemma": 5775,
+        "size": 9
+      },
+      {
+        "forms": [
+          {
+            "form": "העלה",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 110
+          },
+          {
+            "form": "והעלה",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 116
+          },
+          {
+            "form": "וכעלה",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 131
+          },
+          {
+            "form": "ועלהו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 117
+          },
+          {
+            "form": "ועלי",
+            "hit": false,
+            "occurrences": 4,
+            "triangular_index": null,
+            "value": 116
+          },
+          {
+            "form": "כעלה",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 125
+          },
+          {
+            "form": "עלה",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": 14,
+            "value": 105
+          },
+          {
+            "form": "עלהו",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 111
+          }
+        ],
+        "hits": 0,
+        "lemma": 5929,
+        "size": 8
+      },
+      {
+        "forms": [
+          {
+            "form": "בעמל",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 142
+          },
+          {
+            "form": "בעמלו",
+            "hit": false,
+            "occurrences": 4,
+            "triangular_index": null,
+            "value": 148
+          },
+          {
+            "form": "בעמלמ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 182
+          },
+          {
+            "form": "העמל",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 145
+          },
+          {
+            "form": "ובעמל",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 148
+          },
+          {
+            "form": "ובעמלכ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 168
+          },
+          {
+            "form": "ועמל",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 146
+          },
+          {
+            "form": "ועמלו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 152
+          },
+          {
+            "form": "לעמל",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 170
+          },
+          {
+            "form": "מעמל",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 180
+          },
+          {
+            "form": "עמלו",
+            "hit": false,
+            "occurrences": 5,
+            "triangular_index": null,
+            "value": 146
+          },
+          {
+            "form": "עמלי",
+            "hit": false,
+            "occurrences": 4,
+            "triangular_index": null,
+            "value": 150
+          },
+          {
+            "form": "עמלנו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 196
+          },
+          {
+            "form": "שעמלו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 446
+          }
+        ],
+        "hits": 0,
+        "lemma": 5999,
+        "size": 14
+      },
+      {
+        "forms": [
+          {
+            "form": "בעמק",
+            "hit": false,
+            "occurrences": 27,
+            "triangular_index": null,
+            "value": 212
+          },
+          {
+            "form": "בעמקימ",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 262
+          },
+          {
+            "form": "העמק",
+            "hit": false,
+            "occurrences": 8,
+            "triangular_index": null,
+            "value": 215
+          },
+          {
+            "form": "העמקימ",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 265
+          },
+          {
+            "form": "ובעמק",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 218
+          },
+          {
+            "form": "והעמקימ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 271
+          },
+          {
+            "form": "ועמק",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 216
+          },
+          {
+            "form": "כעמק",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 230
+          },
+          {
+            "form": "לעמק",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 240
+          },
+          {
+            "form": "מעמק",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 250
+          },
+          {
+            "form": "עמקיכ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 240
+          },
+          {
+            "form": "עמקכ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 230
+          },
+          {
+            "form": "עמקמ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 250
+          }
+        ],
+        "hits": 0,
+        "lemma": 6010,
+        "size": 13
+      },
+      {
+        "forms": [
+          {
+            "form": "בעני",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 132
+          },
+          {
+            "form": "בעניו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 138
+          },
+          {
+            "form": "בעניי",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 142
+          },
+          {
+            "form": "מעני",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 170
+          },
+          {
+            "form": "עניה",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 135
+          },
+          {
+            "form": "עניי",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 140
+          },
+          {
+            "form": "ענימ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 170
+          },
+          {
+            "form": "ענינו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 186
+          }
+        ],
+        "hits": 0,
+        "lemma": 6040,
+        "size": 8
+      },
+      {
+        "forms": [
+          {
+            "form": "בעננ",
+            "hit": false,
+            "occurrences": 7,
+            "triangular_index": null,
+            "value": 172
+          },
+          {
+            "form": "העננ",
+            "hit": false,
+            "occurrences": 34,
+            "triangular_index": null,
+            "value": 175
+          },
+          {
+            "form": "ובעננ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 178
+          },
+          {
+            "form": "והעננ",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 181
+          },
+          {
+            "form": "וכעננ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 196
+          },
+          {
+            "form": "ועננ",
+            "hit": false,
+            "occurrences": 4,
+            "triangular_index": null,
+            "value": 176
+          },
+          {
+            "form": "ועננכ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 196
+          },
+          {
+            "form": "כעננ",
+            "hit": true,
+            "occurrences": 4,
+            "triangular_index": 19,
+            "value": 190
+          },
+          {
+            "form": "כעננימ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 240
+          },
+          {
+            "form": "עננו",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 176
+          }
+        ],
+        "hits": 1,
+        "lemma": 6051,
+        "size": 10
+      },
+      {
+        "forms": [
+          {
+            "form": "בערב",
+            "hit": false,
+            "occurrences": 23,
+            "triangular_index": null,
+            "value": 274
+          },
+          {
+            "form": "הערב",
+            "hit": false,
+            "occurrences": 51,
+            "triangular_index": null,
+            "value": 277
+          },
+          {
+            "form": "הערבימ",
+            "hit": false,
+            "occurrences": 11,
+            "triangular_index": null,
+            "value": 327
+          },
+          {
+            "form": "ובערב",
+            "hit": false,
+            "occurrences": 4,
+            "triangular_index": null,
+            "value": 280
+          },
+          {
+            "form": "והערב",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 283
+          },
+          {
+            "form": "ולערב",
+            "hit": false,
+            "occurrences": 4,
+            "triangular_index": null,
+            "value": 308
+          },
+          {
+            "form": "לערב",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 302
+          },
+          {
+            "form": "מערב",
+            "hit": false,
+            "occurrences": 4,
+            "triangular_index": null,
+            "value": 312
+          }
+        ],
+        "hits": 0,
+        "lemma": 6153,
+        "size": 8
+      },
+      {
+        "forms": [
+          {
+            "form": "בערפי",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 362
+          },
+          {
+            "form": "וערפכמ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 416
+          },
+          {
+            "form": "וערפמ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 396
+          },
+          {
+            "form": "כערפ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 370
+          },
+          {
+            "form": "ערפו",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 356
+          },
+          {
+            "form": "ערפכ",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 370
+          },
+          {
+            "form": "ערפכמ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 410
+          },
+          {
+            "form": "ערפמ",
+            "hit": false,
+            "occurrences": 6,
+            "triangular_index": null,
+            "value": 390
+          }
+        ],
+        "hits": 0,
+        "lemma": 6203,
+        "size": 8
+      },
+      {
+        "forms": [
+          {
+            "form": "בעשרו",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 578
+          },
+          {
+            "form": "העשר",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 575
+          },
+          {
+            "form": "והעשר",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 581
+          },
+          {
+            "form": "ועשר",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 576
+          },
+          {
+            "form": "לעשר",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 600
+          },
+          {
+            "form": "מעשר",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 610
+          },
+          {
+            "form": "עשרו",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 576
+          },
+          {
+            "form": "עשרמ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 610
+          }
+        ],
+        "hits": 0,
+        "lemma": 6239,
+        "size": 8
+      },
+      {
+        "forms": [
+          {
+            "form": "בפאת",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 483
+          },
+          {
+            "form": "הפאת",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 486
+          },
+          {
+            "form": "ולפאת",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 517
+          },
+          {
+            "form": "ומפאת",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 527
+          },
+          {
+            "form": "ופאת",
+            "hit": false,
+            "occurrences": 8,
+            "triangular_index": null,
+            "value": 487
+          },
+          {
+            "form": "לפאה",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 116
+          },
+          {
+            "form": "לפאת",
+            "hit": false,
+            "occurrences": 14,
+            "triangular_index": null,
+            "value": 511
+          },
+          {
+            "form": "מפאת",
+            "hit": false,
+            "occurrences": 16,
+            "triangular_index": null,
+            "value": 521
+          }
+        ],
+        "hits": 0,
+        "lemma": 6285,
+        "size": 8
+      },
+      {
+        "forms": [
+          {
+            "form": "הפחד",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 97
+          },
+          {
+            "form": "ופחד",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 98
+          },
+          {
+            "form": "ופחדו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 104
+          },
+          {
+            "form": "לפחד",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 122
+          },
+          {
+            "form": "מפחד",
+            "hit": false,
+            "occurrences": 5,
+            "triangular_index": null,
+            "value": 132
+          },
+          {
+            "form": "פחדו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 98
+          },
+          {
+            "form": "פחדכ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 112
+          },
+          {
+            "form": "פחדכמ",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 152
+          },
+          {
+            "form": "פחדמ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 132
+          }
+        ],
+        "hits": 0,
+        "lemma": 6343,
+        "size": 9
+      },
+      {
+        "forms": [
+          {
+            "form": "בפר",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 282
+          },
+          {
+            "form": "בפרימ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 332
+          },
+          {
+            "form": "הפר",
+            "hit": false,
+            "occurrences": 31,
+            "triangular_index": null,
+            "value": 285
+          },
+          {
+            "form": "הפרימ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 335
+          },
+          {
+            "form": "ופר",
+            "hit": false,
+            "occurrences": 5,
+            "triangular_index": null,
+            "value": 286
+          },
+          {
+            "form": "ופרימ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 336
+          },
+          {
+            "form": "לפר",
+            "hit": false,
+            "occurrences": 13,
+            "triangular_index": null,
+            "value": 310
+          },
+          {
+            "form": "לפרימ",
+            "hit": false,
+            "occurrences": 6,
+            "triangular_index": null,
+            "value": 360
+          },
+          {
+            "form": "פריה",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 295
+          }
+        ],
+        "hits": 0,
+        "lemma": 6499,
+        "size": 9
+      },
+      {
+        "forms": [
+          {
+            "form": "בצד",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 96
+          },
+          {
+            "form": "בצדיכמ",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 166
+          },
+          {
+            "form": "לצדימ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 174
+          },
+          {
+            "form": "מצד",
+            "hit": false,
+            "occurrences": 8,
+            "triangular_index": null,
+            "value": 134
+          },
+          {
+            "form": "מצדה",
+            "hit": false,
+            "occurrences": 4,
+            "triangular_index": null,
+            "value": 139
+          },
+          {
+            "form": "מצדו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 140
+          },
+          {
+            "form": "מצדיה",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 149
+          },
+          {
+            "form": "מצדכ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 154
+          },
+          {
+            "form": "צדה",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 99
+          },
+          {
+            "form": "צדיו",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 110
+          },
+          {
+            "form": "צדכ",
+            "hit": false,
+            "occurrences": 4,
+            "triangular_index": null,
+            "value": 114
+          }
+        ],
+        "hits": 0,
+        "lemma": 6654,
+        "size": 11
+      },
+      {
+        "forms": [
+          {
+            "form": "בצדק",
+            "hit": false,
+            "occurrences": 8,
+            "triangular_index": null,
+            "value": 196
+          },
+          {
+            "form": "בצדקו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 202
+          },
+          {
+            "form": "הצדק",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 199
+          },
+          {
+            "form": "וצדק",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 200
+          },
+          {
+            "form": "לצדק",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 224
+          },
+          {
+            "form": "מצדקו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 240
+          },
+          {
+            "form": "צדקה",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 199
+          },
+          {
+            "form": "צדקו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 200
+          },
+          {
+            "form": "צדקי",
+            "hit": false,
+            "occurrences": 4,
+            "triangular_index": null,
+            "value": 204
+          },
+          {
+            "form": "צדקכ",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 214
+          },
+          {
+            "form": "צדקנו",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 250
+          }
+        ],
+        "hits": 0,
+        "lemma": 6664,
+        "size": 11
+      },
+      {
+        "forms": [
+          {
+            "form": "בצור",
+            "hit": false,
+            "occurrences": 5,
+            "triangular_index": null,
+            "value": 298
+          },
+          {
+            "form": "בצורות",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 704
+          },
+          {
+            "form": "הצור",
+            "hit": false,
+            "occurrences": 7,
+            "triangular_index": null,
+            "value": 301
+          },
+          {
+            "form": "הצר",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 295
+          },
+          {
+            "form": "הצרימ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 345
+          },
+          {
+            "form": "ובצור",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 304
+          },
+          {
+            "form": "והצרימ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": 26,
+            "value": 351
+          },
+          {
+            "form": "ולצור",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 332
+          },
+          {
+            "form": "וצור",
+            "hit": false,
+            "occurrences": 4,
+            "triangular_index": null,
+            "value": 302
+          },
+          {
+            "form": "כצורנו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 372
+          },
+          {
+            "form": "מצור",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 336
+          },
+          {
+            "form": "צורי",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 306
+          },
+          {
+            "form": "צורמ",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 336
+          }
+        ],
+        "hits": 0,
+        "lemma": 6697,
+        "size": 13
+      },
+      {
+        "forms": [
+          {
+            "form": "בקהל",
+            "hit": false,
+            "occurrences": 17,
+            "triangular_index": null,
+            "value": 137
+          },
+          {
+            "form": "הקהל",
+            "hit": false,
+            "occurrences": 42,
+            "triangular_index": null,
+            "value": 140
+          },
+          {
+            "form": "ובקהל",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 143
+          },
+          {
+            "form": "והקהל",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 146
+          },
+          {
+            "form": "וקהל",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 141
+          },
+          {
+            "form": "לקהל",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 165
+          },
+          {
+            "form": "מקהל",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 175
+          },
+          {
+            "form": "קהלה",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 140
+          },
+          {
+            "form": "קהלכ",
+            "hit": false,
+            "occurrences": 4,
+            "triangular_index": null,
+            "value": 155
+          },
+          {
+            "form": "קהלכמ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 195
+          }
+        ],
+        "hits": 0,
+        "lemma": 6951,
+        "size": 10
+      },
+      {
+        "forms": [
+          {
+            "form": "בקצה",
+            "hit": false,
+            "occurrences": 20,
+            "triangular_index": null,
+            "value": 197
+          },
+          {
+            "form": "בקצהו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 203
+          },
+          {
+            "form": "הקצה",
+            "hit": false,
+            "occurrences": 4,
+            "triangular_index": null,
+            "value": 200
+          },
+          {
+            "form": "ולמקצה",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 271
+          },
+          {
+            "form": "מקצה",
+            "hit": false,
+            "occurrences": 28,
+            "triangular_index": null,
+            "value": 235
+          },
+          {
+            "form": "מקצהו",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 241
+          },
+          {
+            "form": "מקציהמ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 285
+          },
+          {
+            "form": "קצהו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 201
+          }
+        ],
+        "hits": 0,
+        "lemma": 7097,
+        "size": 8
+      },
+      {
+        "forms": [
+          {
+            "form": "ברחב",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 212
+          },
+          {
+            "form": "והרחב",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 221
+          },
+          {
+            "form": "ורחב",
+            "hit": false,
+            "occurrences": 34,
+            "triangular_index": null,
+            "value": 216
+          },
+          {
+            "form": "ורחבה",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 221
+          },
+          {
+            "form": "ורחבו",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 222
+          },
+          {
+            "form": "רחבה",
+            "hit": false,
+            "occurrences": 8,
+            "triangular_index": null,
+            "value": 215
+          },
+          {
+            "form": "רחבו",
+            "hit": false,
+            "occurrences": 15,
+            "triangular_index": null,
+            "value": 216
+          },
+          {
+            "form": "רחבנ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 260
+          }
+        ],
+        "hits": 0,
+        "lemma": 7341,
+        "size": 8
+      },
+      {
+        "forms": [
+          {
+            "form": "בריב",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 214
+          },
+          {
+            "form": "בריבו",
+            "hit": false,
+            "occurrences": 4,
+            "triangular_index": null,
+            "value": 220
+          },
+          {
+            "form": "הריב",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 217
+          },
+          {
+            "form": "ולריב",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 248
+          },
+          {
+            "form": "ורב",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 208
+          },
+          {
+            "form": "ורבות",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 614
+          },
+          {
+            "form": "וריב",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 218
+          },
+          {
+            "form": "וריבכמ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 278
+          },
+          {
+            "form": "לריב",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 242
+          },
+          {
+            "form": "מריב",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 252
+          },
+          {
+            "form": "מריבי",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 262
+          },
+          {
+            "form": "ריבי",
+            "hit": false,
+            "occurrences": 5,
+            "triangular_index": null,
+            "value": 222
+          },
+          {
+            "form": "ריבכ",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 232
+          },
+          {
+            "form": "ריבכמ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 272
+          },
+          {
+            "form": "ריבמ",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 252
+          }
+        ],
+        "hits": 0,
+        "lemma": 7379,
+        "size": 15
+      },
+      {
+        "forms": [
+          {
+            "form": "בריח",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 220
+          },
+          {
+            "form": "וריח",
+            "hit": false,
+            "occurrences": 4,
+            "triangular_index": null,
+            "value": 224
+          },
+          {
+            "form": "וריחו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 230
+          },
+          {
+            "form": "כריח",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 238
+          },
+          {
+            "form": "לריח",
+            "hit": false,
+            "occurrences": 16,
+            "triangular_index": null,
+            "value": 248
+          },
+          {
+            "form": "מריח",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 258
+          },
+          {
+            "form": "ריחו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 224
+          },
+          {
+            "form": "ריחנו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 274
+          }
+        ],
+        "hits": 0,
+        "lemma": 7381,
+        "size": 8
+      },
+      {
+        "forms": [
+          {
+            "form": "ברכב",
+            "hit": false,
+            "occurrences": 6,
+            "triangular_index": null,
+            "value": 224
+          },
+          {
+            "form": "ברכבו",
+            "hit": false,
+            "occurrences": 6,
+            "triangular_index": null,
+            "value": 230
+          },
+          {
+            "form": "ברכבי",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 234
+          },
+          {
+            "form": "הרכב",
+            "hit": false,
+            "occurrences": 29,
+            "triangular_index": null,
+            "value": 227
+          },
+          {
+            "form": "וברכב",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 230
+          },
+          {
+            "form": "וברכבו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 236
+          },
+          {
+            "form": "ולרכבו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 264
+          },
+          {
+            "form": "ורכב",
+            "hit": false,
+            "occurrences": 11,
+            "triangular_index": null,
+            "value": 228
+          },
+          {
+            "form": "כרכב",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 242
+          },
+          {
+            "form": "לרכב",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 252
+          },
+          {
+            "form": "לרכבו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 258
+          },
+          {
+            "form": "רכבה",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 227
+          },
+          {
+            "form": "רכבו",
+            "hit": false,
+            "occurrences": 11,
+            "triangular_index": null,
+            "value": 228
+          },
+          {
+            "form": "רכבי",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 232
+          }
+        ],
+        "hits": 0,
+        "lemma": 7393,
+        "size": 14
+      },
+      {
+        "forms": [
+          {
+            "form": "ברעב",
+            "hit": false,
+            "occurrences": 17,
+            "triangular_index": null,
+            "value": 274
+          },
+          {
+            "form": "הרעב",
+            "hit": false,
+            "occurrences": 9,
+            "triangular_index": null,
+            "value": 277
+          },
+          {
+            "form": "וברעב",
+            "hit": false,
+            "occurrences": 10,
+            "triangular_index": null,
+            "value": 280
+          },
+          {
+            "form": "והרעב",
+            "hit": false,
+            "occurrences": 7,
+            "triangular_index": null,
+            "value": 283
+          },
+          {
+            "form": "ורעב",
+            "hit": false,
+            "occurrences": 6,
+            "triangular_index": null,
+            "value": 278
+          },
+          {
+            "form": "לרעב",
+            "hit": false,
+            "occurrences": 4,
+            "triangular_index": null,
+            "value": 302
+          },
+          {
+            "form": "לרעבמ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 342
+          },
+          {
+            "form": "מרעב",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 312
+          }
+        ],
+        "hits": 0,
+        "lemma": 7458,
+        "size": 8
+      },
+      {
+        "forms": [
+          {
+            "form": "ברשע",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 572
+          },
+          {
+            "form": "הרשע",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 575
+          },
+          {
+            "form": "כרשעו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 596
+          },
+          {
+            "form": "מרשע",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 610
+          },
+          {
+            "form": "מרשעו",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 616
+          },
+          {
+            "form": "רשעו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 576
+          },
+          {
+            "form": "רשעכ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 590
+          },
+          {
+            "form": "רשענו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 626
+          }
+        ],
+        "hits": 0,
+        "lemma": 7562,
+        "size": 8
+      },
+      {
+        "forms": [
+          {
+            "form": "בשבי",
+            "hit": false,
+            "occurrences": 16,
+            "triangular_index": null,
+            "value": 314
+          },
+          {
+            "form": "בשבית",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 714
+          },
+          {
+            "form": "השבי",
+            "hit": false,
+            "occurrences": 6,
+            "triangular_index": null,
+            "value": 317
+          },
+          {
+            "form": "ושביכמ",
+            "hit": true,
+            "occurrences": 1,
+            "triangular_index": 27,
+            "value": 378
+          },
+          {
+            "form": "לשבי",
+            "hit": false,
+            "occurrences": 4,
+            "triangular_index": null,
+            "value": 342
+          },
+          {
+            "form": "מהשבי",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 357
+          },
+          {
+            "form": "משבי",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 352
+          },
+          {
+            "form": "שביו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 318
+          },
+          {
+            "form": "שביכ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 332
+          },
+          {
+            "form": "שבימ",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 352
+          },
+          {
+            "form": "שביתיכ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 742
+          }
+        ],
+        "hits": 1,
+        "lemma": 7628,
+        "size": 11
+      },
+      {
+        "forms": [
+          {
+            "form": "בשבר",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 504
+          },
+          {
+            "form": "והשבר",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 513
+          },
+          {
+            "form": "ומשבר",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 548
+          },
+          {
+            "form": "ושבר",
+            "hit": false,
+            "occurrences": 9,
+            "triangular_index": null,
+            "value": 508
+          },
+          {
+            "form": "כשבר",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 522
+          },
+          {
+            "form": "לשברכ",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 552
+          },
+          {
+            "form": "משברימ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 592
+          },
+          {
+            "form": "שברה",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 507
+          },
+          {
+            "form": "שברו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 508
+          },
+          {
+            "form": "שברי",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 512
+          },
+          {
+            "form": "שברכ",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 522
+          }
+        ],
+        "hits": 0,
+        "lemma": 7667,
+        "size": 11
+      },
+      {
+        "forms": [
+          {
+            "form": "ושד",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 310
+          },
+          {
+            "form": "ושדי",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 320
+          },
+          {
+            "form": "ושדיכ",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 340
+          },
+          {
+            "form": "ושדימ",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 360
+          },
+          {
+            "form": "משד",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 344
+          },
+          {
+            "form": "משדימ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 394
+          },
+          {
+            "form": "שדי",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 314
+          },
+          {
+            "form": "שדיה",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 319
+          },
+          {
+            "form": "שדיהנ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 369
+          },
+          {
+            "form": "שדיכ",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 334
+          }
+        ],
+        "hits": 0,
+        "lemma": 7699,
+        "size": 10
+      },
+      {
+        "forms": [
+          {
+            "form": "בשור",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 508
+          },
+          {
+            "form": "השור",
+            "hit": false,
+            "occurrences": 13,
+            "triangular_index": null,
+            "value": 511
+          },
+          {
+            "form": "והשור",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 517
+          },
+          {
+            "form": "ושור",
+            "hit": false,
+            "occurrences": 6,
+            "triangular_index": null,
+            "value": 512
+          },
+          {
+            "form": "ושורו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 518
+          },
+          {
+            "form": "ושורכ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 532
+          },
+          {
+            "form": "כשור",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 526
+          },
+          {
+            "form": "לשור",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 536
+          },
+          {
+            "form": "לשרכ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 550
+          },
+          {
+            "form": "משור",
+            "hit": false,
+            "occurrences": 4,
+            "triangular_index": null,
+            "value": 546
+          },
+          {
+            "form": "שורו",
+            "hit": false,
+            "occurrences": 7,
+            "triangular_index": null,
+            "value": 512
+          },
+          {
+            "form": "שורכ",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 526
+          }
+        ],
+        "hits": 0,
+        "lemma": 7794,
+        "size": 12
+      },
+      {
+        "forms": [
+          {
+            "form": "בשלל",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 362
+          },
+          {
+            "form": "השלל",
+            "hit": false,
+            "occurrences": 9,
+            "triangular_index": null,
+            "value": 365
+          },
+          {
+            "form": "ומשלל",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": 28,
+            "value": 406
+          },
+          {
+            "form": "ושלל",
+            "hit": false,
+            "occurrences": 8,
+            "triangular_index": null,
+            "value": 366
+          },
+          {
+            "form": "ושללמ",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": 28,
+            "value": 406
+          },
+          {
+            "form": "לשלל",
+            "hit": false,
+            "occurrences": 8,
+            "triangular_index": null,
+            "value": 390
+          },
+          {
+            "form": "מהשלל",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 405
+          },
+          {
+            "form": "משלל",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 400
+          },
+          {
+            "form": "שללה",
+            "hit": false,
+            "occurrences": 5,
+            "triangular_index": null,
+            "value": 365
+          },
+          {
+            "form": "שללו",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 366
+          },
+          {
+            "form": "שללכ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 380
+          },
+          {
+            "form": "שללכמ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 420
+          },
+          {
+            "form": "שללמ",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 400
+          }
+        ],
+        "hits": 0,
+        "lemma": 7998,
+        "size": 13
+      },
+      {
+        "forms": [
+          {
+            "form": "בשמנ",
+            "hit": false,
+            "occurrences": 51,
+            "triangular_index": null,
+            "value": 392
+          },
+          {
+            "form": "השמנ",
+            "hit": false,
+            "occurrences": 28,
+            "triangular_index": null,
+            "value": 395
+          },
+          {
+            "form": "והשמנ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 401
+          },
+          {
+            "form": "וכשמנ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 416
+          },
+          {
+            "form": "ולשמנ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 426
+          },
+          {
+            "form": "ומשמנ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 436
+          },
+          {
+            "form": "ומשמנה",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 441
+          },
+          {
+            "form": "ושמנ",
+            "hit": false,
+            "occurrences": 24,
+            "triangular_index": null,
+            "value": 396
+          },
+          {
+            "form": "ושמני",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": 28,
+            "value": 406
+          },
+          {
+            "form": "כשמנ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 410
+          },
+          {
+            "form": "לשמנ",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 420
+          },
+          {
+            "form": "משמנ",
+            "hit": false,
+            "occurrences": 4,
+            "triangular_index": null,
+            "value": 430
+          },
+          {
+            "form": "שמנה",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 395
+          },
+          {
+            "form": "שמני",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 400
+          },
+          {
+            "form": "שמניכ",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 420
+          }
+        ],
+        "hits": 0,
+        "lemma": 8081,
+        "size": 15
+      },
+      {
+        "forms": [
+          {
+            "form": "בשמש",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 642
+          },
+          {
+            "form": "השמש",
+            "hit": false,
+            "occurrences": 82,
+            "triangular_index": null,
+            "value": 645
+          },
+          {
+            "form": "והשמש",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 651
+          },
+          {
+            "form": "ולשמש",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 676
+          },
+          {
+            "form": "ושמש",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 646
+          },
+          {
+            "form": "לשמש",
+            "hit": false,
+            "occurrences": 4,
+            "triangular_index": null,
+            "value": 670
+          },
+          {
+            "form": "שמשה",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 645
+          },
+          {
+            "form": "שמשכ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 660
+          },
+          {
+            "form": "שמשתיכ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 1070
+          }
+        ],
+        "hits": 0,
+        "lemma": 8121,
+        "size": 9
+      },
+      {
+        "forms": [
+          {
+            "form": "בשנ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 352
+          },
+          {
+            "form": "בשני",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 362
+          },
+          {
+            "form": "בשניהמ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 407
+          },
+          {
+            "form": "בשניו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 368
+          },
+          {
+            "form": "השנ",
+            "hit": false,
+            "occurrences": 4,
+            "triangular_index": null,
+            "value": 355
+          },
+          {
+            "form": "השנימ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 405
+          },
+          {
+            "form": "ומשניו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 412
+          },
+          {
+            "form": "ושנ",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 356
+          },
+          {
+            "form": "ושני",
+            "hit": false,
+            "occurrences": 3,
+            "triangular_index": null,
+            "value": 366
+          },
+          {
+            "form": "לשנימ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 430
+          },
+          {
+            "form": "שנו",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 356
+          },
+          {
+            "form": "שני",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 360
+          },
+          {
+            "form": "שניהמ",
+            "hit": false,
+            "occurrences": 1,
+            "triangular_index": null,
+            "value": 405
+          },
+          {
+            "form": "שניו",
+            "hit": false,
+            "occurrences": 5,
+            "triangular_index": null,
+            "value": 366
+          },
+          {
+            "form": "שניכ",
+            "hit": false,
+            "occurrences": 2,
+            "triangular_index": null,
+            "value": 380
+          }
+        ],
+        "hits": 0,
+        "lemma": 8127,
+        "size": 15
+      }
+    ],
+    "rank_tail": "1",
+    "rate": "0",
+    "size": 15,
+    "status": "fail",
+    "stratum": [
+      4,
+      3
+    ],
+    "ties": 53
+  },
+  "comparison_verses": 19153,
+  "eligible_nouns": 2650,
+  "joint_pass": false,
+  "plan": {
+    "P1": "First qualifying LIGHT noun in the creation command hits",
+    "P2": {
+      "controls_min": 19,
+      "hits_min": 2,
+      "matching": [
+        "lower median form length",
+        "floor(log2(distinct forms))"
+      ],
+      "population": "Distinct segmented Hebrew noun spellings in 37 books excluding anchor spelling",
+      "rank_upper_inclusive_max": "1/20",
+      "ratio_to_control_mean_min": 2
+    },
+    "baseline": "497df512a73286dbf9571e84589002cc3ba0348d",
+    "frozen_date_eastern": "2026-12-18",
+    "joint": "P1 and P2. No substitutes. One evaluation.",
+    "predicate": "Full written score = k(2k-1), integer k >= 3",
+    "selection": {
+      "normalized_word": "אור",
+      "numeric_lemma": 216,
+      "verse": "Gen.1.3"
+    },
+    "sha256": {
+      "engine.py": "6c083c1f9c2fde78a765e2f42d86d7a8f928d790270ee671d2a4783bee8a5777",
+      "inputs.json": "d72003f7431ec91749b28cf9265dd57c168be9306809556008337b7b9bd4cf73",
+      "protocol.md": "dfa046b32657ce36c6f6870eae0b9261fd1963395448de35f45a481ab6f108b8",
+      "test_engine.py": "75085388ea1b40be43a9f9deb1ccaa52a0793af5469e474082195af9bb18969f"
+    },
+    "source": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+    "study": "Logos Predictor v2.0.0 | LIGHT"
+  },
+  "registration": "c442eb99f79208c5be75de2bf6f3d5c6df3832f7fae3dac8bd353c4039d92457",
+  "sha256": {
+    "wlc/1Chr.xml": "8b59992b6607c6ca0fc423813be8cc244f011c1da32bc8485c0c0f581a897ed4",
+    "wlc/1Kgs.xml": "832ba10f605dce34c4888ee0a795d91edc2b293391d6ae9c36c36c6350761a3e",
+    "wlc/1Sam.xml": "960432732c22286b82d80b6b25af8d10dc5f2e82a4e5e48b2e3a1b1eea17f3cb",
+    "wlc/2Chr.xml": "507294e8ca0fcf31ec25fe62fa24a7f2581f53116519bf08cfe96ff85e9c99fb",
+    "wlc/2Kgs.xml": "056db5393beaef0a1159d9bcaac7dfd865df9bab2eb240ea90e9fa3f0c0e7449",
+    "wlc/2Sam.xml": "e7793e141ed94eadbd2dfb23936abbb4062e81a7dcd41114a6e36644f50b8333",
+    "wlc/Amos.xml": "6ad94c6a18076762f1a458720c62156d354e5111ee25719b7792b70792d0084d",
+    "wlc/Dan.xml": "bc69d0fa9708dacb11ea6d587509250bf1bcc1b4343eac2d6e97f8b41518fc0d",
+    "wlc/Deut.xml": "04f8087442a1e67a631cd70f2ac4e42fe0a780ae132edb165a3a29f3f290358f",
+    "wlc/Eccl.xml": "2dfc858d19048f6479eca33b9fe781c2d7e9059e9ae3ab0b37b802d3afec02bb",
+    "wlc/Esth.xml": "f9b5b8adaf504dcac409bb6a27c9328967f47eeb4e920070cd53ef5301299019",
+    "wlc/Exod.xml": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+    "wlc/Ezek.xml": "90bf8adfa66b2f6695c702263fe668755c99c6afc386202c12de4f704f5d4e46",
+    "wlc/Ezra.xml": "fb28ff697d0ee17eba5b4db47fb7261ee1870cea0d5701bfc77c9e28d4138129",
+    "wlc/Gen.xml": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+    "wlc/Hab.xml": "2592b212d816775adc8dac46bd0c46263982c308a186dde64dfb8239c57bd2d1",
+    "wlc/Hag.xml": "26ebbae4fe491cf89ce70e1264cbcbf66a562b497cb214b677e67a9a43ad545c",
+    "wlc/Hos.xml": "f38ae44a3a97d142768bd5f4d40e77b69265184f9a5aec9e6af1b9b226e8daae",
+    "wlc/Isa.xml": "0807678de609bdef284bed5400b94ddab570d101b593c7f59ae1939015572fa2",
+    "wlc/Jer.xml": "1a7ad7bc26a2cae1d3964230e8eb73043bc1f32505cb86cd69a25261dc39f493",
+    "wlc/Job.xml": "7db3311184122f37a8fd52f3c7c0c4a6d2da7b77ee82f4fdb26bcba9171d297f",
+    "wlc/Joel.xml": "c0fefc6881afe949b023968106cdccc05a690734b8bb6e9aa48914d77e5369af",
+    "wlc/Jonah.xml": "1e1afcc3aaba1399d5c884ee106894c6bfca87c8c81fa57783ab75a923eee17d",
+    "wlc/Josh.xml": "a066200ab2269c0a86a2e9ba119a3d0fce8c5f7ecc44bb53ec134b83dffc6006",
+    "wlc/Judg.xml": "3b3a909f04041dbd52dc6b7293a96ce75d94db8a90fdeda878943db7b8fac57f",
+    "wlc/Lam.xml": "be68fc6a913313367280c2596e28733ee8cf877c12a65227237733b40d0248c4",
+    "wlc/Lev.xml": "e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191",
+    "wlc/Mal.xml": "1583e6a701406dce7b8c2bf85e3522ec31383756de130685fc7c2eb6df8964b2",
+    "wlc/Mic.xml": "267e111adc1b941e32444816af07aa136ecde02cb315cd42597f78b393e67a01",
+    "wlc/Nah.xml": "5993b28bdbee3c922e3e93002d343a655493e8bd45e3472f3b62d77beadcb62c",
+    "wlc/Neh.xml": "be082e95c206469122455b9849d4dd08da50c817732d8198c1beece90402801a",
+    "wlc/Num.xml": "02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896",
+    "wlc/Obad.xml": "1e893e552a7ed7e2e6d4048637ff5da8a2853a9e4432f4095cede80b959d850c",
+    "wlc/Prov.xml": "964f99c00239b53b854c4686c99490c8d1ac7664784a30afdfc23781a3abb161",
+    "wlc/Ruth.xml": "fb6a2660383c7176941cb87b2be182ef634b66d49d057635869f4d9cb1f0a11e",
+    "wlc/Song.xml": "5cd6ae36d32c059aaf794af5a5eaed914ac643486db3e412eb0b969760db82ca",
+    "wlc/Zech.xml": "2e287c8d0e0abd3bf601eb8ef9b4ee6ca3ae12cf36c0ed1612a7dcca54a2e777",
+    "wlc/Zeph.xml": "eb5bd2a745fba1ffeed31dfafd834ce7c290929c992390be1a2b9451d22dea2e"
+  },
+  "source": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+  "tokens": {
+    "eligible_tokens": 56667,
+    "outside_noun_rule": 171745,
+    "unsegmented_empty_or_anchor": 36896
+  }
+}

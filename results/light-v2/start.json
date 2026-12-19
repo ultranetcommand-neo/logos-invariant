@@ -1,0 +1,12 @@
+{
+  "study": "Logos Predictor v2.0.0 | LIGHT",
+  "registration": "69f8cd734441bf8cc252e972290a68003d1cd0fd",
+  "registration_time_eastern": "2026-12-18T19:49:45-05:00",
+  "forecast_sha256": "c442eb99f79208c5be75de2bf6f3d5c6df3832f7fae3dac8bd353c4039d92457",
+  "scorer": "OpenAI Codex in the same workflow that built the protocol",
+  "prior_exposure": "Genesis was familiar. The v1 scorer processed the 37 comparison books and word values, and the reduction examined positions. No LIGHT endpoint was evaluated in this workflow before registration. Preflight checked files, hashes, Git object IDs and synthetic fixtures only.",
+  "evaluation": "First authorized evaluation. No independent replication.",
+  "python": "Python 3.12.16",
+  "git": "git version 2.56.1",
+  "started_eastern": "2026-12-18T19:52:40-05:00"
+}

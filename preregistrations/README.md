@@ -8,6 +8,8 @@
 
 [First complete evaluation and technical abort](../results/logos-predictor-v1/README.md) · 18 December 2026
 
+[LIGHT results](../results/light-v2/README.md) · 18 December 2026 · Both predictions failed.
+
 The original [eight experiments](../experiments/README.md) remain exploratory.
 
 ## Template for future studies
