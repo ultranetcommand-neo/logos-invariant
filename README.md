@@ -12,7 +12,7 @@ This project investigates relationships between the language of Scripture, numbe
 
 [Logos Predictor v1 preregistration](preregistrations/2026-12-18-logos-predictor-v1/README.md) · [First results](results/logos-predictor-v1/README.md). All three Hebrew forecasts missed their thresholds. The separate 161-row geometry check passed.
 
-**[Logos Predictor v2 · LIGHT](preregistrations/2026-12-18-light-v2/README.md)** · Two word-level predictions for the Hebrew noun in “Let there be light” (Genesis 1:3). [Both predictions failed](results/light-v2/README.md). The word scored 207, and 0 of 15 other eligible spellings qualified.
+**[Logos Predictor v2 · LIGHT](preregistrations/2026-12-18-light-v2/README.md)** · Two word-level predictions for the Hebrew noun in “Let there be light” (Genesis 1:3). [Both predictions failed](results/light-v2/README.md). The word scored 207, and 0 of 15 other eligible spellings qualified. [What the two misses have in common](results/light-v2/observations.md).
 
 ## One equality, two spellings
 
