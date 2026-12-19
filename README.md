@@ -12,6 +12,8 @@ This project investigates relationships between the language of Scripture, numbe
 
 [Logos Predictor v1 preregistration](preregistrations/2026-12-18-logos-predictor-v1/README.md) · [First results](results/logos-predictor-v1/README.md). All three Hebrew forecasts missed their thresholds. The separate 161-row geometry check passed.
 
+**[Logos Predictor v2 · LIGHT](preregistrations/2026-12-18-light-v2/README.md)** · Two word-level predictions for the Hebrew noun in “Let there be light” (Genesis 1:3). Registered before scoring.
+
 ## One equality, two spellings
 
 The Hebrew value of Genesis 1:1 is 2,701. Add the Greek value of John 1:1 and compare it with the complete text of 1 Peter 2:22.

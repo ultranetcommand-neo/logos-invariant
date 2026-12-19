@@ -1,0 +1,31 @@
+{
+  "P1": "First qualifying LIGHT noun in the creation command hits",
+  "P2": {
+    "controls_min": 19,
+    "hits_min": 2,
+    "matching": [
+      "lower median form length",
+      "floor(log2(distinct forms))"
+    ],
+    "population": "Distinct segmented Hebrew noun spellings in 37 books excluding anchor spelling",
+    "rank_upper_inclusive_max": "1/20",
+    "ratio_to_control_mean_min": 2
+  },
+  "baseline": "497df512a73286dbf9571e84589002cc3ba0348d",
+  "frozen_date_eastern": "2026-12-18",
+  "joint": "P1 and P2. No substitutes. One evaluation.",
+  "predicate": "Full written score = k(2k-1), integer k >= 3",
+  "selection": {
+    "normalized_word": "אור",
+    "numeric_lemma": 216,
+    "verse": "Gen.1.3"
+  },
+  "sha256": {
+    "engine.py": "6c083c1f9c2fde78a765e2f42d86d7a8f928d790270ee671d2a4783bee8a5777",
+    "inputs.json": "d72003f7431ec91749b28cf9265dd57c168be9306809556008337b7b9bd4cf73",
+    "protocol.md": "dfa046b32657ce36c6f6870eae0b9261fd1963395448de35f45a481ab6f108b8",
+    "test_engine.py": "75085388ea1b40be43a9f9deb1ccaa52a0793af5469e474082195af9bb18969f"
+  },
+  "source": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+  "study": "Logos Predictor v2.0.0 | LIGHT"
+}

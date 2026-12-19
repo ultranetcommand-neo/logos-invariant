@@ -4,6 +4,7 @@
 |---|---|---|
 | 18 December 2026 | [Logos Predictor v1](2026-12-18-logos-predictor-v1/README.md) | Three unscored Hebrew forecasts and one separate geometry check |
 | 18 December 2026 | [v1.0.1 technical amendment](2026-12-18-logos-predictor-v1.0.1/README.md) | Exclude the verse mapping table after a pre-score manifest abort |
+| 18 December 2026 | [Logos Predictor v2 · LIGHT](2026-12-18-light-v2/README.md) | Genesis 1:3 noun and distinct written forms in 37 comparison books, unscored at registration |
 
 [First complete evaluation and technical abort](../results/logos-predictor-v1/README.md) · 18 December 2026
 
