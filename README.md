@@ -10,7 +10,7 @@ This project investigates relationships between the language of Scripture, numbe
 
 [Eight experiments](experiments/README.md) · [Statistical methods](methodology/analysis.md) · [Data sources](datasets/README.md) · [Inside the Logos Invariant — T112](https://doi.org/10.5281/zenodo.25332606) · [The Logos Invariant Checksum](https://doi.org/10.5281/zenodo.24849764)
 
-[Logos Predictor v1 preregistration](preregistrations/2026-12-18-logos-predictor-v1/README.md) · Three Hebrew forecasts, the original ZIP and the verification record.
+[Logos Predictor v1 preregistration](preregistrations/2026-12-18-logos-predictor-v1/README.md) · [First results](results/logos-predictor-v1/README.md). All three Hebrew forecasts missed their thresholds. The separate 161-row geometry check passed.
 
 ## One equality, two spellings
 

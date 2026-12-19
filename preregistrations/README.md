@@ -5,6 +5,8 @@
 | 18 December 2026 | [Logos Predictor v1](2026-12-18-logos-predictor-v1/README.md) | Three unscored Hebrew forecasts and one separate geometry check |
 | 18 December 2026 | [v1.0.1 technical amendment](2026-12-18-logos-predictor-v1.0.1/README.md) | Exclude the verse mapping table after a pre-score manifest abort |
 
+[First complete evaluation and technical abort](../results/logos-predictor-v1/README.md) · 18 December 2026
+
 The original [eight experiments](../experiments/README.md) remain exploratory.
 
 ## Template for future studies

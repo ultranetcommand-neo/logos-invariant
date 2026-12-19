@@ -1,0 +1,23 @@
+{
+  "rows": 161,
+  "missing": 3240,
+  "open_joints": 9801,
+  "bars_excluding_base_to_base": 28524,
+  "open_rank": 19281,
+  "open_dof": 1,
+  "repairs": [
+    [
+      82,
+      2
+    ],
+    [
+      82,
+      81
+    ]
+  ],
+  "total_dof_after_one_restoration": {
+    "0": 2,
+    "1": 235,
+    "3": 3003
+  }
+}
