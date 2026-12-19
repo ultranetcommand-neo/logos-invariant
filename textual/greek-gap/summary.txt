@@ -1,0 +1,8 @@
+Anchors: 7927 chapters: 260
+both sums agree triples 263419 distinct anchors 7594 John 1:1 triples 34
+triangular counted triples 39 distinct anchors 36 John 1:1 triples 1
+triangular omitted triples 37 distinct anchors 32 John 1:1 triples 0
+triangular both triples 21 distinct anchors 19 John 1:1 triples 0
+John 1:1 counted-triangle matches: [('1Pe 2:3', 4, '1Pe 2:22', 2701, 2701, 6328, 6318)]
+Hebrew Genesis 1:1 scored after search: 2701
+Matches with that opening score: [('1Pe 2:3', 4, '1Pe 2:22', 2701, 2701, 6328, 6318)]

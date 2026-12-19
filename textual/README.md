@@ -2,6 +2,8 @@
 
 Matthew Scott Gibson’s *Inside the Logos Invariant*, [p. 11](https://doi.org/10.5281/zenodo.25332606), reports the two individual matches. Here we ask which chapters contain both of them. The search covers 137,554 printed word tokens in 7,927 verses, 260 chapters and 27 books of the SBL Greek New Testament as segmented by MorphGNT.
 
+[The Greek gap experiment](greek-gap/README.md) reverses the question. It searches for a Greek opening and a later verse whose difference equals the score of John 1:1, then compares the recovered opening with Hebrew Genesis 1:1. It also runs the same search with every Greek verse in John's place.
+
 ## An exact question
 
 For each verse, test every **proper prefix** of whole words. This means starting with the first word and stopping before the final one. Record the chapter if any such prefix sums to T₇₃ = 2,701. Separately record the chapter of every **complete verse** whose sum is T₁₁₂ = 6,328. Intersect the two chapter sets using book and chapter together. The rule allows either order and does not test subject matter.

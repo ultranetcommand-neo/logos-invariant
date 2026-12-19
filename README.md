@@ -18,7 +18,7 @@ This project investigates relationships between the language of Scripture, numbe
 
 **[Logos Predictor v2 · LIGHT](preregistrations/2026-12-18-light-v2/README.md)** · Two word-level predictions for the Hebrew noun in “Let there be light” (Genesis 1:3). [Both predictions failed](results/light-v2/README.md). The word scored 207, and 0 of 15 other eligible spellings qualified. [What the two misses have in common](results/light-v2/observations.md).
 
-## One equality, two spellings
+## One equality, two scoring rules
 
 The Hebrew value of Genesis 1:1 is 2,701. Add the Greek value of John 1:1 and compare it with the complete text of 1 Peter 2:22.
 
@@ -30,6 +30,8 @@ The Hebrew value of Genesis 1:1 is 2,701. Add the Greek value of John 1:1 and co
 Both Greek verses lose ten. Their equality survives. Only the first total produces the 112-row triangle. [Inspect the two chapter tests](experiments/README.md).
 
 The first four words of 1 Peter 2:3 total 2,701. The complete verse in the comparison above comes later in the same chapter, at 2:22.
+
+**[Can the Greek scores recover 2,701?](textual/greek-gap/README.md)** With John 1:1 fixed, 34 opening passages and later verses satisfy the addition rule under both conventions. Counting the iota subscript leaves one pair with two triangular scores, in 1 Peter 2. Omitting it leaves none. The [comparison across 7,927 anchors](textual/greek-gap/summary.txt) shows how often other verses play John's role. [Download the offline experiment](textual/greek-gap/Greek_Gap_Check.zip?raw=true).
 
 ![Greek word values in 1 Peter 2:3 with a 2,701 prefix and an 870 remainder](figures/10_peter.png)
 

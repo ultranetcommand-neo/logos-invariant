@@ -32,6 +32,7 @@ def main():
         if hashlib.sha256(Path(path).read_bytes()).hexdigest() != digest:
             raise ValueError('Digest mismatch: '+path)
     verify_text(source)
+    print(run('textual/greek-gap/verify.py', ROOT).strip())
     if source and markers(source) != Path('datasets/markers.txt').read_text(encoding='utf8'):
         raise ValueError('Marker extraction differs')
     print('PASS Greek scores and chapter controls' + (' including 27 sources and markers' if source else ''))
