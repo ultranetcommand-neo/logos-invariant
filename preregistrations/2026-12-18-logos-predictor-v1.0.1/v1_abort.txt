@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "engine.py", line 135, in <module>
+    main()
+  File "engine.py", line 126, in main
+    rows,hashes=corpus(a.morphhb)
+                ^^^^^^^^^^^^^^^^^
+  File "engine.py", line 55, in corpus
+    check(len(files)==39 and {'wlc/Gen.xml','wlc/Ps.xml'}<=set(files),'Check book manifest')
+  File "engine.py", line 23, in check
+    raise ValueError(why)
+ValueError: Check book manifest

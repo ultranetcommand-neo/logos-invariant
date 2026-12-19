@@ -24,6 +24,14 @@ db502eaf70596937b5511ac2fb0c69311f4ed5255d9dc23253f2ffee9fa2aeb3  ./geometry/REA
 f5ba79f40d63511ff7e72f2fee86e43b4ab858b37e5f8c8e95eca92aecabc742  ./geometry/results.json
 d38c0e2a6f24928268acd275cbe58a9263986bea069f7fd0c016c1d5976b8a19  ./geometry/verify.py
 a9c8a52ab4a161c66da0fd3aa347d0802e492177ad664386dd65a1c4f0e727cc  ./methodology/analysis.md
+490a57f3d08cfdee4a33c622a53dd77d2974ef20953b0c725ec1305fd1ace416  ./preregistrations/2026-12-18-logos-predictor-v1.0.1/Logos_Predictor/README.md
+f9973fa3b4d8d47ccf60c825bcbd7ede00d5526177b15876a7a54578bec177c3  ./preregistrations/2026-12-18-logos-predictor-v1.0.1/Logos_Predictor/engine.py
+fe5f44e0b37ebc3f52c0e37dc2de66569bed5684095c6037775d0cf4f814007e  ./preregistrations/2026-12-18-logos-predictor-v1.0.1/Logos_Predictor/forecast.json
+b49026bab0629321c0075a944e767ee49c78c1f649b264d0b88111f05dcba9d4  ./preregistrations/2026-12-18-logos-predictor-v1.0.1/Logos_Predictor/protocol.md
+495bff47c2711aab1dce9e06cb992927b0d25a9d4d22183df00b873fcb51f62c  ./preregistrations/2026-12-18-logos-predictor-v1.0.1/Logos_Predictor/test_engine.py
+cf15713986f7552402f4e8c01cf36c91ed7f4158d6a9c320c7eb78ef64b5737f  ./preregistrations/2026-12-18-logos-predictor-v1.0.1/README.md
+544bd8dc519b3eafb8ee646f7c2679d61d2332e0ab6ef00a3bf49a551de857a3  ./preregistrations/2026-12-18-logos-predictor-v1.0.1/source_tree.txt
+04b0876951500482586f27a98896353f5783ef5c93cc72d296b6af03d530b8e8  ./preregistrations/2026-12-18-logos-predictor-v1.0.1/v1_abort.txt
 a19ae2a5269d6de270a80d4ef2bb614c1da61998489b2c04f095a2b795588e6b  ./preregistrations/2026-12-18-logos-predictor-v1/Logos_Predictor/README.md
 338b2306c7ea357c8d4c6afa22663e1d0b6841b953e5536eaf2528fc8d75a8d2  ./preregistrations/2026-12-18-logos-predictor-v1/Logos_Predictor/engine.py
 4cbd4ff617c5e57dbdcc81a06abf70c8ea466fd88d7328bbdcc809761606ddf0  ./preregistrations/2026-12-18-logos-predictor-v1/Logos_Predictor/forecast.json
@@ -31,7 +39,7 @@ a19ae2a5269d6de270a80d4ef2bb614c1da61998489b2c04f095a2b795588e6b  ./preregistrat
 495bff47c2711aab1dce9e06cb992927b0d25a9d4d22183df00b873fcb51f62c  ./preregistrations/2026-12-18-logos-predictor-v1/Logos_Predictor/test_engine.py
 a4440c244eeb24d288bdd7ef22a46d0c5f6740c3144d31927770bf6e0b2087ce  ./preregistrations/2026-12-18-logos-predictor-v1/Logos_Predictor_v1.zip
 961915a4c4577d8af12f4e30dad170ffe8986de780323900e029cba23dc9d7ff  ./preregistrations/2026-12-18-logos-predictor-v1/README.md
-aec9aa787b69f56d8b074196fddfaec6b018dcaf34c73238ffeba6610b774647  ./preregistrations/README.md
+5b8d07ed42ecf23f96824e63a4f4f582e359d5b0d126c027ec1f1e4f25d20ffb  ./preregistrations/README.md
 39c8ac9c821ee16195bcdad8047bebf584b6a824896dc2ce04f06e60b23be3a8  ./results/audit.json
 f683f97c6da4296ac4b59866ac039cda26a041ce927f7cee815615d8be873380  ./results/chains_counted.csv
 e4b123e351b676616fcbde007b33684602254ee93c17e4ae42ed6e5be5ec9bd9  ./results/chains_omitted.csv
