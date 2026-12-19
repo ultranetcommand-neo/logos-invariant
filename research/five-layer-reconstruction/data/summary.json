@@ -1,0 +1,126 @@
+{
+  "directed": 24,
+  "fixed_DE_and_EA": [
+    "ABCDE",
+    "ACBDE"
+  ],
+  "human": {
+    "absolute_peak": {
+      "1": 10,
+      "2": 7,
+      "3": 1,
+      "4": 3
+    },
+    "alternative_source_total": 504,
+    "alternative_source_unique": 504,
+    "coarse4_bound": {
+      "1": 19,
+      "2": 2
+    },
+    "coarse_peak_bound": {
+      "1": 6,
+      "2": 8,
+      "3": 3,
+      "4": 2,
+      "5": 2
+    },
+    "cohort_held_out_peak_unique": 9,
+    "cohorts": 9,
+    "joint_peak_survivors": [
+      "ABCDE"
+    ],
+    "network_16": 18,
+    "peak_edge_counts": {
+      "AB": 3,
+      "BC": 5,
+      "CD": 7,
+      "DE": 6
+    },
+    "peak_pairs_total": 210,
+    "peak_pairs_unique": 201,
+    "profiles": 21,
+    "rounded4": {
+      "1": 21
+    },
+    "rounded_peak": {
+      "1": 11,
+      "2": 10
+    },
+    "signed4": {
+      "1": 21
+    },
+    "signed5": {
+      "1": 21
+    },
+    "signed_peak": {
+      "1": 11,
+      "2": 10
+    },
+    "unsigned5": {
+      "2": 21
+    }
+  },
+  "polynomial_ascending": [
+    0,
+    25,
+    -50,
+    35,
+    -10,
+    1
+  ],
+  "return_fixed": 6,
+  "rodent": {
+    "absolute_peak": {
+      "1": 1,
+      "2": 4,
+      "4": 2
+    },
+    "alternative_source_total": 168,
+    "alternative_source_unique": 168,
+    "coarse4_bound": {
+      "1": 5,
+      "2": 1,
+      "4": 1
+    },
+    "coarse_peak_bound": {
+      "1": 1,
+      "2": 1,
+      "4": 4,
+      "6": 1
+    },
+    "cohort_held_out_peak_unique": 3,
+    "cohorts": 3,
+    "joint_peak_survivors": [
+      "ABCDE"
+    ],
+    "network_16": 5,
+    "peak_edge_counts": {
+      "AB": 2,
+      "BC": 3,
+      "DE": 2
+    },
+    "peak_pairs_total": 21,
+    "peak_pairs_unique": 18,
+    "profiles": 7,
+    "rounded4": {
+      "1": 7
+    },
+    "rounded_peak": {
+      "1": 1,
+      "2": 6
+    },
+    "signed4": {
+      "1": 7
+    },
+    "signed5": {
+      "1": 7
+    },
+    "signed_peak": {
+      "1": 1,
+      "2": 6
+    },
+    "unsigned5": {
+      "2": 7
+    }
+  }
+}

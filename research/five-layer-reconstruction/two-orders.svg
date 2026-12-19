@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">Two orders pass the same three tests</title>
+<desc id="desc">Swapping the second and third nodes leaves the largest internal change, the closing change and the sum unchanged for H01.</desc>
+<rect width="1600" height="900" fill="#0b1f2d"/>
+<text x="70" y="66" fill="#59e1ce" text-anchor="start" font-family="Inter,Arial,sans-serif" font-size="24" font-weight="650">THE LOGOS INVARIANT     /     FIVE-LAYER RECONSTRUCTION</text>
+<text x="70" y="154" fill="#f2f6f8" text-anchor="start" font-family="Inter,Arial,sans-serif" font-size="67" font-weight="700">Two orders pass the same three tests</text>
+<text x="70" y="211" fill="#adc0cc" text-anchor="start" font-family="Inter,Arial,sans-serif" font-size="32" font-weight="400">Swap layers 2 and 3. Closure, the largest internal jump and the return stay the same.</text>
+<rect x="64" y="253" width="1472" height="174" fill="#132f40" rx="18"/>
+<text x="94" y="334" fill="#f2f6f8" text-anchor="start" font-family="Inter,Arial,sans-serif" font-size="30" font-weight="650">Atlas order</text>
+<text x="94" y="381" fill="#59e1ce" text-anchor="start" font-family="DejaVu Sans Mono,monospace" font-size="25" font-weight="500">Sum = 0</text>
+<circle cx="365" cy="354" r="38" fill="#0b1f2d" stroke="#f2f6f8" stroke-width="3"/>
+<text x="365" y="366" fill="#f2f6f8" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="35" font-weight="650">1</text>
+<path d="M413 354L531 354" stroke="#adc0cc" stroke-width="4"/>
+<path d="M518 344l18 10 -18 10Z" fill="#adc0cc"/>
+<text x="475" y="330" fill="#adc0cc" text-anchor="middle" font-family="DejaVu Sans Mono,monospace" font-size="24" font-weight="600">−0.11797</text>
+<circle cx="584" cy="354" r="38" fill="#0b1f2d" stroke="#59e1ce" stroke-width="3"/>
+<text x="584" y="366" fill="#59e1ce" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="35" font-weight="650">2</text>
+<path d="M632 354L750 354" stroke="#adc0cc" stroke-width="4"/>
+<path d="M737 344l18 10 -18 10Z" fill="#adc0cc"/>
+<text x="694" y="330" fill="#adc0cc" text-anchor="middle" font-family="DejaVu Sans Mono,monospace" font-size="24" font-weight="600">+0.06758</text>
+<circle cx="803" cy="354" r="38" fill="#0b1f2d" stroke="#59e1ce" stroke-width="3"/>
+<text x="803" y="366" fill="#59e1ce" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="35" font-weight="650">3</text>
+<path d="M851 354L969 354" stroke="#adc0cc" stroke-width="4"/>
+<path d="M956 344l18 10 -18 10Z" fill="#adc0cc"/>
+<text x="913" y="330" fill="#adc0cc" text-anchor="middle" font-family="DejaVu Sans Mono,monospace" font-size="24" font-weight="600">−0.05769</text>
+<circle cx="1022" cy="354" r="38" fill="#0b1f2d" stroke="#f2f6f8" stroke-width="3"/>
+<text x="1022" y="366" fill="#f2f6f8" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="35" font-weight="650">4</text>
+<path d="M1070 354L1188 354" stroke="#ffca71" stroke-width="4"/>
+<path d="M1175 344l18 10 -18 10Z" fill="#ffca71"/>
+<text x="1132" y="330" fill="#ffca71" text-anchor="middle" font-family="DejaVu Sans Mono,monospace" font-size="24" font-weight="600">−0.13092</text>
+<circle cx="1241" cy="354" r="38" fill="#0b1f2d" stroke="#f2f6f8" stroke-width="3"/>
+<text x="1241" y="366" fill="#f2f6f8" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="35" font-weight="650">5</text>
+<path d="M1289 354L1407 354" stroke="#ffca71" stroke-width="4"/>
+<path d="M1394 344l18 10 -18 10Z" fill="#ffca71"/>
+<text x="1351" y="330" fill="#ffca71" text-anchor="middle" font-family="DejaVu Sans Mono,monospace" font-size="24" font-weight="600">+0.23901</text>
+<circle cx="1460" cy="354" r="38" fill="#0b1f2d" stroke="#f2f6f8" stroke-width="3"/>
+<text x="1460" y="366" fill="#f2f6f8" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="35" font-weight="650">1</text>
+<rect x="64" y="448" width="1472" height="174" fill="#132f40" rx="18"/>
+<text x="94" y="529" fill="#f2f6f8" text-anchor="start" font-family="Inter,Arial,sans-serif" font-size="30" font-weight="650">Alternative</text>
+<text x="94" y="576" fill="#59e1ce" text-anchor="start" font-family="DejaVu Sans Mono,monospace" font-size="25" font-weight="500">Sum = 0</text>
+<circle cx="365" cy="549" r="38" fill="#0b1f2d" stroke="#f2f6f8" stroke-width="3"/>
+<text x="365" y="561" fill="#f2f6f8" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="35" font-weight="650">1</text>
+<path d="M413 549L531 549" stroke="#adc0cc" stroke-width="4"/>
+<path d="M518 539l18 10 -18 10Z" fill="#adc0cc"/>
+<text x="475" y="525" fill="#adc0cc" text-anchor="middle" font-family="DejaVu Sans Mono,monospace" font-size="24" font-weight="600">−0.05039</text>
+<circle cx="584" cy="549" r="38" fill="#0b1f2d" stroke="#59e1ce" stroke-width="3"/>
+<text x="584" y="561" fill="#59e1ce" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="35" font-weight="650">3</text>
+<path d="M632 549L750 549" stroke="#adc0cc" stroke-width="4"/>
+<path d="M737 539l18 10 -18 10Z" fill="#adc0cc"/>
+<text x="694" y="525" fill="#adc0cc" text-anchor="middle" font-family="DejaVu Sans Mono,monospace" font-size="24" font-weight="600">−0.06758</text>
+<circle cx="803" cy="549" r="38" fill="#0b1f2d" stroke="#59e1ce" stroke-width="3"/>
+<text x="803" y="561" fill="#59e1ce" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="35" font-weight="650">2</text>
+<path d="M851 549L969 549" stroke="#adc0cc" stroke-width="4"/>
+<path d="M956 539l18 10 -18 10Z" fill="#adc0cc"/>
+<text x="913" y="525" fill="#adc0cc" text-anchor="middle" font-family="DejaVu Sans Mono,monospace" font-size="24" font-weight="600">+0.00988</text>
+<circle cx="1022" cy="549" r="38" fill="#0b1f2d" stroke="#f2f6f8" stroke-width="3"/>
+<text x="1022" y="561" fill="#f2f6f8" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="35" font-weight="650">4</text>
+<path d="M1070 549L1188 549" stroke="#ffca71" stroke-width="4"/>
+<path d="M1175 539l18 10 -18 10Z" fill="#ffca71"/>
+<text x="1132" y="525" fill="#ffca71" text-anchor="middle" font-family="DejaVu Sans Mono,monospace" font-size="24" font-weight="600">−0.13092</text>
+<circle cx="1241" cy="549" r="38" fill="#0b1f2d" stroke="#f2f6f8" stroke-width="3"/>
+<text x="1241" y="561" fill="#f2f6f8" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="35" font-weight="650">5</text>
+<path d="M1289 549L1407 549" stroke="#ffca71" stroke-width="4"/>
+<path d="M1394 539l18 10 -18 10Z" fill="#ffca71"/>
+<text x="1351" y="525" fill="#ffca71" text-anchor="middle" font-family="DejaVu Sans Mono,monospace" font-size="24" font-weight="600">+0.23901</text>
+<circle cx="1460" cy="549" r="38" fill="#0b1f2d" stroke="#f2f6f8" stroke-width="3"/>
+<text x="1460" y="561" fill="#f2f6f8" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="35" font-weight="650">1</text>
+<text x="72" y="701" fill="#ffca71" text-anchor="start" font-family="DejaVu Sans Mono,monospace" font-size="39" font-weight="650">4 → 5    −0.130922</text>
+<text x="845" y="701" fill="#ffca71" text-anchor="start" font-family="DejaVu Sans Mono,monospace" font-size="39" font-weight="650">5 → 1    +0.239011</text>
+<text x="72" y="749" fill="#adc0cc" text-anchor="start" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="400">Largest internal change by magnitude</text>
+<text x="845" y="749" fill="#adc0cc" text-anchor="start" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="400">Fixed return</text>
+<path d="M70 794L1530 794" stroke="#375568" stroke-width="2"/>
+<text x="70" y="848" fill="#adc0cc" text-anchor="start" font-family="Inter,Arial,sans-serif" font-size="23" font-weight="400">Logvinovich &amp; Perez  ·  Atlas v2.1.9  ·  H20, first human profile  ·  GSE113957</text>
+<text x="1210" y="848" fill="#adc0cc" text-anchor="start" font-family="Inter,Arial,sans-serif" font-size="23" font-weight="400">Values rounded</text>
+</svg>

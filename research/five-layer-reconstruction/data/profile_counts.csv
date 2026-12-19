@@ -1,0 +1,29 @@
+profile,panel,peak_edge,signed5,unsigned5,signed_peak,absolute_peak,signed4,rounded_peak,rounded4,coarse_peak_bound,coarse4_bound,peak_matches
+H01,human,DE,1,2,2,2,1,2,1,4,2,ABCDE ACBDE
+H02,human,BC,1,2,2,4,1,2,1,5,1,ABCDE ADBCE
+H03,human,CD,1,2,1,1,1,1,1,1,1,ABCDE
+H04,human,BC,1,2,2,4,1,2,1,4,1,ABCDE ADBCE
+H05,human,AB,1,2,2,2,1,2,1,2,1,ABCDE ABDCE
+H06,human,BC,1,2,2,3,1,2,1,3,1,ABCDE ADBCE
+H07,human,DE,1,2,2,2,1,2,1,2,2,ABCDE ACBDE
+H08,human,AB,1,2,2,2,1,2,1,2,1,ABCDE ABDCE
+H09,human,CD,1,2,1,1,1,1,1,2,1,ABCDE
+H10,human,CD,1,2,2,4,1,2,1,5,1,ABCDE ACDBE
+H11,human,CD,1,2,1,1,1,1,1,1,1,ABCDE
+H12,human,CD,1,2,1,2,1,1,1,2,1,ABCDE
+H13,human,AB,1,2,2,2,1,2,1,3,1,ABCDE ABDCE
+H14,human,DE,1,2,1,1,1,1,1,1,1,ABCDE
+H15,human,BC,1,2,1,1,1,1,1,1,1,ABCDE
+H16,human,DE,1,2,1,1,1,1,1,2,1,ABCDE
+H17,human,BC,1,2,1,1,1,1,1,2,1,ABCDE
+H18,human,CD,1,2,1,1,1,1,1,3,1,ABCDE
+H19,human,CD,1,2,1,1,1,1,1,1,1,ABCDE
+H20,human,DE,1,2,1,1,1,1,1,1,1,ABCDE
+H21,human,DE,1,2,2,2,1,2,1,2,1,ABCDE ACBDE
+R01,rodent,AB,1,2,2,2,1,2,1,2,1,ABCDE ABDCE
+R02,rodent,BC,1,2,2,4,1,2,1,4,1,ABCDE ADBCE
+R03,rodent,DE,1,2,2,2,1,2,1,6,4,ABCDE ACBDE
+R04,rodent,DE,1,2,2,2,1,2,1,4,2,ABCDE ACBDE
+R05,rodent,BC,1,2,2,4,1,2,1,4,1,ABCDE ADBCE
+R06,rodent,AB,1,2,2,2,1,2,1,4,1,ABCDE ABDCE
+R07,rodent,BC,1,2,1,1,1,1,1,1,1,ABCDE

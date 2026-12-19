@@ -45,6 +45,7 @@ def main():
     print(run('research/shadow-and-source/verify.py', ROOT).strip())
     print(run('research/shadow-and-source-ii/verify.py', ROOT).strip())
     print(run('research/translation-audit/verify.py', ROOT).strip())
+    print(run('research/five-layer-reconstruction/verify.py', ROOT).strip())
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
         for path in ('textual','datasets'):
