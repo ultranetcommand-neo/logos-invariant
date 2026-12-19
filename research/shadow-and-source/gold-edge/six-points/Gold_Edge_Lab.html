@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Six points on the gold edge · The Shadow and the Source</title>
+<style>
+:root{--ink:#f1f6f8;--muted:#b4c8d6;--rule:#2c4356;--teal:#82dfcb;--gold:#ffcc7c;--navy:#091421;--panel:#101f30}
+*{box-sizing:border-box}
+body{margin:0;background:var(--navy);color:var(--ink);font:16px/1.5 "Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1120px;margin:auto;padding:28px clamp(14px,4vw,48px) 44px}
+header,footer,.heading,.controls,.legend{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+header,.tag,.controls label{font:600 11px/1.5 ui-monospace,monospace;letter-spacing:1.3px;text-transform:uppercase;color:var(--teal)}
+header{padding-bottom:14px;border-bottom:1px solid var(--rule)}
+header span:first-child:before{content:"";display:inline-block;width:8px;height:8px;background:var(--gold);transform:rotate(45deg);margin:0 12px 1px 2px}
+header span+span,.tag{color:#a1b9cd}
+h1{font:normal clamp(36px,5vw,62px)/1.11 Georgia,serif;letter-spacing:-.03em;margin:25px 0 10px;color:#fff9ef}
+h1 em,.gold{color:var(--gold);white-space:nowrap}
+p{margin:6px 0;color:var(--muted)}
+.intro{max-width:77ch;margin-bottom:24px}
+.controls{display:grid;grid-template-columns:2fr 1fr 1fr;gap:22px;margin-bottom:16px}
+.controls label{display:block;margin:0 0 6px 2px}
+.group{display:flex;gap:5px}
+button{min-height:42px;flex:auto;white-space:nowrap;color:#d9e5ec;font:600 14px "Segoe UI",Arial,sans-serif;background:#14263a;border:1px solid #354e65;border-radius:7px;cursor:pointer;padding:8px 10px;font-variant-numeric:tabular-nums}
+button:hover{border-color:var(--teal)}
+button[aria-pressed=true]{background:var(--teal);color:#071e26;border-color:var(--teal)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+figure{background:radial-gradient(ellipse at 50% 100%,#142b3c,transparent 80%),var(--panel);border-radius:14px;border:1px solid var(--rule);margin:0;padding:20px 24px 15px}
+.heading{align-items:baseline}
+h2{font-size:21px;line-height:1.3;letter-spacing:-.025em;margin:0}
+#status{font-size:14px;color:var(--muted)}
+svg{width:100%;display:block;font:14px "Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+.legend{justify-content:center;gap:8px 22px;font-size:13px;color:var(--muted)}
+.legend i{display:inline-block;vertical-align:1px;margin-right:8px;height:8px;width:8px;background:var(--gold);border-radius:50%}
+.legend .mid{border-radius:0;transform:rotate(45deg);background:var(--ink)}
+.legend .nine{border-radius:1px;background:var(--teal)}
+figcaption{border-top:1px solid var(--rule);padding-top:14px;margin-top:18px;font-size:15px;color:#d1e0ec}
+strong{color:var(--ink);font-weight:600}
+.teal,a{color:var(--teal)}
+section{margin-top:30px}
+table{width:100%;font-size:15px;margin:14px 0 10px;border-collapse:collapse;text-align:right}
+td,th{padding:9px 12px;border-bottom:1px solid var(--rule)}
+th{font-weight:600}
+thead th{color:var(--muted);font-size:13px;background:var(--panel)}
+th:first-child{text-align:left}
+tfoot{background:var(--panel);font-weight:600}
+#table-note,.method p,footer{font-size:14px;color:var(--muted)}
+.method{display:grid;grid-template-columns:1fr 1fr;gap:42px;padding-top:24px;border-top:1px solid var(--rule)}
+.method h2{margin-bottom:10px}
+.method p+p{margin-top:10px}
+footer{align-items:baseline;border-top:1px solid var(--rule);padding-top:18px;margin-top:24px}
+footer p{max-width:72ch;margin:0}
+a{text-underline-offset:3px}
+@media(max-width:860px){
+.controls{gap:12px;grid-template-columns:1fr 1fr}
+.controls>div:first-child{grid-column:1/-1}
+.group button{flex:1}
+}
+@media(max-width:640px){
+main{padding-top:18px}
+header{font-size:10px;gap:4px;letter-spacing:1px}
+h1{margin-top:20px}
+p{font-size:15px}
+.intro{margin-bottom:18px}
+figure{padding:15px 12px}
+h2{font-size:19px}
+.heading{gap:4px}
+.legend{gap:5px 12px;font-size:12px}
+.legend i{margin-right:5px}
+button{padding:7px 5px;font-size:13px}
+.controls label{font-size:10px}
+td,th{padding:9px 4px;font-size:13px}
+thead th{font-size:12px}
+.method{grid-template-columns:1fr;gap:18px}
+section{margin-top:24px}
+}
+@media(max-width:380px){
+main{padding-inline:10px}
+figure{padding-inline:9px}
+button{font-size:12px;padding-inline:3px}
+td,th{font-size:12px;padding-inline:2px}
+thead th{font-size:11px}
+}
+@media print{
+:root{--navy:white;--panel:#edf2f6;--ink:#102435;--muted:#263e4f;--gold:#8a5300;--teal:#075e51;--rule:#a2b2bf}
+main{padding:0}
+body{font-size:13px}
+figure{background:white;break-inside:avoid}
+h1{color:var(--ink);font-size:35px}
+.tag{color:var(--muted)}
+button,button[aria-pressed=true]{color:var(--ink);background:white;min-height:20px}
+button[aria-pressed=false]{display:none}
+figcaption{color:var(--ink)}
+section,footer{break-inside:avoid}
+td,th{padding-block:4px}
+}
+</style>
+</head>
+<body>
+<main>
+<header><span>The Shadow and the Source</span><span>CU-SHADOW-01 · v1.2</span></header>
+<h1>Six points on the <em>gold edge</em></h1>
+<p class="intro">Project the face centers of a regular simplex onto edge CD. Which of the 37 equally spaced sites do they hit exactly? Change the face sizes to see when a fourth pair appears.</p>
+<noscript>This offline experiment needs JavaScript to enumerate the faces and draw the edge.</noscript>
+<div class="controls">
+  <div><label id="sizes-label">Face size k</label>
+    <div class="group" data-field="mode" role="group" aria-labelledby="sizes-label">
+      <button type="button" data-value="ranks" aria-pressed="true">R = {2, 3, 6}</button>
+      <button type="button" data-value="half" aria-pressed="false">Half · 2–6</button>
+      <button type="button" data-value="all" aria-pressed="false" id="all">All · 2–11</button>
+    </div>
+  </div>
+  <div><label id="vertices-label">Vertices n</label>
+    <div class="group" data-field="n" role="group" aria-labelledby="vertices-label">
+      <button type="button" data-value="12" aria-pressed="true">12</button>
+      <button type="button" data-value="13" aria-pressed="false">13</button>
+    </div>
+  </div>
+  <div><label id="numbering-label">Site labels</label>
+    <div class="group" data-field="shift" role="group" aria-labelledby="numbering-label">
+      <button type="button" data-value="0" aria-pressed="true">0–36</button>
+      <button type="button" data-value="1" aria-pressed="false">1–37</button>
+    </div>
+  </div>
+</div>
+<figure>
+  <div class="heading"><h2 id="hits" class="gold"></h2><span id="status"></span></div>
+  <svg id="edge" role="img" aria-label="Edge CD"></svg>
+  <div class="legend">
+    <span><i></i>k = 2, 3, 6</span><span><i class="mid"></i>Midpoint</span>
+    <span id="extra" hidden><i class="nine"></i>k = 9 only</span>
+  </div>
+  <figcaption aria-live="polite" aria-atomic="true" id="description"></figcaption>
+</figure>
+<section>
+  <h2>How many faces land at each site?</h2>
+  <table aria-describedby="table-note">
+    <thead><tr><th scope="col">Size k</th><th scope="col">Site pair</th><th scope="col">Per site</th><th scope="col" id="middle">Center</th><th scope="col">Off grid</th><th scope="col">Faces</th></tr></thead>
+    <tbody id="rows"></tbody>
+    <tfoot id="totals"></tfoot>
+  </table>
+  <p id="table-note">Each site in a pair receives the same count. The center combines faces containing both endpoints and those containing neither. Off-grid projections fall between sites and are discarded without rounding.</p>
+</section>
+<section class="method">
+  <div>
+    <h2>Why the pairs appear</h2>
+    <p>A face with <em>k</em> vertices has dimension <em>k</em> − 1. Orthogonal projection preserves averages. C and D project to the ends of CD and all other vertices project to its midpoint <em>m</em>. Averaging gives <strong>m − 18/k</strong> for C alone, <strong>m + 18/k</strong> for D alone and <strong>m</strong> otherwise.</p>
+    <p>An off-center hit requires <em>k</em> to divide 18. Among sizes 2 through ⌊n/2⌋, only 2, 3 and 6 qualify. Extending through <em>n</em> − 1 adds only 9 for either simplex. Changing the numbering shifts every label by one.</p>
+  </div>
+  <div>
+    <h2>Why 6,666 depends on a choice</h2>
+    <p>In the 11-dimensional simplex with 12 vertices, ten triangular patches share CD. Beyond the 37 sites on CD, each patch adds 36 + 35 + … + 1 = 666 sampled points. That gives 6,660 + 37 = 6,697 points.</p>
+    <p>Keeping just the six off-center sites from sizes 2, 3 and 6 leaves <strong class="gold">6,660 + 6 = 6,666</strong>. This retrospective choice drops 31 sites, including the midpoint. Geometry alone leaves that choice open. With 13 vertices, eleven patches share the edge and the 6,660 subtotal no longer applies.</p>
+  </div>
+</section>
+<footer>
+  <p><strong>Matthew Scott Gibson</strong> · Crimson University · 19 Dec 2026</p>
+  <p><a href="https://arxiv.org/pdf/hep-th/9904063v1#page=4" target="_blank" rel="noopener noreferrer">Bars, Deliduman &amp; Minic (1999), p. 4, Eq. (10)</a> supplies the tensor ranks 2, 3 and 6 only. The simplex projection and site selection belong to this study.</p>
+</footer>
+</main>
+<script>
+(() => {
+  'use strict';
+  const el = id => document.getElementById(id);
+  const state = {n:12, mode:'ranks', shift:0};
+  const half = 18, steps = 2 * half;
+  const fmt = x => x.toLocaleString('en-US');
+  let results;
+
+  // Bits 0 and 1 represent C and D. Count each selected subset exactly once.
+  function enumerate({n, mode}) {
+    const sizes = Array.from({length:n-2}, (_,i) => i+2).filter(k =>
+      mode === 'all' || (mode === 'half' ? k <= Math.floor(n/2) : [2,3,6].includes(k)));
+    const rows = new Map(sizes.map(k => [k, {k, faces:0, both:0, neither:0,
+      discarded:0, sites:Array(steps+1).fill(0)}]));
+    for (let mask=1; mask < (1<<n)-1; mask++) {
+      let k=0;
+      for (let x=mask; x; x &= x-1) k++;
+      const row = rows.get(k);
+      if (!row) continue;
+      const c = mask & 1, d = (mask >> 1) & 1;
+      row.faces++;
+      if (c && d) row.both++;
+      if (!c && !d) row.neither++;
+      // Work with integers until an exact site has been established.
+      const numerator = half * (k + d - c);
+      if (numerator % k) row.discarded++;
+      else row.sites[numerator / k]++;
+    }
+    const marks = new Map(), pairs = [];
+    let faces=0, both=0, neither=0, discarded=0;
+    for (const row of rows.values()) {
+      faces += row.faces;
+      both += row.both;
+      neither += row.neither;
+      discarded += row.discarded;
+      row.pair = [];
+      row.sites.forEach((count,site) => {
+        if (site !== half && count) {
+          row.pair.push(site);
+          marks.set(site, {k:row.k, count});
+        }
+      });
+      if (row.pair.length) pairs.push(row);
+    }
+    return {rows, pairs, marks, faces, both, neither, discarded, center:both+neither};
+  }
+
+  function render() {
+    results = enumerate(state);
+    const {marks,pairs,faces,center,both,neither,discarded,rows} = results;
+    const site = i => i + state.shift;
+    el('all').textContent = 'All · 2–' + (state.n-1);
+    el('hits').textContent = marks.size + ' off-center sites';
+    el('status').textContent = pairs.length + ' mirror pairs · ' + (state.n-1) + 'D simplex · 37 sites';
+    const extra = rows.get(9);
+    el('extra').hidden = !extra;
+    const summary = extra
+      ? '<strong class="teal">Only k = 9 adds sites ' + extra.pair.map(site).join(' and ') + '.</strong>'
+      : state.mode === 'half' ? 'Sizes 4 and 5 add hits only at the midpoint.'
+      : 'The pairs lie 9, 6 and 3 steps from the midpoint.';
+    el('description').innerHTML = summary + ' Of ' + fmt(faces) + ' faces, <strong>' +
+      fmt(center) + ' land at site ' + site(half) + '</strong> (' + fmt(both) + ' with both endpoints and ' +
+      fmt(neither) + ' with neither). ' + (discarded ? fmt(discarded) + ' fall between sites and are discarded.' : 'All projections land on the grid.');
+    el('middle').textContent = 'Center ' + site(half);
+    el('rows').innerHTML = Array.from(rows.values(), row => {
+      const color = row.k === 9 ? 'teal' : row.pair.length ? 'gold' : '';
+      return '<tr><th scope="row" class="'+color+'">'+row.k+'</th><td class="'+color+'">'+
+        (row.pair.map(site).join(', ') || '—')+'</td><td>'+
+        (row.pair.length ? fmt(row.sites[row.pair[0]]) : '—')+'</td><td>'+
+        fmt(row.sites[half])+'</td><td>'+fmt(row.discarded)+'</td><td>'+fmt(row.faces)+'</td></tr>';
+    }).join('');
+    el('totals').innerHTML = '<tr><th scope="row">Total</th><td colspan="2">'+fmt(faces-center-discarded)+
+      ' off center</td><td>'+fmt(center)+'</td><td>'+fmt(discarded)+'</td><td>'+fmt(faces)+'</td></tr>';
+    draw();
+  }
+
+  function draw() {
+    const svg = el('edge'), width = svg.getBoundingClientRect().width;
+    if (!width) return;
+    const {pairs,marks,center} = results;
+    const pad = 14, dx=(width-2*pad)/steps, pos=i => pad + dx*i;
+    const y = width < 570 ? 145 : 161, topStep = (y-42)/3;
+    const compact = dx < 21, tiny = dx < 8.7;
+    const hasExtra = pairs.some(row => row.k === 9);
+    const bottom = hasExtra ? y + (compact ? 115 : 97) : y + 49;
+    svg.setAttribute('viewBox',[0,0,width,bottom].join(' '));
+    svg.style.height = bottom + 'px';
+    svg.replaceChildren();
+    const gold='var(--gold)', teal='var(--teal)', ink='var(--ink)', muted='#89a4bb';
+    function add(type,attrs,content,parent=svg) {
+      const node = document.createElementNS('http://www.w3.org/2000/svg',type);
+      for (const [key,val] of Object.entries(attrs)) node.setAttribute(key,val);
+      if (content !== undefined) node.textContent = content;
+      parent.append(node);
+      return node;
+    }
+    function label(x,v,value,fill,size=14,bold=600) {
+      add('text',{x,y:v,fill,'font-size':size,'font-weight':bold,'text-anchor':'middle'},value);
+    }
+    const listed = Array.from(marks.keys()).sort((a,b)=>a-b).map(i=>i+state.shift);
+    const title = 'Edge CD. Off-center sites ' + listed.join(', ') + '. Midpoint ' + (half+state.shift) + '.';
+    svg.setAttribute('aria-label',title);
+    add('title',{},title);
+    for (const [index,{pair,k}] of pairs.entries()) {
+      const extra = k===9, x1=pos(pair[0]), x2=pos(pair[1]);
+      const v = extra ? bottom-35 : 39+index*topStep;
+      const bend = extra ? -6 : 6;
+      const start = extra ? y+(compact ? 61 : 38) : y-9;
+      const color = extra ? teal : gold;
+      label(pos(half),extra ? v+20 : v-8,'k = '+k,color,14);
+      add('path',{d:'M '+x1+' '+start+' V '+(v+bend)+' Q '+x1+' '+v+' '+(x1+6)+' '+v+
+        ' H '+(x2-6)+' Q '+x2+' '+v+' '+x2+' '+(v+bend)+' V '+start,
+        fill:'none',stroke:color,'stroke-width':1.5,opacity:extra ? 1 : .73});
+    }
+    add('line',{x1:pos(0),y1:y,x2:pos(steps),y2:y,stroke:gold,'stroke-width':1.5});
+    for (let i=0; i<=steps; i++) {
+      const x=pos(i), val=i+state.shift, mark=marks.get(i), mid=i===half;
+      const end=i===0 || i===steps, extra=mark?.k===9;
+      const fill=mid || end ? ink : extra ? teal : mark ? gold : muted;
+      const r=Math.min(dx*(mark || mid ? .42 : .26),mark || mid ? 6.5 : end ? 4 : 2.6);
+      const group=add('g',{'data-site':val});
+      const count=mid ? center : mark?.count || 0;
+      add('title',{},'Site '+val+' · '+fmt(count)+' faces'+(mark ? ' · k = '+mark.k : ''),group);
+      if (mid || extra) {
+        const side=mid ? r*.82 : r;
+        add('rect',{x:x-side,y:y-side,width:side*2,height:side*2,fill,
+          transform:'rotate('+(mid?45:0)+' '+x+' '+y+')'},undefined,group);
+      } else add('circle',{cx:x,cy:y,r,fill},undefined,group);
+      if (end) label(x,y-16,i===0?'C':'D',ink);
+      if (mark || mid || end) {
+        label(x,y+(extra && compact ? 52 : 29),val,fill,tiny ? 12 : compact ? 14 : 15,700);
+      } else if (!compact) label(x,y+29,val,muted,12,400);
+    }
+  }
+
+  document.querySelectorAll('.group').forEach(group => {
+    group.addEventListener('click', event => {
+      const target = event.target.closest('button');
+      if (!target) return;
+      const field = group.dataset.field, value = target.dataset.value;
+      state[field] = field === 'mode' ? value : Number(value);
+      for (const button of group.children) button.setAttribute('aria-pressed',String(button === target));
+      render();
+    });
+  });
+  render();
+  window.addEventListener('resize',draw);
+  window.addEventListener('beforeprint',draw);
+  window.addEventListener('afterprint',draw);
+})();
+</script>
+</body>
+</html>

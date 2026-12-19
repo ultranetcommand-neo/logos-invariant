@@ -10,7 +10,7 @@ FIG diagonal
 
 Which features of a discrete object can an observer recover from its shadows? We study binary occupancy on a known cubic lattice. A fully lit diagonal image of a cube with four sites per edge admits 937,852,533,135 sources. Measuring the size and endpoints of every stack still leaves 125,047,004,418 sources in indistinguishable pairs. A second camera directed along (4, 2, 3) distinguishes all sites through side four. On side five, both images together can admit 729 sources. On side six we construct two 215-point sources that also agree in all three stack measurements.
 
-For a square-pixel version of the second camera, we prove a sharp pitch bound for recovery at every sensor alignment on sides three and four. We exhaust 5,103 sources at 192 settings. At pitch 0.5, a half-pixel vertical shift raises the number of uniquely determined sources from 162 to 5,103. A separate four-view experiment gives two sources with identical line counts and different connectivity. A final inverse search in Appendix B recovers a unique simplex model from 2,080 selected faces and 342 containing a fixed edge. A control admits two different vertex counts even with an additional reading.
+For a square-pixel version of the second camera, we prove a sharp pitch bound for recovery at every sensor alignment on sides three and four. We exhaust 5,103 sources at 192 settings. At pitch 0.5, a half-pixel vertical shift raises the number of uniquely determined sources from 162 to 5,103. A separate four-view experiment gives two sources with identical line counts and different connectivity. Appendix B recovers a unique simplex model from 2,080 selected faces and 342 containing a fixed edge. A control admits two vertex counts. In Appendix C, projecting the centers of faces with two, three or six vertices selects six off-center sites on a 37-point edge. Five of the 51 models share those sites. One multiplicity resolves the ambiguity.
 
 ## What the observer knows
 
@@ -227,6 +227,8 @@ The triangular identities follow directly from the formula. For instance, T(2m �
 
 In the earlier study [4], Genesis 1:1 and John 1:1 give 2,701 + 3,627 = 6,328 when Greek iota subscript counts. Omitting it gives 6,318. This convention affects the textual total. It has no role in the projection proofs. The lab tests no predictions on unseen texts and supplies no probability of authorial intent or method of inferring a name, date or historical event from an image.
 
+Appendix C tests a different question about the original 37-point edge. Which sites can distinguish its two ends when we project face centers onto it? The resulting six-site selection depends on the face sizes and the sampling grid.
+
 ## A decision rule for Q
 
 Suppose Q receives “prepare the draft” through a summary that has dropped a spending limit. Two permissible source records set limits of $0 and $30. For this simplified test the other instructions are identical and permit drafting. Preparing a free local draft is permitted by both. A proposed $12 purchase is permitted by only one.
@@ -344,3 +346,92 @@ The 51 models yield 30 distinct values of B. Sixteen values identify one model e
 **Application to Q.** A solver given only the total and B = 396 should return three possibilities. With the split, it should return two and request the original edge reading. If the source is unavailable, the answer remains ambiguous. This is a test a caller can score without trusting a model’s confidence.
 
 :: Reproduce Appendix B with python -B gold-edge/verify.py from the study directory. The file gold-edge/results/models.csv lists all candidates. The 342 test followed a suggestion by Grok in discussion with the author. The executable checks provide the evidence.
+
+---
+13   /   Appendix C     •     Six points on the gold edge
+
+# Where do the face centers land?
+
+Mark 37 equally spaced sites on edge CD of a regular simplex, numbered 0 through 36. Project the centers of all faces with 2, 3 or 6 vertices perpendicularly onto CD.
+
+FIG projection
+
+:: Figure 6. The green midpoints of CA and DA project onto the gold edge at 9 and 27.
+
+## The projection rule
+
+For a face S with k vertices, set c = 1 if C belongs to S and 0 otherwise. Define d similarly for D. Every vertex except C and D is equidistant from both and projects to 18. Projection preserves averages.
+
+> x(S) = [36d + 18(k − c − d)] / k = 18 + 18(d − c) / k.
+
+Both endpoints or neither give 18. Exactly one gives a displacement of 18/k. Exchanging C and D reflects the result about 18. Count each distinct off-center position once.
+
+FIG pair_positions
+
+:: Figure 7. Each bracket joins one pair. Counting from 1 gives sites 10, 13, 16, 22, 25 and 28.
+
+## Counting the faces that share a site
+
+Per size k, each side gets C(n − 2, k − 1) faces and the center gets C(n − 2, k) + C(n − 2, k − 2).
+
+FIG masses
+
+:: Table 9. The left, center and right totals are 307, 596, 307 in 11D and 528, 1,024, 528 in 12D. All 66 and 78 edges respectively agreed by enumeration, as symmetry predicts.
+
+---
+14   /   Appendix C     •     The sampling rule
+
+# What makes the answer six?
+
+For a face with k vertices and exactly one marked endpoint, landing on the 37-point grid requires 18/k to be an integer. The relevant divisors are 2, 3, 6 and 9 when we take all proper faces with at least two vertices in either simplex. We exclude single vertices because they supply only endpoints or the center.
+
+FIG control_pairs
+
+:: Figure 8. Central portion of CD in 11D. Orange squares show the extra pair from nine-vertex faces. The result is the same in 12D. Off-grid positions are never rounded onto a site.
+
+## Changing the rules
+
+**Face sizes.** Limiting k to at most half the vertices gives k = 2 through 6 for both simplices. Only 2, 3 and 6 divide 18 in that range. This alternative convention reproduces the six positions but changes their surrounding data. In 11D it raises the central count to 1,223 and leaves 660 projections off the grid. We selected the convention after seeing the target.
+
+**Grid spacing.** On an edge with m intervals the side positions are m(k ± 1)/(2k). All six for sizes 2, 3 and 6 land on sites precisely when m is divisible by 12. In particular, 5m/12 from k = 6 requires this, and substitution proves sufficiency. At 35 or 37 intervals none of these six positions lands on a site. At 72 all six return at twice the original coordinates.
+
+## What was counted in the 11-dimensional example?
+
+Each of the ten other vertices gives a triangle through CD. A triangular grid with 37 sites per side contains 37 × 38 / 2 = 703 points. Two such triangles intersect exactly along CD. Each contributes 703 − 37 = 666 points outside the shared edge. Before filtering there are 6,697 distinct samples.
+
+> 10 × 666 + 37 = 6,697      •      10 × 666 + 6 = 6,666
+
+**The extra choice.** Keep every off-edge sample and retain just the six off-center sites on CD. This removes 31 sites, including the midpoint. The face centers are used to choose sites and are never added to the sample population. Retaining the extra rank-9 pair gives 6,668. In 12D the same six-site rule gives 11 × 666 + 6 = 7,332.
+
+The project had already recorded 6,666 for Colossians 1:17 with iota subscript counted and 6,656 with it omitted [4]. The agreement is retrospective. Neither the text nor the tensor counts in [5] prescribe this filter. The geometry determines the sites once the inputs and the filter have been chosen.
+
+---
+15   /   Appendix C     •     Reversing the projection
+
+# Can six sites identify the source?
+
+Each of the 51 models in Appendix B contains 2,080 faces. Record distinct interior grid sites away from the midpoint. Ignore endpoint hits, off-grid projections and initially the counts at each site.
+
+FIG filters
+
+:: Figure 9. Surviving models after each successive observation. Ten models yield six positions. Five have the specific set {9, 12, 15, 21, 24, 27}. Counting the faces at just one of those sites selects the 13-vertex model.
+
+FIG candidate_table
+
+:: Table 10. All five models give 1,024 hits at the midpoint. Endpoint hits combine C and D.
+
+## A short proof for the last observation
+
+A face center at position 9 requires 18 − 18/k = 9, hence k = 2. Each such face joins C to one of the n − 2 vertices other than C and D. Exactly eleven hits at 9 therefore imply n = 13. Positions 12 and 15 require sizes 3 and 6 respectively. Together these three complete layers exhaust the observed total.
+
+> C(13, 2) + C(13, 3) + C(13, 6) = 78 + 286 + 1,716 = 2,080
+
+No other layer can fit. The four competitors give ten hits at 9. Once the six positions are known, one yes-or-no question suffices. Does the count at 9 exceed ten? We chose that threshold after comparing the candidates. The proof assumes complete layers, the 37-point grid and the specified total.
+
+**Two different uses of dimension.** The 12-vertex example on page 14 has 1,210 selected faces. It lies outside this 2,080-face comparison. Its six locations agree, even though its multiplicities differ. The 13-vertex example uses the index sizes of equation (10) in [5]. Our Euclidean projection is an additional construction and implies no physical dynamics.
+
+## Reproduce Appendix C
+
+From the study directory, run python -B gold-edge/verify.py. The six-points folder includes an integer projection check, a separate binomial calculation, the sampled triangle unions, a ledger of all 144 edges and all 51 model comparisons. Open Gold_Edge_Lab.html in that folder to change the face sizes and inspect the counts offline.
+
+:: Revision 1.2 adds Appendix C. The centroid rule and the inverse controls were developed after the score was known. These examples test identifiability under declared observation rules.

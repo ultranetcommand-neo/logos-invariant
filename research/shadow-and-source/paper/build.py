@@ -47,7 +47,7 @@ out = BASE / "The_Shadow_and_the_Source.pdf"
 c = Canvas(str(out), pagesize=A4, invariant=1, pageCompression=1)
 c.setTitle("The Shadow and the Source | Identifiability on finite lattices")
 c.setSubject(
-    "Binary projections, finite pixels, line sums, connectedness and simplex reconstruction"
+    "Binary projections, finite pixels, line sums, connectedness, simplex reconstruction and the six gold-edge sites"
 )
 c.setAuthor("Matthew Scott Gibson")
 
@@ -302,6 +302,137 @@ def erasure():
     y += 101
 
 
+
+SIX = BASE / "gold-edge" / "six-points" / "results"
+gold = "#FFD26C"
+aqua = "#79E1CE"
+dim = "#BCD1DD"
+
+
+def projection():
+    """A true equilateral slice and an average of its projected coordinates."""
+    global y
+    rect(M, y, B, 157, navy)
+    left, width = M+28, 138
+    low = y + 134
+    high = low - width * 3**0.5 / 2
+    pos = lambda s: left + s * width / 36
+    for i in (0, 36):
+        line(pos(i), low, pos(18), high, dim, 1.1)
+    line(left, low, left+width, low, gold, 1.3)
+    for s in (9, 18, 27):
+        u, v = pos(s), high if s == 18 else (high + low) / 2
+        c.setDash(2, 2)
+        line(u, v, u, low, aqua if s!=18 else dim)
+        c.setDash()
+        line(u, low-5, u+5, low-5, dim)
+        line(u+5, low-5, u+5, low, dim)
+        dot(u, v, 3.4, white if s == 18 else aqua)
+    for i in range(37):
+        dot(pos(i),low,2.8 if i%9 == 0 else .8,white if i in (0,18,36) else gold)
+    for s, label in zip(range(0,37,9),('C · 0','9','18','27','D · 36')):
+        text(pos(s),low+14,label,'Bold',9,white if s in (0,18,36) else gold,'center')
+    text(pos(18)+10,high+4,"A","Bold",10,white)
+    line(M+191,y+15,M+191,y+142,"#476174")
+    x = M+210
+    text(x,y+24,"PROJECTING AN EDGE MIDPOINT","Bold",9,aqua)
+    text(x,y+48,"The vertex A projects to the center of CD.","Sans",10,white)
+    text(x,y+69,"The midpoint of CA projects halfway from 0 to 18.","Sans",10,white)
+    text(x,y+94,"(0 + 18) / 2 = 9","Bold",14,gold)
+    text(x,y+117,"The midpoint of DA gives the reflected position.","Sans",10,white)
+    text(x,y+140,"(36 + 18) / 2 = 27","Bold",14,gold)
+    y += 164
+
+
+def pair_positions():
+    global y
+    with (SIX / "layers.csv").open(encoding="utf8") as f:
+        rows = {int(r["rank"]):r for r in csv.DictReader(f) if r["vertices"] == "13"}
+    rect(M,y,B,127,navy)
+    x=lambda i:M+21+(B-42)*i/36
+    base=y+97
+    points = {0,18,36}
+    for idx,k in enumerate((2,3,6)):
+        a,b=(int(rows[k][key]) for key in ("left","right"))
+        points.update((a,b))
+        v = y+16+idx*27
+        line(x(a),v,x(a),base-7,dim)
+        line(x(b),v,x(b),base-7,dim)
+        for u,sign in ((x(a),-1),(x(b),1)):
+            line(u,v,x(18)+sign*19,v,dim)
+        text(x(18),v+3,"k = "+str(k),"Bold",9.2,aqua,"center")
+    line(x(0),base,x(36),base,gold)
+    for s in range(37):
+        special=s in points
+        color = white if s in (0,18,36) else gold if special else dim
+        dot(x(s),base,4 if special else 1.7,color)
+        if special:
+            label = {0:'C · 0',36:'D · 36'}.get(s,str(s))
+            text(x(s),base+18,label,'Bold',9.6,color,'center')
+    y+=134
+
+
+def masses():
+    with (SIX / "edges.csv").open(encoding="utf8") as f:
+        rows = [r for r in csv.DictReader(f) if r["C"]=="0" and r["D"]=="1"]
+    table([["Simplex", "9", "12", "15", "18", "21", "24", "27", "Total"]] +
+          [[str(int(r['vertices'])-1)+'D']+[f"{int(v):,}" for key,v in r.items()
+           if key.startswith('site_') or key=='total'] for r in rows],
+          18.5,9.3,[.15,.09,.09,.1,.13,.1,.09,.09,.16])
+
+
+def control_pairs():
+    global y
+    with (SIX / "controls.csv").open(encoding="utf8") as f:
+        coords = {r['rule']:set(map(int,r['off_center_interior'].split()))
+                  for r in csv.DictReader(f) if r['intervals']=='36' and r['vertices']=='12'}
+    rect(M,y,B,128,sky)
+    xx=lambda i:M+145+(B-172)*(i-9)/18
+    for i,(rule,title) in enumerate([("specified","Ranks 2, 3, 6"),("all","Ranks 2 through 11")]):
+        base=y+24+i*61
+        text(M+12,base+2,title,"Bold",10,navy)
+        text(M+12,base+18,str(len(coords[rule]))+' off-center sites',"Sans",9,grey)
+        line(xx(9)-9,base,xx(27)+9,base,grey)
+        for s in range(9,28):
+            active = s in coords[rule]
+            new = active and s not in coords['specified']
+            col=rust if new else teal if active else navy if s==18 else light
+            if new:
+                rect(xx(s)-4,base-4,8,8,col)
+            else:
+                dot(xx(s),base,4 if active or s==18 else 1.7,col)
+            if active or s==18:
+                text(xx(s),base+18,str(s),"Bold",8.7,col,"center")
+    line(M+10,y+61,M+B-10,y+61,light)
+    y+=135
+
+
+def candidate_table():
+    with (SIX / 'models.csv').open(encoding='utf8') as f:
+        rows = [r for r in csv.DictReader(f) if int(r['matches_sites'])]
+    out = [["Vertices","Face sizes","Endpoint hits","Off grid","At site 9"]]
+    for r in rows:
+        out.append([r['vertices'],r['ranks'].replace(' ', ', '),r['at_endpoints'],
+                    r['off_grid'],r['count_at_9']])
+    table(out,19.5,9.3,[.15,.34,.2,.15,.16])
+
+
+def filters():
+    global y
+    import json
+    data = json.loads((SIX/'summary.json').read_text())['models']
+    step = B/4
+    rect(M,y,B,82,navy)
+    for j,(key,cap) in enumerate([('total','Total of 2,080'),('six_sites','Six sites'),
+                                ('same_six','Same six sites'),('same_six_and_eleven_at_9','11 hits at site 9')]):
+        cx = M+(j+.5)*step
+        if j:
+            line(cx-step/2,y+13,cx-step/2,y+69,'#496676')
+        text(cx,y+39,data[key],"Bold",25,gold if j==3 else aqua,"center")
+        text(cx,y+62,cap,"Sans",9.2,white,"center")
+    y+=89
+
+
 def content(block):
     global y
     if block.startswith("## "):
@@ -323,6 +454,12 @@ def content(block):
         para(block[3:], "Sans", 9, 12.3, 9, grey)
     elif block.startswith("FIG "):
         {
+            "projection": projection,
+            "pair_positions": pair_positions,
+            "masses": masses,
+            "control_pairs": control_pairs,
+            "candidate_table": candidate_table,
+            "filters": filters,
             "edge_pair": edge_pair,
             "erasure": erasure,
             "diagonal": diagonal,
@@ -373,7 +510,7 @@ for page, body in enumerate(pages, 1):
     text(
         W - M,
         31,
-        "Research preprint    /    19 December 2026    /    v1.1",
+        "Research preprint    /    19 December 2026    /    v1.2",
         "Sans",
         8.3,
         grey,

@@ -53,6 +53,10 @@ def main():
         require(one["status"] == "unique" and one["models"][0]["vertices"] == n, "edge query")
     require(solve(343)["status"] == "inconsistent", "impossible edge count")
     require(solve(342, split, False)["status"] == "inconsistent", "conflicting readings")
+    print(subprocess.check_output(
+        [sys.executable, "-X", "utf8", "-B", "six-points/verify.py"],
+        cwd=ROOT, text=True, encoding="utf8"
+    ).strip())
     print(
         "PASS Gold edge: 51 models, 342 identifies one, 396 leaves three or two "
         "depending on the split, all 13 label erasures verified"

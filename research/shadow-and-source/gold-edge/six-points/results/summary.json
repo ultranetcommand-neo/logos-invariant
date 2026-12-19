@@ -1,0 +1,36 @@
+{
+  "edges": 144,
+  "grid_sites": 37,
+  "coordinates": [
+    9,
+    12,
+    15,
+    21,
+    24,
+    27
+  ],
+  "fans": [
+    {
+      "vertices": 12,
+      "triangles": 10,
+      "sampled_union": 6697,
+      "outside_edge": 6660,
+      "distinct_retained": 6,
+      "filtered_total": 6666
+    },
+    {
+      "vertices": 13,
+      "triangles": 11,
+      "sampled_union": 7363,
+      "outside_edge": 7326,
+      "distinct_retained": 6,
+      "filtered_total": 7332
+    }
+  ],
+  "models": {
+    "total": 51,
+    "six_sites": 10,
+    "same_six": 5,
+    "same_six_and_eleven_at_9": 1
+  }
+}

@@ -6,6 +6,8 @@ Matthew Scott Gibson · Crimson University · The Shadow and the Source · Appen
 
 A model selects whole layers of a simplex. On n vertices, choose a set R of sizes from 1 through n − 1. For each r in R include all r-element subsets exactly once. The face dimension is r − 1. Selecting triangles does not require selecting edges. Each distinct pair (n, R) counts once. Every edge is equivalent by symmetry.
 
+**Next experiment.** [Six points on the gold edge](six-points/README.md) compares projected face centers across the same 51 candidates. The command below runs both appendices.
+
 ## Reproduce in one command
 
 Run from the root of [logos-invariant](../../../README.md) with Python 3.11+ using the standard library.

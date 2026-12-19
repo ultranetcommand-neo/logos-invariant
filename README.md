@@ -6,6 +6,10 @@
 
 Matthew Scott Gibson · Crimson University
 
+**[Six points on the gold edge](research/shadow-and-source/gold-edge/six-points/README.md)** · [Illustrated paper, pages 13–15](research/shadow-and-source/The_Shadow_and_the_Source.pdf#page=13) · [Diagram](research/shadow-and-source/gold-edge/six-points/Six_Points.svg) · [Offline lab](research/shadow-and-source/gold-edge/six-points/Gold_Edge_Lab.html) · [Download the full study](https://github.com/ultranetcommand-neo/logos-invariant/raw/main/research/Gold_Edge_Six_Points.zip)
+
+Three pairs appear when the centers of faces with 2, 3 and 6 vertices project onto the 37-point edge. Five of 51 candidate models match the positions. Counting the hits at site 9 identifies one. The study also shows why retaining six sites gives 6,666 in 11D and how including nine-vertex faces changes that result.
+
 **[Can five readings reveal their order?](research/five-layer-reconstruction/README.md)** · [Two orders side by side](research/five-layer-reconstruction/two-orders.svg) · [Download the study ZIP](https://github.com/ultranetcommand-neo/logos-invariant/raw/main/research/five-layer-reconstruction/Five_Layer_Reconstruction.zip)
 
 Two orders in the first atlas profile share the same closure, largest internal jump and return. Across 28 profiles, five anonymous readings and five unordered jump lengths left two opposite directions every time. The sign of the longest jump resolved all 28 at full precision. Rounding the lengths to one decimal reduced unique recovery to eight.
@@ -65,9 +69,9 @@ John adds 39 rows. Their middle row is 93. The centroid of the full triangle lie
 
 Follow the 37 gold dots as the 73-row triangle folds into a tetrahedron. Two faces now share that edge. At 0:23 the film adds a fifth vertex in four dimensions and shows how a third face can share the same edge.
 
-**[Research notes · Itzhak Bars and the 13-vertex simplex](research/itzhak-bars/README.md)** — Why do the counts 78, 286 and 1,716 appear in both a 12-simplex and a proposal for two-time physics? Compare equation (10) with the face counts, check all 78 choices of edge and explore ten papers. [Two-page reading guide](research/itzhak-bars/Bars_Reading_Guide.pdf)
+**[Research notes · Itzhak Bars and the 13-vertex simplex](research/itzhak-bars/README.md)** — Why do the counts 78, 286 and 1,716 appear in both a 12-simplex and a proposal for two-time physics? Compare equation (10) with the face counts, check all 78 choices of edge and explore ten papers. [Three-page reading guide](research/itzhak-bars/Bars_Reading_Guide.pdf)
 
-**[The Shadow and the Source](research/shadow-and-source/README.md)** — A diagonal shadow with 37 marks admits 937,852,533,135 possible sources on a 4 × 4 × 4 grid. The [twelve-page preprint](research/shadow-and-source/The_Shadow_and_the_Source.pdf) and two offline labs show when extra views resolve the ambiguity and when even four views leave connectivity undecided.
+**[The Shadow and the Source](research/shadow-and-source/README.md)** — A diagonal shadow with 37 marks admits 937,852,533,135 possible sources on a 4 × 4 × 4 grid. The [fifteen-page preprint](research/shadow-and-source/The_Shadow_and_the_Source.pdf) and three offline labs show when extra views resolve the ambiguity and when even four views leave connectivity undecided.
 
 **[Spin ice · A sharp two-step bound](research/spin-ice/README.md)** — How far must a mobile defect travel before it can change its minority-spin label? Read the [eight-page preprint](research/spin-ice/Spin_Ice_Two_Step_Bound.pdf) and check all 19,683 local patterns, including the one that needs both hops.
 

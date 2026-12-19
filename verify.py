@@ -42,6 +42,10 @@ def main():
     print('PASS Hebrew samples, iota comparison and Matthew controls')
     print(run('geometry/verify.py', ROOT).strip())
     print(run('research/spin-ice/verify.py', ROOT).strip())
+    if (result['counted']['colossians'], result['omitted']['colossians']) != (6666, 6656):
+        raise ValueError('Colossians 1:17 comparison changed')
+    print(run('research/itzhak-bars/Check_Simplex_Counts.py', ROOT).strip().splitlines()[-1])
+    print(run('research/package_gold_edge.py', ROOT).strip())
     print(run('research/shadow-and-source/verify.py', ROOT).strip())
     print(run('research/shadow-and-source-ii/verify.py', ROOT).strip())
     print(run('research/translation-audit/verify.py', ROOT).strip())

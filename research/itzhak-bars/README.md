@@ -48,7 +48,13 @@ The [gold edge experiment](../shadow-and-source/gold-edge/README.md) reverses th
 
 The correspondence concerns index sets. It works without choosing a metric. The Euclidean simplex by itself supplies neither the spacetime signature nor the gauge constraints of two-time physics. The “shadows” in papers 08–09 describe different gauge choices. The film shows geometric projection.
 
-The earlier 37-point question uses an **11-simplex with 12 vertices**. Ten triangles share its marked edge, giving 37 + 10 × 666 = 6,697 sampled points. Getting 6,666 requires removing 31 points. This comparison counts whole faces of a **12-simplex with 13 vertices**. It gives no rule that selects those 31 sites. A proposed explanation would need to distinguish six sites on the sampled edge independently of the desired total.
+### Which six sites on the 37-point edge?
+
+[Appendix C](../shadow-and-source/The_Shadow_and_the_Source.pdf#page=13) projects the centers of faces with 2, 3 and 6 vertices onto CD. The positions away from the midpoint are 9, 12, 15, 21, 24 and 27 on a scale of 0 to 36. Including nine-vertex faces adds 16 and 20. [See the illustration and run the controls](../shadow-and-source/gold-edge/six-points/README.md).
+
+The **11-simplex with 12 vertices** has ten triangular grids sharing CD. Keeping all 6,660 off-edge samples and just the six sites gives 6,666 instead of 6,697. The **12-simplex with 13 vertices** has eleven such triangles and gives 7,332 under the same filter. We chose the filter after seeing the textual score. Equation (10) supplies the index sizes. The Euclidean projection and sample selection are additional assumptions.
+
+Rebuild the [three-page guide](Bars_Reading_Guide.pdf) with [build_guide.py](build_guide.py) and the [paper requirements](../shadow-and-source/paper/requirements.txt).
 
 ## Reading list
 
