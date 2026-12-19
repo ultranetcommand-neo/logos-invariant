@@ -1,0 +1,4 @@
+# Python 3.12. Core verification needs no installed packages.
+numpy==2.3.5
+scipy==1.17.0
+typst==0.15.2

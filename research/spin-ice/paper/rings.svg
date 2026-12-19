@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="225" viewBox="0 0 960 225">
+<rect width="960" height="225" fill="#f0f6f7"/>
+<line x1="160.000" y1="16.000" x2="229.282" y2="56.000" stroke="#b74116" stroke-linecap="round" stroke-width="7" stroke-dasharray="7 7"/>
+<line x1="229.282" y1="56.000" x2="229.282" y2="136.000" stroke="#aac1cd" stroke-linecap="round" stroke-width="3"/>
+<line x1="229.282" y1="136.000" x2="160.000" y2="176.000" stroke="#aac1cd" stroke-linecap="round" stroke-width="3"/>
+<line x1="160.000" y1="176.000" x2="90.718" y2="136.000" stroke="#aac1cd" stroke-linecap="round" stroke-width="3"/>
+<line x1="90.718" y1="136.000" x2="90.718" y2="56.000" stroke="#aac1cd" stroke-linecap="round" stroke-width="3"/>
+<line x1="90.718" y1="56.000" x2="160.000" y2="16.000" stroke="#aac1cd" stroke-linecap="round" stroke-width="3"/>
+<circle cx="160.000" cy="16.000" r="10" fill="#112f49" stroke="#f0f6f7" stroke-width="2.5"/>
+<path d="M229.282 42.000 l 14 14 -14 14 -14 -14 Z" fill="#b74116" stroke="#f0f6f7" stroke-width="2.5"/>
+<circle cx="229.282" cy="136.000" r="10" fill="#aac1cd" stroke="#f0f6f7" stroke-width="2.5"/>
+<circle cx="160.000" cy="176.000" r="10" fill="#aac1cd" stroke="#f0f6f7" stroke-width="2.5"/>
+<circle cx="90.718" cy="136.000" r="10" fill="#aac1cd" stroke="#f0f6f7" stroke-width="2.5"/>
+<circle cx="90.718" cy="56.000" r="10" fill="#aac1cd" stroke="#f0f6f7" stroke-width="2.5"/>
+<text x="160" y="210" font-size="20" font-family="Inter,Arial,sans-serif" font-weight="700" text-anchor="middle" fill="#112f49">D = 0     At the start</text>
+<line x1="320.000" y1="22.000" x2="320.000" y2="203.000" stroke="#cedfe3" stroke-linecap="round" stroke-width="2"/>
+<line x1="480.000" y1="16.000" x2="549.282" y2="56.000" stroke="#006d62" stroke-linecap="round" stroke-width="7"/>
+<line x1="549.282" y1="56.000" x2="549.282" y2="136.000" stroke="#b74116" stroke-linecap="round" stroke-width="7" stroke-dasharray="7 7"/>
+<line x1="549.282" y1="136.000" x2="480.000" y2="176.000" stroke="#aac1cd" stroke-linecap="round" stroke-width="3"/>
+<line x1="480.000" y1="176.000" x2="410.718" y2="136.000" stroke="#aac1cd" stroke-linecap="round" stroke-width="3"/>
+<line x1="410.718" y1="136.000" x2="410.718" y2="56.000" stroke="#aac1cd" stroke-linecap="round" stroke-width="3"/>
+<line x1="410.718" y1="56.000" x2="480.000" y2="16.000" stroke="#aac1cd" stroke-linecap="round" stroke-width="3"/>
+<circle cx="480.000" cy="16.000" r="10" fill="#112f49" stroke="#f0f6f7" stroke-width="2.5"/>
+<circle cx="549.282" cy="56.000" r="10" fill="#006d62" stroke="#f0f6f7" stroke-width="2.5"/>
+<path d="M549.282 122.000 l 14 14 -14 14 -14 -14 Z" fill="#b74116" stroke="#f0f6f7" stroke-width="2.5"/>
+<circle cx="480.000" cy="176.000" r="10" fill="#aac1cd" stroke="#f0f6f7" stroke-width="2.5"/>
+<circle cx="410.718" cy="136.000" r="10" fill="#aac1cd" stroke="#f0f6f7" stroke-width="2.5"/>
+<circle cx="410.718" cy="56.000" r="10" fill="#aac1cd" stroke="#f0f6f7" stroke-width="2.5"/>
+<text x="480" y="210" font-size="20" font-family="Inter,Arial,sans-serif" font-weight="700" text-anchor="middle" fill="#112f49">D = 1     One hop</text>
+<line x1="640.000" y1="22.000" x2="640.000" y2="203.000" stroke="#cedfe3" stroke-linecap="round" stroke-width="2"/>
+<line x1="800.000" y1="16.000" x2="869.282" y2="56.000" stroke="#006d62" stroke-linecap="round" stroke-width="7"/>
+<line x1="869.282" y1="56.000" x2="869.282" y2="136.000" stroke="#006d62" stroke-linecap="round" stroke-width="7"/>
+<line x1="869.282" y1="136.000" x2="800.000" y2="176.000" stroke="#b74116" stroke-linecap="round" stroke-width="7" stroke-dasharray="7 7"/>
+<line x1="800.000" y1="176.000" x2="730.718" y2="136.000" stroke="#aac1cd" stroke-linecap="round" stroke-width="3"/>
+<line x1="730.718" y1="136.000" x2="730.718" y2="56.000" stroke="#aac1cd" stroke-linecap="round" stroke-width="3"/>
+<line x1="730.718" y1="56.000" x2="800.000" y2="16.000" stroke="#aac1cd" stroke-linecap="round" stroke-width="3"/>
+<circle cx="800.000" cy="16.000" r="10" fill="#112f49" stroke="#f0f6f7" stroke-width="2.5"/>
+<circle cx="869.282" cy="56.000" r="10" fill="#006d62" stroke="#f0f6f7" stroke-width="2.5"/>
+<circle cx="869.282" cy="136.000" r="10" fill="#006d62" stroke="#f0f6f7" stroke-width="2.5"/>
+<path d="M800.000 162.000 l 14 14 -14 14 -14 -14 Z" fill="#b74116" stroke="#f0f6f7" stroke-width="2.5"/>
+<circle cx="730.718" cy="136.000" r="10" fill="#aac1cd" stroke="#f0f6f7" stroke-width="2.5"/>
+<circle cx="730.718" cy="56.000" r="10" fill="#aac1cd" stroke="#f0f6f7" stroke-width="2.5"/>
+<text x="800" y="210" font-size="20" font-family="Inter,Arial,sans-serif" font-weight="700" text-anchor="middle" fill="#112f49">D = 2     Two hops</text>
+</svg>

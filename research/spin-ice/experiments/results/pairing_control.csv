@@ -1,0 +1,7 @@
+order,true_zero,true_nonzero,false_nonzero,false_zero
+123,6,12,0,0
+132,2,8,4,4
+213,2,8,4,4
+231,0,6,6,6
+312,0,6,6,6
+321,2,8,4,4

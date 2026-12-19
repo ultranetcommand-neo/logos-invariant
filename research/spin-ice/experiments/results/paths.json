@@ -1,0 +1,46 @@
+{
+  "cube": {
+    "vertices": 16,
+    "edges": 32,
+    "neutral": 6,
+    "slice_edges": 12
+  },
+  "small_cell": {
+    "positive_hops": 6912,
+    "states": 2784,
+    "slow_tree_sizes": {
+      "1": 1120,
+      "3": 384,
+      "4": 128
+    }
+  },
+  "witness": {
+    "spins": 256,
+    "partner_distance": 7,
+    "tree_sites": 13,
+    "min_slow_steps_to_fast": 2,
+    "fast_choices_by_depth": {
+      "0": [
+        0
+      ],
+      "1": [
+        0,
+        0,
+        0
+      ],
+      "2": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "3": [
+        2,
+        2,
+        2
+      ]
+    }
+  }
+}

@@ -1,0 +1,422 @@
+{
+  "controllers": {
+    "either": {
+      "annihilation": {
+        "by_type_and_successor_distances": [
+          {
+            "distance": 3,
+            "states": 192,
+            "successor_distances": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "type": "adjacent_blocked"
+          },
+          {
+            "distance": 1,
+            "states": 1440,
+            "successor_distances": [
+              0,
+              2,
+              2,
+              2,
+              2
+            ],
+            "type": "adjacent_ready"
+          },
+          {
+            "distance": 2,
+            "states": 576,
+            "successor_distances": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "type": "nonadjacent"
+          },
+          {
+            "distance": 2,
+            "states": 576,
+            "successor_distances": [
+              1,
+              1,
+              1,
+              1,
+              3,
+              3
+            ],
+            "type": "nonadjacent"
+          }
+        ],
+        "shortest_flip_histogram": {
+          "1": 1440,
+          "2": 1152,
+          "3": 192
+        },
+        "uniform_seed_mean_random_flips": "53/5",
+        "uniform_seed_mean_shortest_flips": "1"
+      },
+      "translations_from_all_pairs": {
+        "choice_histogram": [
+          {
+            "states": 960,
+            "switches": 2,
+            "translations": 4
+          },
+          {
+            "states": 480,
+            "switches": 4,
+            "translations": 4
+          },
+          {
+            "states": 32,
+            "switches": 0,
+            "translations": 6
+          },
+          {
+            "states": 384,
+            "switches": 2,
+            "translations": 6
+          },
+          {
+            "states": 288,
+            "switches": 4,
+            "translations": 6
+          },
+          {
+            "states": 384,
+            "switches": 5,
+            "translations": 6
+          },
+          {
+            "states": 256,
+            "switches": 6,
+            "translations": 6
+          }
+        ],
+        "directed_translations": 13824,
+        "informed_switch_probability": "86/87",
+        "occurrences_per_word_pair_histogram": {
+          "768": 18
+        },
+        "ordered_outer_word_pairs": 18,
+        "preserve_Q0": 4608,
+        "states": 2784,
+        "states_with_switch": 2752,
+        "switch_Q6": 9216,
+        "uniform_switch_probability": "2/3"
+      },
+      "translations_from_seeds": {
+        "choice_histogram": [
+          {
+            "states": 960,
+            "switches": 2,
+            "translations": 4
+          },
+          {
+            "states": 480,
+            "switches": 4,
+            "translations": 4
+          }
+        ],
+        "directed_translations": 5760,
+        "informed_switch_probability": "1",
+        "occurrences_per_word_pair_histogram": {
+          "320": 18
+        },
+        "ordered_outer_word_pairs": 18,
+        "preserve_Q0": 1920,
+        "states": 1440,
+        "states_with_switch": 1440,
+        "switch_Q6": 3840,
+        "uniform_switch_probability": "2/3"
+      }
+    },
+    "negative": {
+      "annihilation": {
+        "by_type_and_successor_distances": [
+          {
+            "distance": 3,
+            "states": 192,
+            "successor_distances": [
+              2,
+              2,
+              2
+            ],
+            "type": "adjacent_blocked"
+          },
+          {
+            "distance": 1,
+            "states": 1440,
+            "successor_distances": [
+              0,
+              2,
+              2
+            ],
+            "type": "adjacent_ready"
+          },
+          {
+            "distance": 2,
+            "states": 576,
+            "successor_distances": [
+              1,
+              1,
+              1
+            ],
+            "type": "nonadjacent"
+          },
+          {
+            "distance": 2,
+            "states": 576,
+            "successor_distances": [
+              1,
+              1,
+              3
+            ],
+            "type": "nonadjacent"
+          }
+        ],
+        "shortest_flip_histogram": {
+          "1": 1440,
+          "2": 1152,
+          "3": 192
+        },
+        "uniform_seed_mean_random_flips": "29/5",
+        "uniform_seed_mean_shortest_flips": "1"
+      },
+      "translations_from_all_pairs": {
+        "choice_histogram": [
+          {
+            "states": 192,
+            "switches": 0,
+            "translations": 2
+          },
+          {
+            "states": 576,
+            "switches": 1,
+            "translations": 2
+          },
+          {
+            "states": 672,
+            "switches": 2,
+            "translations": 2
+          },
+          {
+            "states": 128,
+            "switches": 0,
+            "translations": 3
+          },
+          {
+            "states": 192,
+            "switches": 1,
+            "translations": 3
+          },
+          {
+            "states": 576,
+            "switches": 2,
+            "translations": 3
+          },
+          {
+            "states": 448,
+            "switches": 3,
+            "translations": 3
+          }
+        ],
+        "directed_translations": 6912,
+        "informed_switch_probability": "77/87",
+        "occurrences_per_word_pair_histogram": {
+          "768": 9
+        },
+        "ordered_outer_word_pairs": 9,
+        "preserve_Q0": 2304,
+        "states": 2784,
+        "states_with_switch": 2464,
+        "switch_Q6": 4608,
+        "uniform_switch_probability": "2/3"
+      },
+      "translations_from_seeds": {
+        "choice_histogram": [
+          {
+            "states": 192,
+            "switches": 0,
+            "translations": 2
+          },
+          {
+            "states": 576,
+            "switches": 1,
+            "translations": 2
+          },
+          {
+            "states": 672,
+            "switches": 2,
+            "translations": 2
+          }
+        ],
+        "directed_translations": 2880,
+        "informed_switch_probability": "13/15",
+        "occurrences_per_word_pair_histogram": {
+          "320": 9
+        },
+        "ordered_outer_word_pairs": 9,
+        "preserve_Q0": 960,
+        "states": 1440,
+        "states_with_switch": 1248,
+        "switch_Q6": 1920,
+        "uniform_switch_probability": "2/3"
+      }
+    },
+    "positive": {
+      "annihilation": {
+        "by_type_and_successor_distances": [
+          {
+            "distance": 3,
+            "states": 192,
+            "successor_distances": [
+              2,
+              2,
+              2
+            ],
+            "type": "adjacent_blocked"
+          },
+          {
+            "distance": 1,
+            "states": 1440,
+            "successor_distances": [
+              0,
+              2,
+              2
+            ],
+            "type": "adjacent_ready"
+          },
+          {
+            "distance": 2,
+            "states": 576,
+            "successor_distances": [
+              1,
+              1,
+              1
+            ],
+            "type": "nonadjacent"
+          },
+          {
+            "distance": 2,
+            "states": 576,
+            "successor_distances": [
+              1,
+              1,
+              3
+            ],
+            "type": "nonadjacent"
+          }
+        ],
+        "shortest_flip_histogram": {
+          "1": 1440,
+          "2": 1152,
+          "3": 192
+        },
+        "uniform_seed_mean_random_flips": "29/5",
+        "uniform_seed_mean_shortest_flips": "1"
+      },
+      "translations_from_all_pairs": {
+        "choice_histogram": [
+          {
+            "states": 192,
+            "switches": 0,
+            "translations": 2
+          },
+          {
+            "states": 576,
+            "switches": 1,
+            "translations": 2
+          },
+          {
+            "states": 672,
+            "switches": 2,
+            "translations": 2
+          },
+          {
+            "states": 128,
+            "switches": 0,
+            "translations": 3
+          },
+          {
+            "states": 192,
+            "switches": 1,
+            "translations": 3
+          },
+          {
+            "states": 576,
+            "switches": 2,
+            "translations": 3
+          },
+          {
+            "states": 448,
+            "switches": 3,
+            "translations": 3
+          }
+        ],
+        "directed_translations": 6912,
+        "informed_switch_probability": "77/87",
+        "occurrences_per_word_pair_histogram": {
+          "768": 9
+        },
+        "ordered_outer_word_pairs": 9,
+        "preserve_Q0": 2304,
+        "states": 2784,
+        "states_with_switch": 2464,
+        "switch_Q6": 4608,
+        "uniform_switch_probability": "2/3"
+      },
+      "translations_from_seeds": {
+        "choice_histogram": [
+          {
+            "states": 192,
+            "switches": 0,
+            "translations": 2
+          },
+          {
+            "states": 576,
+            "switches": 1,
+            "translations": 2
+          },
+          {
+            "states": 672,
+            "switches": 2,
+            "translations": 2
+          }
+        ],
+        "directed_translations": 2880,
+        "informed_switch_probability": "13/15",
+        "occurrences_per_word_pair_histogram": {
+          "320": 9
+        },
+        "ordered_outer_word_pairs": 9,
+        "preserve_Q0": 960,
+        "states": 1440,
+        "states_with_switch": 1248,
+        "switch_Q6": 1920,
+        "uniform_switch_probability": "2/3"
+      }
+    }
+  },
+  "ice_states": 90,
+  "one_flip_seeds": 1440,
+  "pair_states": 2784,
+  "pair_types": {
+    "adjacent_blocked": 192,
+    "adjacent_ready": 1440,
+    "nonadjacent": 1152
+  },
+  "spin_states": 65536,
+  "states_per_ordered_site_pair_histogram": {
+    "48": 24,
+    "51": 32
+  }
+}

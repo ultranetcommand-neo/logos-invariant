@@ -40,6 +40,7 @@ def main():
         raise ValueError('Text or geometry totals differ')
     print('PASS Hebrew samples, iota comparison and Matthew controls')
     print(run('geometry/verify.py', ROOT).strip())
+    print(run('research/spin-ice/verify.py', ROOT).strip())
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
         for path in ('textual','datasets'):

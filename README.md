@@ -49,6 +49,8 @@ Follow the 37 gold dots as the 73-row triangle folds into a tetrahedron. Two fac
 
 **[Research notes · Itzhak Bars and the 13-vertex simplex](research/itzhak-bars/README.md)** — Why do the counts 78, 286 and 1,716 appear in both a 12-simplex and a proposal for two-time physics? Compare equation (10) with the face counts, check all 78 choices of edge and explore ten papers. [Two-page reading guide](research/itzhak-bars/Bars_Reading_Guide.pdf)
 
+**[Spin ice · A sharp two-step bound](research/spin-ice/README.md)** — How far must a mobile defect travel before it can change its minority-spin label? Read the [eight-page preprint](research/spin-ice/Spin_Ice_Two_Step_Bound.pdf) and check all 19,683 local patterns, including the one that needs both hops.
+
 ## Which joint stops the rocking?
 
 Remove the central 666 joints from a 73-row triangular framework, fix the bottom row and allow the pins to turn. The upper patch can rock. Of 666 possible single restorations, either upper corner independently braces the structure. The [proof](geometry/README.md) explains why the mechanism also works at other odd sizes.
@@ -69,7 +71,7 @@ Use Python 3.11 or newer with the standard library. From a checkout or extracted
 python verify.py
 ```
 
-This checks hashes, repeats the text and mechanical experiments, rebuilds the ordered chains and checks the Bayesian calculations by two methods. It writes intermediate files in a temporary directory. To independently rescore all 137,554 words and regenerate the keyword markers, obtain the [pinned Greek source](textual/README.md#reproduce) and run from this directory.
+This checks hashes, repeats the text and mechanical experiments, runs the [offline spin-ice checks](research/spin-ice/README.md#check-the-paper), rebuilds the ordered chains and checks the Bayesian calculations by two methods. It writes intermediate files in a temporary directory. To independently rescore all 137,554 words and regenerate the keyword markers, obtain the [pinned Greek source](textual/README.md#reproduce) and run from this directory.
 
 ```sh
 python verify.py --source ../sblgnt-source

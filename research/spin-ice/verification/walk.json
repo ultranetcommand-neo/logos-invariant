@@ -1,0 +1,15 @@
+{
+  "checks_by_distance": {
+    "0": 18954,
+    "1": 728,
+    "2": 1
+  },
+  "reference_sites": 13,
+  "reference_mean_hops": 3,
+  "reference_symmetries": 96,
+  "routes_per_symmetry": 6,
+  "path_lengths_checked": [
+    1,
+    24
+  ]
+}
