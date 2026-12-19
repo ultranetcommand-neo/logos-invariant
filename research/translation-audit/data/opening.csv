@@ -1,0 +1,14 @@
+channel,reference,words,letters_excluding_subscript,scheme,value
+Hebrew,Genesis 1:1,7,28,Hebrew standard,2701
+Greek,Genesis 1:1,10,38,Greek with iota subscript,3167
+Greek,John 1:1,17,51,Greek with iota subscript,3627
+KJV,Genesis 1:1,10,44,English reverse,777
+KJV,John 1:1,17,60,English reverse,925
+NASB1995,Genesis 1:1,10,45,English reverse,785
+NASB1995,John 1:1,17,60,English reverse,925
+ESV,Genesis 1:1,10,45,English reverse,785
+ESV,John 1:1,17,60,English reverse,925
+NIV,Genesis 1:1,10,45,English reverse,785
+NIV,John 1:1,17,60,English reverse,925
+NLT,Genesis 1:1,10,45,English reverse,785
+NLT,John 1:1,17,68,English reverse,1051

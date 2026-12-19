@@ -6,6 +6,10 @@
 
 Matthew Scott Gibson · Crimson University
 
+**[What survives translation?](research/translation-audit/README.md)** · [Download the study ZIP](https://github.com/ultranetcommand-neo/logos-invariant/raw/main/research/translation-audit/Translation_Audit.zip) · [Interactive report](research/translation-audit/What_Survives_Translation.html) · [All 124 pairs](research/translation-audit/data/scores.csv) · [The 15 occurrences of “taste”](research/translation-audit/Taste_Translation_Comparison.md)
+
+Can a quotation identify its source after translation? We compared 111 New Testament passages with 88 candidates from Genesis and Psalms. At a minimum of four consecutive words, the Greek comparison and all five English versions identified [the same unique listed source in 39 cases](research/translation-audit/data/stable.csv). Psalm 119 shows how the initials change across languages. Extract the ZIP and open the HTML report locally to explore the results.
+
 **[The Shadow and the Source II](research/shadow-and-source-ii/README.md)** · [Preprint](research/shadow-and-source-ii/The_Shadow_and_the_Source_II.pdf) · [Reproduce all 40,219 cases](research/shadow-and-source-ii/LEDGERS.md) · [Word scores and verb lemmas](research/shadow-and-source-ii/data/words.csv.gz)
 
 Two Greek verses have the same totals under both iota rules. An earlier opening in 1 Peter distinguishes them. Of 40,219 comparisons, 3,627 share a verb. Excluding 13 comparisons of an opening with its own verse leaves 3,614. All five rare-verb matches survive, including the link between Matthew 27:34 and 1 Peter 2:3.
@@ -83,7 +87,7 @@ Use Python 3.11 or newer with the standard library. From a checkout or extracted
 python verify.py
 ```
 
-This checks hashes, repeats the text and mechanical experiments, runs the [spin-ice checks](research/spin-ice/README.md#check-the-paper) and [shadow reconstruction tests](research/shadow-and-source/README.md#reproduce-the-paper), rebuilds the ordered chains and checks the Bayesian calculations by two methods. It writes intermediate files in a temporary directory. To independently rescore all 137,554 words and regenerate the keyword markers, obtain the [pinned Greek source](textual/README.md#reproduce) and run from this directory.
+This checks hashes, repeats the text and mechanical experiments, runs the [spin-ice checks](research/spin-ice/README.md#check-the-paper), [shadow reconstruction tests](research/shadow-and-source/README.md#reproduce-the-paper) and [translation checks](research/translation-audit/README.md#files-and-replay), rebuilds the ordered chains and checks the Bayesian calculations by two methods. It writes intermediate files in a temporary directory. To independently rescore all 137,554 words and regenerate the keyword markers, obtain the [pinned Greek source](textual/README.md#reproduce) and run from this directory.
 
 ```sh
 python verify.py --source ../sblgnt-source
