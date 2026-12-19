@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Cite the preprint and identify the commit used for replication."
+title: "The Shadow and the Source: When can a finite lattice be recovered from its projections?"
+type: software
+version: "1.0.0"
+date-released: 2026-12-18
+authors:
+  - family-names: Gibson
+    given-names: Matthew Scott
+    affiliation: Crimson Symphony Media LLC
+    orcid: "https://orcid.org/0009-0001-4167-201X"
+repository-code: "https://github.com/ultranetcommand-neo/logos-invariant"
+url: "https://github.com/ultranetcommand-neo/logos-invariant/tree/main/research/shadow-and-source"
+preferred-citation:
+  type: report
+  title: "The Shadow and the Source: When can a finite lattice be recovered from its projections?"
+  authors:
+    - family-names: Gibson
+      given-names: Matthew Scott
+      orcid: "https://orcid.org/0009-0001-4167-201X"
+  year: 2026
+  institution:
+    name: "Crimson Symphony Media LLC"
+  url: "https://github.com/ultranetcommand-neo/logos-invariant/blob/main/research/shadow-and-source/The_Shadow_and_the_Source.pdf"

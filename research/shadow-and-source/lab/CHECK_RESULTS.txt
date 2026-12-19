@@ -1,0 +1,20 @@
+python -B verify_python.py
+2 sites per edge {1: 6, 2: 1} 3 2 bits
+3 sites per edge {1: 12, 2: 6, 3: 1} 5103 13 bits
+4 sites per edge {1: 18, 2: 12, 3: 6, 4: 1} 937852533135 40 bits
+Boundary check - two different 124-point sources on side five share both images.
+01-shadow-only.json possible 937852533135 points 37 64 match False
+02-same-depths.json possible 2 points 39 39 match False
+03-second-view.json possible 1 points 39 39 match True
+04-correct-guess.json possible 937852533135 points 37 64 match True
+PASS - 4 trials and 33 dimension rows. This is a geometry check, not a full file validator.
+
+node verify-shadow.mjs
+1200 source and instrument cases passed, all 33 size and dimension pairs passed. Tamper rejected.
+
+node examples.mjs
+01-shadow-only remaining 937852533135 match false unique false
+02-same-depths remaining 937852533135 -> 11943936 -> 3 -> 2 match false unique false
+03-second-view remaining 937852533135 -> 11943936 -> 3 -> 2 -> 1 match true unique true
+04-correct-guess remaining 937852533135 match true unique false
+PASS · 4 synthetic trials, 33 dimension rows, edited verdict rejected.

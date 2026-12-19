@@ -1,0 +1,283 @@
+{
+  "B": [
+    4,
+    2,
+    3
+  ],
+  "C": [
+    24,
+    26,
+    13
+  ],
+  "diagonal": [
+    1,
+    1,
+    1
+  ],
+  "grids": [
+    {
+      "B_ambiguous_sites_in_diagonal_interiors": 0,
+      "B_double_rays": 0,
+      "B_pixels": 8,
+      "C_pixels": 8,
+      "both_full_images_sources": "1",
+      "diagonal_pixels": 7,
+      "forward_displacements_at_exact_angle": [],
+      "full_diagonal_sources": "3",
+      "n": 2,
+      "nonzero_displacements_tested": 26,
+      "sites": 8
+    },
+    {
+      "B_ambiguous_sites_in_diagonal_interiors": 0,
+      "B_double_rays": 0,
+      "B_pixels": 27,
+      "C_pixels": 27,
+      "both_full_images_sources": "1",
+      "diagonal_pixels": 19,
+      "forward_displacements_at_exact_angle": [],
+      "full_diagonal_sources": "5103",
+      "n": 3,
+      "nonzero_displacements_tested": 124,
+      "sites": 27
+    },
+    {
+      "B_ambiguous_sites_in_diagonal_interiors": 0,
+      "B_double_rays": 0,
+      "B_pixels": 64,
+      "C_pixels": 64,
+      "both_full_images_sources": "1",
+      "diagonal_pixels": 37,
+      "forward_displacements_at_exact_angle": [],
+      "full_diagonal_sources": "937852533135",
+      "n": 4,
+      "nonzero_displacements_tested": 342,
+      "sites": 64
+    },
+    {
+      "B_ambiguous_sites_in_diagonal_interiors": 0,
+      "B_double_rays": 6,
+      "B_pixels": 119,
+      "C_pixels": 125,
+      "both_full_images_sources": "729",
+      "diagonal_pixels": 61,
+      "forward_displacements_at_exact_angle": [
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          4,
+          3
+        ],
+        [
+          3,
+          2,
+          4
+        ],
+        [
+          3,
+          4,
+          2
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          2
+        ]
+      ],
+      "full_diagonal_sources": "1893513096606932254220484375",
+      "n": 5,
+      "nonzero_displacements_tested": 728,
+      "sites": 125
+    },
+    {
+      "B_ambiguous_sites_in_diagonal_interiors": 12,
+      "B_double_rays": 24,
+      "B_pixels": 192,
+      "C_pixels": 216,
+      "both_full_images_sources": "282429536481",
+      "diagonal_pixels": 91,
+      "forward_displacements_at_exact_angle": [
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          4,
+          3
+        ],
+        [
+          3,
+          2,
+          4
+        ],
+        [
+          3,
+          4,
+          2
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          2
+        ]
+      ],
+      "full_diagonal_sources": "3336419529599667355241244612465787369736593505859375",
+      "n": 6,
+      "nonzero_displacements_tested": 1330,
+      "sites": 216
+    }
+  ],
+  "witnesses": [
+    {
+      "equal": {
+        "B": true,
+        "counts": false,
+        "diagonal": true,
+        "first": false,
+        "last": false
+      },
+      "n": 5,
+      "occupied": 124,
+      "omissions_matching_all_left_data": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "omissions_matching_left_images_and_counts": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          4,
+          4
+        ]
+      ],
+      "omitted_left": [
+        0,
+        0,
+        0
+      ],
+      "omitted_right": [
+        4,
+        2,
+        3
+      ]
+    },
+    {
+      "equal": {
+        "B": true,
+        "counts": true,
+        "diagonal": true,
+        "first": false,
+        "last": false
+      },
+      "n": 5,
+      "occupied": 124,
+      "omissions_matching_all_left_data": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "omissions_matching_left_images_and_counts": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          4,
+          4
+        ]
+      ],
+      "omitted_left": [
+        0,
+        0,
+        0
+      ],
+      "omitted_right": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "equal": {
+        "B": true,
+        "counts": true,
+        "diagonal": true,
+        "first": true,
+        "last": true
+      },
+      "n": 6,
+      "occupied": 215,
+      "omissions_matching_all_left_data": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4
+        ]
+      ],
+      "omissions_matching_left_images_and_counts": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          4,
+          4,
+          4
+        ],
+        [
+          5,
+          5,
+          5
+        ]
+      ],
+      "omitted_left": [
+        1,
+        1,
+        1
+      ],
+      "omitted_right": [
+        4,
+        4,
+        4
+      ]
+    }
+  ]
+}

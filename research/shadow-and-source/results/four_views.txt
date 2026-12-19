@@ -1,0 +1,11 @@
+Diagonal ray lengths: {1: 18, 2: 12, 3: 6, 4: 1}
+Full diagonal support, unknown size: 937852533135
+37 points, support only, diagonal then +z, +y, +x: [11943936, 6422528, 3583104, 2113064]
+Exact line counts for the constructed pair: [11943936, 63, 5, 2]
+Three-face control, exact diagonal and z counts: 1
+Source A and B below use xyz coordinates in the range 0 to 3.
+A edges, component sizes, isolated points: (54, [35, 1, 1], [(0, 0, 0), (2, 2, 3)])
+A 000 003 011 012 013 020 021 022 023 030 031 032 033 101 102 103 110 113 120 121 130 200 201 202 203 210 211 220 223 230 300 301 302 303 310 320 330
+B edges, component sizes, isolated points: (51, [37], [])
+B 002 003 010 011 013 020 021 022 023 030 031 032 033 100 101 103 111 112 120 123 130 200 201 202 203 210 213 220 221 230 300 301 302 303 310 320 330
+PASS. Of the two solutions only A occupies (0,0,0).

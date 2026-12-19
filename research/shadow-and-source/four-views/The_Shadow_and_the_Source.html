@@ -1,0 +1,108 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Shadow and the Source · Four views</title>
+<style>
+*{box-sizing:border-box}body{background:#091423;color:#eef6f9;margin:0;font:16px/1.46 system-ui,-apple-system,sans-serif}main{max-width:1050px;margin:auto;padding:32px clamp(14px,4vw,46px)}
+header,.row,.legend{display:flex;gap:12px;justify-content:space-between;align-items:center;flex-wrap:wrap}header{border-bottom:1px solid #375065;padding-bottom:14px;color:#75e3cc}
+.k,header{font:bold 11px ui-monospace,monospace;letter-spacing:1.6px;text-transform:uppercase}.soft,p,summary{color:#b8c8da}
+h1{font:normal clamp(34px,5vw,56px)/1.1 Georgia,serif;margin:27px 0 9px;letter-spacing:-1px}p{margin:7px 0 18px}button{font:600 14px system-ui;color:#c4d6e8;cursor:pointer;background:#112239;border:1px solid #344b63;padding:10px 15px;border-radius:8px;transition:background .15s}
+button:hover{background:#254662}button[aria-pressed=true]{color:#071721;background:#83e7d2;border-color:#83e7d2}button:focus-visible,summary:focus-visible{outline:3px solid #ffca72;outline-offset:4px}
+#bar{display:flex;gap:6px;flex-wrap:wrap}.compare{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}article{background:#101f32;border:1px solid #294056;border-radius:14px;padding:16px;text-align:center}h2{font-size:17px;margin:0;letter-spacing:.2px}svg{width:100%;display:block;max-height:306px;margin:0 auto}
+figcaption{font-size:14px;color:#c0cedd;margin-top:4px}.legend{justify-content:center;color:#c3d4e7;font-size:14px;padding:12px 0 16px}.teal{color:#80e7d2}.gold{color:#ffcf87}.tag{color:#8dabc9}
+.panel{border-top:1px solid #375065;margin:3px 0 0;padding:18px 0}.seq{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin:14px 0}.seq div{padding:13px 14px;background:#122238;border-radius:9px;border-bottom:3px solid #32516a}.seq div.on{border-color:#83e7d2;background:#163442}
+small{display:block;color:#bed0e4;font-size:13px}.num{font-size:clamp(19px,3vw,27px);font-weight:600;font-variant-numeric:tabular-nums}.check{font-weight:600;color:#83e7d2;font-size:14px;cursor:pointer}.sub{font-size:14px;margin:8px 0 16px}summary{cursor:pointer;font-size:14px}details p{font-size:14px}
+@media(max-width:620px){.compare{gap:6px}article{padding:10px 3px}button{font-size:12px;padding:9px 10px}h2{font-size:14px}figcaption{font-size:12px}.seq{grid-template-columns:1fr 1fr}.legend{font-size:12px}header{font-size:10px}.panel{padding:13px 0}main{padding-top:18px}}
+</style></head><body><main>
+<header><span>Logos Invariant &nbsp; / &nbsp; Geometry lab</span><span class="tag">4 × 4 × 4 &nbsp; · &nbsp; 37 occupied sites</span></header>
+<h1>The Shadow and the Source</h1>
+<p>Can four exact shadows tell you whether all 37 points are connected? Compare the line counts, then reveal the layers.</p>
+<div class="row"><div id="bar" role="group" aria-label="View"></div><button id="reveal" class="gold">Reveal layers</button></div>
+<div class="compare" aria-live="polite">
+<article><h2>Source A</h2><div id="a"></div><figcaption id="ac"></figcaption></article>
+<article><h2>Source B</h2><div id="b"></div><figcaption id="bc"></figcaption></article></div>
+<div class="legend" id="legend"></div>
+<div class="panel"><div class="row"><b>How many sources still fit?</b><label class="check"><input type="checkbox" id="counts" checked> Use counts per line</label></div>
+<div class="seq" id="seq"></div>
+<p class="sub" id="explain"></p><button id="probe">Probe the corner (0, 0, 0)</button>
+<p class="sub gold" id="answer" aria-live="polite"></p>
+<details><summary>How to read the experiment</summary>
+<p>Each site is empty or occupied. Coordinates run from 0 to 3 and the frame is fixed. The diagonal groups points by (x − z, y − z). Its 37 rays have a single point each. There are 18 rays of length one, 12 of length two, six of length three, and one of length four. Multiplying the lengths gives the first count.</p>
+<p>The three other views group sites by (x, y), (x, z) and (y, z). Columns increase to the right and rows increase upward. Each displayed view shows its own measurements. The four totals below the plots accumulate observations from left to right. With counts enabled, a search chooses one point per diagonal ray and discards any choice that exceeds an observed line count. With counts disabled, a calculation groups partial solutions by the lines they occupy.</p>
+<p>In layer view, an edge joins any two points one unit apart along x, y or z. The drawn segments show links within a slice. Occupied sites in matching positions on consecutive slices are linked too. The program computes connected components using all three directions. The two sources share 29 sites. The other eight selections are complementary parity choices in a box and its diagonal translate.</p>
+<p>The experiment uses two constructed sources. The original three adjacent faces and full cube share the diagonal outline. They are distinguishable as soon as you can count the points behind each dot. The companion verify_shadows.py reproduces the counts independently.</p>
+</details></div></main>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), range=n=>Array.from({length:n},(_,i)=>i);
+const cube=range(64).map(i=>[i>>4,(i>>2)&3,i&3]);
+const lines=([x,y,z])=>[[x-z,y-z],[x,y],[x,z],[y,z]], addr=p=>p.join('');
+const keys=([x,y,z])=>[7*(x-z+3)+y-z+3,4*x+y,4*x+z,4*y+z];
+const rays=new Map();
+for(const p of cube){let k=keys(p)[0];if(!rays.has(k))rays.set(k,[]);rays.get(k).push(p)}
+const R=[...rays.values()].sort((a,b)=>a.length-b.length);
+function source(phase){return R.map(r=>{
+ let corner=r.find(([x,y,z])=>x<2&&y<2&&z%2===0);
+ if(!corner)return r[0];let [x,y,z]=corner,s=(x+y+z/2+phase)%2;
+ return corner.map(i=>i+s);
+})}
+const pair=[source(0),source(1)];
+function net(V){let E=[],N=V.map(()=>[]);
+ for(let i=0;i<V.length;i++)for(let j=0;j<i;j++)if(V[i].reduce((s,t,k)=>s+Math.abs(t-V[j][k]),0)===1){E.push([i,j]);N[i].push(j);N[j].push(i)}
+ let seen=new Set(),sizes=[];for(let i=0;i<V.length;i++)if(!seen.has(i)){let q=[i],n=0;seen.add(i);while(q.length){let u=q.pop();n++;for(let w of N[u])if(!seen.has(w)){q.push(w);seen.add(w)}}sizes.push(n)}
+ return {E,N,sizes:sizes.sort((a,b)=>b-a)}
+}
+const nets=pair.map(net);
+function hist(V){const a=[Array(49).fill(0),...range(3).map(()=>Array(16).fill(0))];for(const p of V)keys(p).forEach((k,i)=>a[i][k]++);return a}
+const histograms=pair.map(hist);
+if(JSON.stringify(histograms[0])!==JSON.stringify(histograms[1]))throw Error('Views disagree');
+const choices=R.map(r=>r.map(p=>keys(p).slice(1))),n0=R.reduce((a,r)=>a*r.length,1);
+function exact(n){const c=histograms[0].slice(1).map(a=>a.slice());
+ function visit(i){if(i===R.length)return 1;let total=0;
+ next:for(let row of choices[i]){for(let j=0;j<n;j++)if(c[j][row[j]]===0)continue next;
+ for(let j=0;j<n;j++)c[j][row[j]]--;total+=visit(i+1);for(let j=0;j<n;j++)c[j][row[j]]++}
+ return total}return visit(0)}
+function support(){
+ // All 12 perimeter pixels in each axial view are forced by singleton rays.
+ const pixels=[5,6,9,10], masks=choices.map(r=>r.map(row=>row.reduce((m,v,i)=>{
+ let k=pixels.indexOf(v);return k<0?m:m|(1<<(4*i+k))},0)));
+ for(let i=0;i<3;i++)for(let k=0;k<16;k++)if(!pixels.includes(k)&&!choices.some(r=>r.length===1&&r[0][i]===k))throw Error('Unexpected exterior');
+ let d=new Float64Array(4096);d[0]=1;for(let r of masks){let e=new Float64Array(4096);for(let i=0;i<4096;i++)if(d[i])for(let m of r)e[i|m]+=d[i];d=e}
+ return [0,15,255,4095].map(f=>d.reduce((s,c,i)=>s+((i&f)===f?c:0),0))
+}
+const totals=[n0,exact(1),exact(2),exact(3)],silhouettes=support();
+let view=0,probe=false;
+const names=['Diagonal','Z view','Y view','X view'],ink='#83e7d2',gold='#ffcb7a',muted='#53718b';
+const circle=(x,y,r,c)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'"/>';
+const label=(x,y,t,c,size)=>'<text text-anchor="middle" x="'+x+'" y="'+y+'" fill="'+c+'" font-size="'+size+'" font-weight="650">'+t+'</text>';
+function draw(side){
+ const id=side?'b':'a',V=pair[side],net=nets[side],counts=$('counts').checked;
+ let s='<svg viewBox="0 0 380 300" role="img" aria-label="'+(view===4?'Four slices showing individual sites':names[view]+' projection')+'">';
+ if(view<4){let H=histograms[side][view];H.forEach((v,k)=>{if(!v)return;
+ let a=view?Math.floor(k/4):Math.floor(k/7)-3,b=view?k%4:k%7-3;
+ let x=view?190+68*(a-1.5):190+42*(a-b/2),y=view?150-68*(b-1.5):150-42*Math.sqrt(.75)*b;
+ s+=circle(x,y,view?23:15,ink);
+ if(counts)s+=label(x,y+(view?7:6),v,'#0a2331',view?20:17)
+ });$(id+'c').textContent=H.filter(Boolean).length+' occupied lines'+(counts?' · 37 points':'')}
+ else{
+ const pos=([x,y,z])=>[51+171*(z%2)+35*x,128+146*Math.floor(z/2)-30*y];
+ for(let z=0;z<4;z++)s+=label(99+171*(z%2),16+146*Math.floor(z/2),'z = '+z,'#acc6db',14);
+ for(const p of cube)s+=circle(...pos(p),3,muted);
+ for(const [i,j] of net.E)if(V[i][2]===V[j][2]){let [x,y]=pos(V[i]),[a,b]=pos(V[j]);s+='<path d="M'+x+' '+y+' L'+a+' '+b+'" stroke="#4e9d9c" stroke-width="3"/>'}
+ V.forEach((p,i)=>s+=circle(...pos(p),8,net.N[i].length?ink:gold));
+ if(probe)s+='<circle cx="51" cy="128" r="13" stroke="white" stroke-width="2" fill="none"/>';
+ $(id+'c').textContent=net.E.length+' links · '+(net.sizes.length===1?'all 37 connected':'35 connected + 2 isolated')
+ }
+ $(id).innerHTML=s+'</svg>'
+}
+function render(){
+ const c=$('counts').checked,values=c?totals:silhouettes;
+ [...$('bar').children,$('reveal')].forEach((b,i)=>b.setAttribute('aria-pressed',String(view===i)));
+ draw(0);draw(1);
+ $('legend').innerHTML=view===4?'<span class="teal">● Connected to a neighbor</span><span class="gold">● Isolated</span><span>· Empty</span>':(c?'Every line count matches.':'Every occupied position matches.');
+ $('seq').innerHTML=values.map((v,i)=>'<div class="'+(i===view?'on':'')+'"><small>'+['Diagonal','Add Z','Add Y','Add X'][i]+'</small><span class="num">'+v.toLocaleString('en-US')+'</span></div>').join('');
+ $('explain').textContent=c?'Each view narrows the set of possible 37-point arrangements. With all four views, A and B are the only two solutions.':'The point total is still fixed at 37. Hiding the counts leaves more than two million solutions even after four views.';
+ $('answer').textContent=probe?'The white ring marks the origin. A occupies it and B leaves it empty. '+(c?'That single yes-or-no answer resolves the remaining ambiguity.':'This separates the pair. Other sources may still match the silhouettes.'):'';
+ $('probe').textContent=probe?'Clear probe':'Probe the corner (0, 0, 0)';
+}
+names.forEach((s,i)=>{let b=document.createElement('button');b.textContent=s;b.onclick=()=>{view=i;probe=false;render()};$('bar').appendChild(b)});
+$('counts').onchange=render;$('reveal').onclick=()=>{view=4;render()};$('probe').onclick=()=>{view=4;probe=!probe;render()};render()
+</script></body></html>
