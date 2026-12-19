@@ -39,6 +39,14 @@ John adds 39 rows. Their middle row is 93. The centroid of the full triangle lie
 
 <img src="figures/T112_Three_Centers.png" width="540" alt="Three measures of center marked on the 112-row triangle">
 
+## Row 37 · The Fold and the Shadow
+
+[![Watch the 40-second film. Three faces fold around the purple base along the gold row and two other hinges.](videos/row-37.jpg)](https://github.com/ultranetcommand-neo/logos-invariant/raw/refs/heads/main/videos/Row_37_The_Fold_and_the_Shadow.mp4)
+
+[**Watch the film**](https://github.com/ultranetcommand-neo/logos-invariant/raw/refs/heads/main/videos/Row_37_The_Fold_and_the_Shadow.mp4) · [Scene guide and point counts](videos/README.md) · 40 seconds
+
+Follow the 37 gold dots as the 73-row triangle folds into a tetrahedron. Two faces now share that edge. At 0:23 the film adds a fifth vertex in four dimensions and shows how a third face can share the same edge.
+
 ## Which joint stops the rocking?
 
 Remove the central 666 joints from a 73-row triangular framework, fix the bottom row and allow the pins to turn. The upper patch can rock. Of 666 possible single restorations, either upper corner independently braces the structure. The [proof](geometry/README.md) explains why the mechanism also works at other odd sizes.

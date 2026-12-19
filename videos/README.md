@@ -1,0 +1,37 @@
+# Row 37 · The Fold and the Shadow
+
+[**Watch the film**](https://github.com/ultranetcommand-neo/logos-invariant/raw/refs/heads/main/videos/Row_37_The_Fold_and_the_Shadow.mp4) · [MP4 on GitHub](Row_37_The_Fold_and_the_Shadow.mp4) · 40 seconds · 1080p at 60 fps · 8.7 MB · On-screen captions and music
+
+[![Three turquoise triangles rise around a purple triangular base. The gold row stays on the hinge.](row-37.jpg)](https://github.com/ultranetcommand-neo/logos-invariant/raw/refs/heads/main/videos/Row_37_The_Fold_and_the_Shadow.mp4)
+
+**Follow the gold line.** It starts as the middle row of the Genesis 1:1 triangle. It becomes a hinge, then an edge shared by two faces of a tetrahedron. Adding a fifth vertex in four dimensions gives that same edge a third face.
+
+## What to watch for
+
+| Time | Geometry |
+| --- | --- |
+| 0:00–0:06 | The [Hebrew letter values](../experiments/audit.py#L10-L27) give 2,701 points in 73 rows. Each side spans 72 equal intervals. Connect the three side midpoints. Each crease spans 36 intervals, or **37 dots** including both ends. |
+| 0:06–0:14 | The purple triangle **BCD** stays in place. The three outer faces rotate through **109.47°** from flat. Their tips meet at **A**. |
+| 0:14–0:23 | The closed tetrahedron turns. Look for the two faces that meet along the gold edge **CD**. Their opposite corners are **A** and **B**. |
+| 0:23–0:31 | The physical fold is complete. The film introduces a fourth spatial coordinate and places **E** one edge length from each of A, B, C and D. This constructs a regular **5-cell** (4-simplex). **CDE** joins **ACD** and **BCD** along CD. |
+| 0:31–0:35 | As the 5-cell rotates in four dimensions, all ten edges stay equal in length. The screen shows a two-dimensional projection, so some edges appear to stretch or shrink. |
+| 0:35–0:40 | Each of the five tetrahedral cells has a center. Joining those centers gives the smaller orange **dual 5-cell**. |
+
+## Where the points go
+
+Count the gold row once and the flat triangle holds **4 × 666 + 37 = 2,701** dots. The fold brings dots on different outer edges together. The closed surface has 4 vertices, 35 interior dots on each of 6 edges and 595 interior dots on each of 4 faces. That gives **4 + 6 × 35 + 4 × 595 = 2,594** distinct positions.
+
+The midpoint fold works for any equilateral triangle. The Genesis total sets the lattice size here. A regular 5-cell is one possible extension of the tetrahedron. The geometry alone cannot establish whether the text was composed with this construction in mind.
+
+## How this relates to the cornerstone experiment
+
+The film keeps the central triangle and folds the outer faces around it. The [cornerstone experiment](../geometry/README.md) removes the central 666 points and keeps the frame flat. We can compare the remaining frame with the three faces that share CD by placing 37 dots on each edge.
+
+| Configuration | Distinct points | Nearest-neighbor links |
+| --- | ---: | ---: |
+| Flat frame after removal | 2,701 − 666 = 2,035 | 5,780 |
+| Three faces joined along CD | 37 + 3 × 666 = 2,035 | 5,922 |
+
+The two layouts use the same number of points. To see why the links differ, follow either lower patch of the flat frame. It touches the gold row through just one bar. To make that patch a complete face, place its 36-dot side alongside the gold row. Each of the 36 dots needs two links to the row. Keeping the original bar leaves **71 new links per patch**, or **142** in all.
+
+This comparison counts all bars, including the 70 between fixed points on the bottom row. The [rigidity calculation](../geometry/README.md#numerical-cross-check) omits those 70 constraints, leaving 5,710 equations. The film does not simulate adding the 142 links.
