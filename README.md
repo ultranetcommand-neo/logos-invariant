@@ -47,6 +47,8 @@ John adds 39 rows. Their middle row is 93. The centroid of the full triangle lie
 
 Follow the 37 gold dots as the 73-row triangle folds into a tetrahedron. Two faces now share that edge. At 0:23 the film adds a fifth vertex in four dimensions and shows how a third face can share the same edge.
 
+**[Research notes · Itzhak Bars and the 13-vertex simplex](research/itzhak-bars/README.md)** — Why do the counts 78, 286 and 1,716 appear in both a 12-simplex and a proposal for two-time physics? Compare equation (10) with the face counts, check all 78 choices of edge and explore ten papers. [Two-page reading guide](research/itzhak-bars/Bars_Reading_Guide.pdf)
+
 ## Which joint stops the rocking?
 
 Remove the central 666 joints from a 73-row triangular framework, fix the bottom row and allow the pins to turn. The upper patch can rock. Of 666 possible single restorations, either upper corner independently braces the structure. The [proof](geometry/README.md) explains why the mechanism also works at other odd sizes.

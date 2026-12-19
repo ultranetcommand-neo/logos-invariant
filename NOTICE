@@ -2,3 +2,12 @@ The Logos Invariant • Matthew Scott Gibson
 
 The Apache-2.0 license applies to the Python software. Textual and mechanical verifiers and their reference files are adapted from ultranetcommand-neo/zero-drift-information-audit, commit eb6f5d7318d42f02b51bb14db230cea76e7d878e. Documentation was adapted and the analyses extended. See datasets/README.md for sources. The original numeric data and derived numeric tables carry CC BY 4.0 attribution. MorphGNT lemma extracts retain upstream share-alike terms. No additional license is granted here for original artwork or other writings.
 https://creativecommons.org/licenses/by/4.0/
+
+Third-party article in research/itzhak-bars/PhysRevD.110.045010.pdf
+
+Itzhak Bars and Sophia D. Singh, “Locally scale invariant Chern-Simons actions in 3+1 dimensions and their emergence from (4+2)-dimensional 2T physics,” Physical Review D 110, 045010 (2024).
+https://doi.org/10.1103/PhysRevD.110.045010
+Published by the American Physical Society. The publisher PDF is reproduced unchanged under Creative Commons Attribution 4.0 International.
+https://creativecommons.org/licenses/by/4.0/
+Source https://harvest.aps.org/v2/journals/articles/10.1103/PhysRevD.110.045010/fulltext
+The accompanying simplex comparison is independent work by this project. No endorsement by the authors or publisher is implied.
