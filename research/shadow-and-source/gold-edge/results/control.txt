@@ -1,0 +1,9 @@
+Models giving 2080 faces: 51
+Models also giving the fixed three-way split: 16
+Both endpoints: 342 | total and both only: 1
+With the three-way split: [(13, (2, 3, 6))]
+Both endpoints: 396 | total and both only: 3
+With the three-way split: [(12, (2, 3, 5, 6, 10, 11)), (13, (3, 6, 11))]
+All 13 erasures give exactly the same 2080 subsets after relabelling.
+Was the edge itself selected? 12 labels: yes. 13 labels: no.
+PASS

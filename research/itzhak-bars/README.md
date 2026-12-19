@@ -40,6 +40,10 @@ python -B research/itzhak-bars/Check_Simplex_Counts.py
 
 The script enumerates the subsets for each of the 78 edges and compares each cell against its binomial formula. **Every edge gives the same split.** Relabeling vertices leaves the count unchanged.
 
+## Can we recover the original ranks?
+
+The [gold edge experiment](../shadow-and-source/gold-edge/README.md) reverses the calculation. With 2,080 selected faces, 51 candidate models fit. A count of 342 containing both endpoints recovers 13 labels and ranks 2, 3, 6 without supplying the three-way split. At 396 the same search finds three alternatives. Supplying the split leaves two. [Inspect all 51 rows](../shadow-and-source/gold-edge/results/models.csv) or [read the paper](../shadow-and-source/The_Shadow_and_the_Source.pdf#page=11).
+
 ## What the comparison establishes
 
 The correspondence concerns index sets. It works without choosing a metric. The Euclidean simplex by itself supplies neither the spacetime signature nor the gauge constraints of two-time physics. The “shadows” in papers 08–09 describe different gauge choices. The film shows geometric projection.

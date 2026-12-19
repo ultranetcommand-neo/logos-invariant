@@ -6,6 +6,10 @@
 
 Matthew Scott Gibson · Crimson University
 
+**[Gold edge challenge · 342 vs. 396](research/shadow-and-source/gold-edge/README.md)** · [Run the test](research/shadow-and-source/gold-edge/CHALLENGE.md) · [All 51 models](research/shadow-and-source/gold-edge/results/models.csv) · [Paper, Appendix B](research/shadow-and-source/The_Shadow_and_the_Source.pdf#page=11)
+
+A total of 2,080 selected faces and 342 through one edge identify a single model under the complete-layer rules. Change 342 to 396 and three models fit. An extra three-way count narrows those three to two. One yes-or-no question to the original source separates the pair.
+
 This project investigates relationships between the language of Scripture, number, geometry and mechanical rigidity. The theological question motivates the search. The repository gives readers the inputs, code and comparison tests to judge each result themselves.
 
 [Eight experiments](experiments/README.md) · [Statistical methods](methodology/analysis.md) · [Data sources](datasets/README.md) · [Inside the Logos Invariant — T112](https://doi.org/10.5281/zenodo.25332606) · [The Logos Invariant Checksum](https://doi.org/10.5281/zenodo.24849764)
@@ -49,7 +53,7 @@ Follow the 37 gold dots as the 73-row triangle folds into a tetrahedron. Two fac
 
 **[Research notes · Itzhak Bars and the 13-vertex simplex](research/itzhak-bars/README.md)** — Why do the counts 78, 286 and 1,716 appear in both a 12-simplex and a proposal for two-time physics? Compare equation (10) with the face counts, check all 78 choices of edge and explore ten papers. [Two-page reading guide](research/itzhak-bars/Bars_Reading_Guide.pdf)
 
-**[The Shadow and the Source](research/shadow-and-source/README.md)** — A diagonal shadow with 37 marks admits 937,852,533,135 possible sources on a 4 × 4 × 4 grid. The [ten-page preprint](research/shadow-and-source/The_Shadow_and_the_Source.pdf) and two offline labs show when extra views resolve the ambiguity and when even four views leave connectivity undecided.
+**[The Shadow and the Source](research/shadow-and-source/README.md)** — A diagonal shadow with 37 marks admits 937,852,533,135 possible sources on a 4 × 4 × 4 grid. The [twelve-page preprint](research/shadow-and-source/The_Shadow_and_the_Source.pdf) and two offline labs show when extra views resolve the ambiguity and when even four views leave connectivity undecided.
 
 **[Spin ice · A sharp two-step bound](research/spin-ice/README.md)** — How far must a mobile defect travel before it can change its minority-spin label? Read the [eight-page preprint](research/spin-ice/Spin_Ice_Two_Step_Bound.pdf) and check all 19,683 local patterns, including the one that needs both hops.
 

@@ -8,6 +8,7 @@ import re
 import sys
 from pathlib import Path
 from itertools import product
+from math import comb
 
 from reportlab.pdfbase import pdfmetrics as fm
 from reportlab.pdfbase.ttfonts import TTFont
@@ -45,7 +46,9 @@ pages = source.strip().split("\n---\n")
 out = BASE / "The_Shadow_and_the_Source.pdf"
 c = Canvas(str(out), pagesize=A4, invariant=1, pageCompression=1)
 c.setTitle("The Shadow and the Source | Identifiability on finite lattices")
-c.setSubject("Binary projections, finite pixels, line sums and connectedness")
+c.setSubject(
+    "Binary projections, finite pixels, line sums, connectedness and simplex reconstruction"
+)
 c.setAuthor("Matthew Scott Gibson")
 
 
@@ -261,6 +264,44 @@ def pixel_table():
     table(data, 17, 8.9, [0.13, 0.13, 0.15, 0.16, 0.21, 0.22])
 
 
+def edge_pair():
+    with (BASE / "gold-edge/results/models.csv").open(encoding="utf8") as src:
+        rows = [r for r in csv.DictReader(src) if r["c_only"] == "528" and r["both"] == "396"]
+    if len(rows) != 2:
+        raise ValueError("Expected two models for the ambiguity test")
+    data = [["Vertices", "Sizes R", "Both", "Triangle", "Edge selected?"]]
+    for row in rows:
+        data.append(
+            [
+                row["vertices"],
+                ", ".join(row["ranks"].split()),
+                row["both"],
+                row["triangle"],
+                "Yes" if int(row["edge_selected"]) else "No",
+            ]
+        )
+    table(data, 19, 9, [0.16, 0.29, 0.14, 0.17, 0.24])
+
+
+def erasure():
+    global y
+    rect(M, y, B, 94, sky)
+    for k, r in enumerate((3, 6, 11)):
+        cx = M + (k + 0.5) * B / 3
+        if k:
+            line(cx - B / 6, y + 10, cx - B / 6, y + 84)
+        text(cx, y + 18, f"Size {r}   ({comb(13,r):,})", "Bold", 10.3, navy, "center")
+        dot(cx, y + 27, 3, navy)
+        for step, label, color in [(-1, "Contained it", teal), (1, "Lacked it", rust)]:
+            x = cx + step * 39
+            size = r - int(step == -1)
+            line(cx, y + 30, x, y + 49, color, 1.2)
+            dot(x, y + 49, 2.6, color)
+            text(x, y + 64, label, "Sans", 8.2, grey, "center")
+            text(x, y + 79, f"{size}   ({comb(12,size):,})", "Bold", 10, color, "center")
+    y += 101
+
+
 def content(block):
     global y
     if block.startswith("## "):
@@ -282,6 +323,8 @@ def content(block):
         para(block[3:], "Sans", 9, 12.3, 9, grey)
     elif block.startswith("FIG "):
         {
+            "edge_pair": edge_pair,
+            "erasure": erasure,
             "diagonal": diagonal,
             "center": center,
             "networks": networks,
@@ -330,7 +373,7 @@ for page, body in enumerate(pages, 1):
     text(
         W - M,
         31,
-        "Research preprint    /    18 December 2026    /    v1.0",
+        "Research preprint    /    19 December 2026    /    v1.1",
         "Sans",
         8.3,
         grey,

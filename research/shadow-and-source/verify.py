@@ -117,6 +117,7 @@ def main():
     ):
         compare(*pair)
     check_paper()
+    print(run(*PYTHON, "gold-edge/verify.py").strip())
     if args.full:
         node = shutil.which("node")
         if not node:

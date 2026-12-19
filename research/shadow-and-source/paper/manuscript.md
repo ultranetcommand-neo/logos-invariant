@@ -10,11 +10,11 @@ FIG diagonal
 
 Which features of a discrete object can an observer recover from its shadows? We study binary occupancy on a known cubic lattice. A fully lit diagonal image of a cube with four sites per edge admits 937,852,533,135 sources. Measuring the size and endpoints of every stack still leaves 125,047,004,418 sources in indistinguishable pairs. A second camera directed along (4, 2, 3) distinguishes all sites through side four. On side five, both images together can admit 729 sources. On side six we construct two 215-point sources that also agree in all three stack measurements.
 
-For a square-pixel version of the second camera, we prove a sharp pitch bound for recovery at every sensor alignment on sides three and four. We exhaust 5,103 sources at 192 settings. At pitch 0.5, a half-pixel vertical shift raises the number of uniquely determined sources from 162 to 5,103. A separate four-view experiment gives two sources with identical line counts and different connectivity. These examples show how to decide when a measurement supports a particular conclusion and when to ask another question.
+For a square-pixel version of the second camera, we prove a sharp pitch bound for recovery at every sensor alignment on sides three and four. We exhaust 5,103 sources at 192 settings. At pitch 0.5, a half-pixel vertical shift raises the number of uniquely determined sources from 162 to 5,103. A separate four-view experiment gives two sources with identical line counts and different connectivity. A final inverse search in Appendix B recovers a unique simplex model from 2,080 selected faces and 342 containing a fixed edge. A control admits two different vertex counts even with an additional reading.
 
 ## What the observer knows
 
-A source is a subset of a labelled grid. Each site holds at most one point. Orientation, scale, grid origin and camera geometry are known except in the offset test on page 10. All primary rays are occupied. We impose no shape, connectivity or symmetry constraint. The same geometric object at a different set of coordinates counts separately. Unless explicitly stated, the observer has no point total.
+In the lattice experiments, a source is a subset of a labelled grid. Each site holds at most one point. Orientation, scale, grid origin and camera geometry are known except in the offset test on page 10. All primary rays are occupied. We impose no shape, connectivity or symmetry constraint. The same geometric object at a different set of coordinates counts separately. Unless explicitly stated, the observer has no point total.
 
 We call a source **identifiable** if it is the only admissible source that could have produced the observations. A property is identifiable if it takes the same value on every compatible source. The distinction matters when a decision depends on only part of a reconstruction.
 
@@ -278,3 +278,69 @@ REF |[3] A. Laurentini. The visual hull concept for silhouette-based image under
 REF |[4] M. S. Gibson. Inside the Logos Invariant — T112. Zenodo. Prior project and numerical motivation.|https://doi.org/10.5281/zenodo.25332606
 
 :: Research disclosure. The binary feasible set is related to silhouette intersection [3]. This paper presents specific constructions and finite tests within established fields. It makes no claim of priority. OpenAI ChatGPT assisted with analysis, programs, checks, figures and drafting. The computations are reproducibility checks within one project. Independent peer review and physical tests remain open.
+
+---
+11   /   Appendix B     •     The gold edge
+
+# Which simplex produced these counts?
+
+Suppose an observer knows how many faces were selected and how many contain a particular edge. Can the observer recover the number of vertices and the selected face sizes? Here the number of vertices is unknown. The data are incidence counts on sets of labels.
+
+## The rules of the search
+
+Choose n vertices and a set R of distinct sizes from 1 through n − 1. Selecting size r includes every r-element subset exactly once. Such a face has dimension r − 1. Selecting a triangle does not require selecting its edges. Each pair (n, R) is one model. Mark two distinct vertices C and D. Symmetry makes every choice of edge equivalent. Let B be the number of selected faces containing both C and D.
+
+> Total = Σ C(n, r)        B = Σ C(n − 2, r − 2)        C only = Σ C(n − 2, r − 1)
+
+Here C(a, b) counts b-element subsets of a labels, with zero for an invalid size. Sum over r in R. There are as many D-only faces as C-only faces. The three-way split groups together faces containing both or neither endpoint in the middle.
+
+## Reconstructing a known example
+
+Bars, Deliduman and Minic [5] use antisymmetric tensors with 2, 3 and 6 indices in 13 dimensions. Each set of distinct indices labels an independent component. Using these sets as faces gives 78 + 286 + 1,716 = 2,080. Fixing both endpoints leaves 1 + 11 + 330 = 342. We computed this extra reading from the known example, then withheld n and R during the search.
+
+|0.48|0.19|0.33|
+|Readings supplied|Models left|Vertex counts|
+|2,080 total|51|12, 13, 64, 65, 1,040, 2,080|
+|Total and split (528, 1,024, 528)|16|12, 13|
+|Total and B = 342|1|13|
+|Total and B = 396|3|12, 13|
+|Total, split and B = 396|2|12, 13|
+
+:: Table 7. Each row starts from the full search space. The third row omits the split entirely. Only R = {2, 3, 6} survives. Its four counts, in the order C only, both, neither and D only, are 528, 342, 682 and 528. Combining the middle entries recovers the omitted split.
+
+**Why the search ends.** Each nonempty proper layer costs at least n faces, so 2 ≤ n ≤ 2,080. For n ≥ 66 even the two-label layer exceeds the total. Only the singletons and their complements can fit. For smaller n, enumerate every combination of affordable layers. Independent enumeration grouped complementary layers of equal size and reproduced all 51 models.
+
+**A weaker reading.** Among the 16 models with the specified split, only one has fewer than one sixth of its selected faces through the edge. We chose this threshold after seeing the results. The test needs the split. With only the total, even the model consisting of 2,080 singletons satisfies the threshold.
+
+REF |[5] I. Bars, C. Deliduman and D. Minic. Lifting M-theory to Two-Time Physics (1999), pp. 4–5, equations (10), (11), (13) and (15). The inverse search and edge test are our constructions.|https://arxiv.org/pdf/hep-th/9904063#page=4
+
+---
+12   /   Appendix B     •     The ambiguity control
+
+# When one more bit is necessary
+
+Keeping the total and three-way split fixed, change the number of faces containing both endpoints from 342 to 396. Two models remain. Both give the four readings (528, 396, 628, 528). Even counting the faces through a fixed triangle gives 166 in either model.
+
+FIG edge_pair
+
+:: Table 8. R lists the number of vertices in each selected layer. The last column asks whether the two-label face {C, D} itself was selected. A larger face containing both labels also contributes to B.
+
+## How two different sources give the same observation
+
+In the 13-vertex model hide any one label. Remove it wherever it appears and retain every resulting subset. A size-r layer gives all size-r subsets on the remaining labels from faces that lacked the hidden label. It also gives all size-(r − 1) subsets from faces that contained it.
+
+FIG erasure
+
+:: Figure 5. Each original layer splits in two. The numbers in parentheses count faces after the label is erased. The six output layers are disjoint and together contain 2,080 distinct subsets.
+
+The observer receives exactly the 12-vertex family. We verified this equality with multiplicities for all 13 choices of hidden label after renumbering. The operation forgets a label. It differs from the camera projections on pages 1–7.
+
+**Ask the source whether the marked edge itself was selected.** The 12-vertex model includes all 66 edges. The 13-vertex model includes none. No computation on the shared observation can distinguish them. For this pair, one truthful yes-or-no answer from the original source is necessary and sufficient.
+
+## How often is one edge count enough?
+
+The 51 models yield 30 distinct values of B. Sixteen values identify one model each. Eight values occur twice, five occur three times and one occurs four times. The nearest competing value to 342 is 386. The 396 case was chosen after enumeration to test ambiguity. These are exact comparisons in the stated family. They establish no spacetime signature, dynamics or performance of deployed AI systems.
+
+**Application to Q.** A solver given only the total and B = 396 should return three possibilities. With the split, it should return two and request the original edge reading. If the source is unavailable, the answer remains ambiguous. This is a test a caller can score without trusting a model’s confidence.
+
+:: Reproduce Appendix B with python -B gold-edge/verify.py from the study directory. The file gold-edge/results/models.csv lists all candidates. The 342 test followed a suggestion by Grok in discussion with the author. The executable checks provide the evidence.

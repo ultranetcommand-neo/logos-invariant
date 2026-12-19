@@ -1,0 +1,23 @@
+Total-only models: 51
+Models matching the three counts: 16
+ n   sizes                   both   neither
+13   (2, 3, 6)                342     682
+12   (1, 2, 3, 5, 6, 10)      386     638
+12   (2, 3, 5, 6, 10, 11)     396     628
+13   (3, 6, 11)               396     628
+13   (2, 3, 7)                474     550
+12   (1, 2, 5, 6, 9, 10)      496     528
+13   (2, 6, 10)               496     528
+12   (2, 5, 6, 9, 10, 11)     506     518
+12   (1, 2, 3, 6, 7, 10)      518     506
+12   (2, 3, 6, 7, 10, 11)     528     496
+13   (3, 7, 11)               528     496
+13   (6, 10, 11)              550     474
+12   (1, 2, 6, 7, 9, 10)      628     396
+13   (2, 7, 10)               628     396
+12   (2, 6, 7, 9, 10, 11)     638     386
+13   (7, 10, 11)              682     342
+Refined observation (C only, both, neither, D only): 528 342 682 528
+Only survivor: (13, (2, 3, 6), 342, 682)
+Same survivor if we only reveal that fewer than 1/6 contain both.
+PASS. This distinguishes this target within the declared family.

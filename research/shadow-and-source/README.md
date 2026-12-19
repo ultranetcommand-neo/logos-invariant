@@ -2,11 +2,17 @@
 
 **When can a finite lattice be recovered from its projections?**
 
-Matthew Scott Gibson · Crimson University · Crimson Symphony Media LLC · CU-SHADOW-01 · Research preprint · 18 December 2026
+Matthew Scott Gibson · Crimson University · Crimson Symphony Media LLC · CU-SHADOW-01 · Research preprint · 19 December 2026 · v1.1
 
-[Read the ten-page paper](The_Shadow_and_the_Source.pdf) · [Start the experiment](lab/START_HERE.md) · [Inspect the results](results/) · [Cite this study](CITATION.cff)
+[Read the twelve-page paper](The_Shadow_and_the_Source.pdf) · [Start the experiment](lab/START_HERE.md) · [Inspect the results](results/) · [Cite this study](CITATION.cff)
 
 A camera looking along the body diagonal of a labelled 4 × 4 × 4 lattice sees 37 marks. The nearest three faces could be occupied, the whole cube could be full, or the camera could be looking at one of **937,852,533,135** compatible sources. The lab asks which measurement would tell you what was actually there.
+
+## Gold edge challenge
+
+[Start with the question](gold-edge/CHALLENGE.md) · [Explanation and commands](gold-edge/README.md) · [All 51 candidates](gold-edge/results/models.csv)
+
+Pages 11–12 reverse the simplex face counts. With 2,080 selected faces, a count of 342 containing both endpoints of a marked edge uniquely identifies 13 vertices and the sizes 2, 3 and 6. At 396 the solver reports three alternatives. Adding the split (528, 1,024, 528) leaves two. The downloadable scripts test every admissible vertex count and all 13 label erasures for the ambiguous pair.
 
 ## Try both experiments
 
@@ -28,6 +34,8 @@ Download the raw HTML file from GitHub and open it locally in a modern browser. 
 | 7 | Four directions admit 2,113,064 solutions given binary images and the total of 37. Exact line counts reduce this to two sources with different connectivity. | [Coordinates, edges and components](results/four_views.txt) |
 | 8 | The arithmetic motivating the study and a proposed decision rule for Q are separated from the reconstruction results. | [Derivation](lab/MATH_AND_METHOD.md) · [Manuscript](paper/manuscript.md) |
 | 10 | Pooling all 16 offsets lost zero previously unique trials at every sampled pitch. Assuming zero offset instead made 76,545 of 81,648 trials inconsistent at pitch 0.5. | [Unknown and assumed offsets](results/phases.csv) |
+| 11 | The 342 count identifies one of 51 models. The omitted split follows from the recovered model. | [All ranks and endpoint counts](gold-edge/results/models.csv) |
+| 12 | Two different vertex counts fit the 396 case with the split. One additional bit from the source resolves the tie. | [Erasure check](gold-edge/results/control.txt) |
 
 **What the sensor reads.** The primary diagonal image is fully lit. The secondary camera uses half-open square pixels with a binary occupancy reading. The two offset columns in pixels.csv are integers in quarter-pixel units. At pitch 0.5 the settings (0, 0), (0, 2) and (1, 0) identify 162, 5,103 and 0 sources respectively. The sweep is synthetic and exhaustive for these settings. The clean exact-camera lab does not simulate this sensor.
 
@@ -47,7 +55,7 @@ For the second sensor implementation and the JavaScript tests, install Node.js (
 python -B verify.py --full
 ```
 
-The checks read both checksum lists and regenerate the result files in memory. [audit_lab.py](audit_lab.py) checks 18,802 observation groups and the four trials. [cameras.py](cameras.py) tests exact directions and the three deletion pairs. [verify_shadows.py](four-views/verify_shadows.py) checks the four-view construction. [pixels.py](pixels.py) and [phases.py](phases.py) use integer arithmetic. [pixel_reference.py](pixel_reference.py) generates explicit signed images and checks every floor by integer inequalities. The JavaScript checks compare regenerated examples, test 1,200 cases and reject altered records. See [the lab verification notes](lab/VERIFICATION.md) for the trial format.
+The checks read both checksum lists and regenerate the result files in memory. The [gold edge verifier](gold-edge/verify.py) also compares independent enumerations and checks the solver on unique, ambiguous and inconsistent readings. [audit_lab.py](audit_lab.py) checks 18,802 observation groups and the four trials. [cameras.py](cameras.py) tests exact directions and the three deletion pairs. [verify_shadows.py](four-views/verify_shadows.py) checks the four-view construction. [pixels.py](pixels.py) and [phases.py](phases.py) use integer arithmetic. [pixel_reference.py](pixel_reference.py) generates explicit signed images and checks every floor by integer inequalities. The JavaScript checks compare regenerated examples, test 1,200 cases and reject altered records. See [the lab verification notes](lab/VERIFICATION.md) for the trial format.
 
 To typeset the PDF in a working copy, use the bundled fonts and the pinned ReportLab version. The builder writes the PDF in this directory. Run the file checks before rebuilding, since PDF bytes can vary across environments.
 
@@ -56,7 +64,7 @@ python -m pip install -r paper/requirements.txt
 python -B paper/build.py
 ```
 
-The [manuscript source](paper/manuscript.md) uses page separators, figure directives and table width rows interpreted by [build.py](paper/build.py). The builder draws vector figures from the geometry and result tables. Preserve the study folder layout for offline replication.
+The [manuscript source](paper/manuscript.md) uses page separators, figure directives and table width rows interpreted by [build.py](paper/build.py). The builder draws vector figures from the geometry and result tables, including the simplex comparison in Appendix B. Preserve the study folder layout for offline replication.
 
 ## Scope and provenance
 
@@ -65,3 +73,8 @@ The source family has binary occupancy, a known grid and a fixed primary image. 
 The original lab HTML, modules, screenshots, records and verification programs are retained. The two introductory notes clarify the scope of the camera results. The private review prompt is omitted and the public lab manifest has been regenerated. The four-view demonstration and the independent reproduction scripts are alongside the original lab. ChatGPT assisted with analysis, drafting, code and checks. This preprint has not undergone peer review.
 
 Use the [repository licence](https://github.com/ultranetcommand-neo/logos-invariant/blob/main/LICENSE) and [notice](https://github.com/ultranetcommand-neo/logos-invariant/blob/main/NOTICE) for the applicable terms. The [font directory](paper/fonts/) includes the Inter and Lora licence texts. Cite the preprint and record the Git commit for the exact files used.
+
+## Revision history
+
+- **19 December 2026 · v1.1** adds the gold edge experiments, Appendix B, all 51 models, a solver and automatic replication checks. Pages 1–10 retain the previous lattice results.
+- [18 December 2026 · v1.0](https://github.com/ultranetcommand-neo/logos-invariant/tree/0fc6be3f0d09af52a28fa103a1197428b4a2d8ab/research/shadow-and-source) contains the original lattice study and two offline browser labs.
