@@ -1,0 +1,124 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Do four conditions determine the IT³ sites?</title><style>
+*{box-sizing:border-box}body{margin:0;font:17px/1.55 system-ui,sans-serif;color:#183238;background:#f7f5ee}header,.diagram{background:#112e39;color:#fbf9ea}main,header>div{max-width:1010px;margin:auto;padding:32px 28px}header>div{padding-block:43px}h1,h2,h3{line-height:1.12;margin:16px 0 22px;text-wrap:balance}h1,h2{font-family:Georgia,serif;font-weight:400}h1{font-size:clamp(36px,5.1vw,59px);max-width:875px}h2{font-size:clamp(28px,3.7vw,39px)}h3{font-size:20px;margin-top:25px}header p{font:21px/1.48 Georgia,serif;max-width:810px;margin-bottom:0}section{margin:0 0 36px;padding-block:16px 26px;border-bottom:1px solid #cecfc4}.eyebrow{font:bold 12px/1.4 system-ui;letter-spacing:.135em;text-transform:uppercase;color:#12695c}header .eyebrow,.diagram .eyebrow{color:#f6c96b}p{max-width:870px}a{color:#12685b;text-underline-offset:3px}.callout{padding:15px 20px;border-left:4px solid #bd8034;background:#f2e9d5;margin:23px 0}.diagram{display:grid;grid-template-columns:1.1fr 1fr;border-radius:14px;align-items:center;gap:20px;padding:20px 26px 24px}svg{width:100%;display:block}.diagram p{font-size:15px;color:#dfedec}.diagram h3{color:#ffcf78}.diagram button{font:inherit;font-size:14px;color:white;border-radius:5px;border:1px solid #56808e;padding:8px;background:transparent;cursor:pointer}.diagram button[aria-pressed=true]{color:#112e39;background:#ffd686;border-color:#ffd686}input{accent-color:#49d6c3;width:100%}.buttons{display:flex;gap:6px;flex-wrap:wrap}.small,small{font-size:14px}table{border-collapse:collapse;width:100%;font-size:15px;font-variant-numeric:tabular-nums}td,th{border-bottom:1px solid #d2d3c8;padding:10px 9px;text-align:left;vertical-align:top}thead{background:#e2eae3}td:first-child{font-weight:bold}summary{cursor:pointer;color:#12685b;font-weight:650}details{margin:15px 0;padding:14px;background:#f0f1e9;border-radius:7px}details p{font-size:16px}.formula{font:19px/1.55 Georgia,serif;display:block;background:#e8eee7;padding:12px 15px;overflow-wrap:anywhere}footer{font-size:14px}strong{color:#125e52}.cols{display:grid;grid-template-columns:1fr 1fr;gap:25px}.cols p{font-size:16px}.cols div{border-top:3px solid #1a8274}code{overflow-wrap:anywhere} @media(max-width:710px){main,header>div{padding:20px 15px}body{font-size:16px}table{font-size:13px}td,th{padding:7px 4px;overflow-wrap:anywhere}.diagram,.cols{grid-template-columns:1fr;gap:8px}.diagram{padding:12px 14px}h3{margin-top:15px}svg{max-width:400px;margin:auto}.compact{table-layout:fixed}.compact th:first-child{width:25%}} @media print{.diagram,header{print-color-adjust:exact}table,.diagram{break-inside:avoid}summary{color:#183238}}
+</style></head><body>
+<header><div><div class="eyebrow">Independent calculation &nbsp; / &nbsp; 19 December 2026</div><h1>Do four physical conditions determine the 36 IT³ sites?</h1><p>Two different placements of the secondary sites give the same count of wells, saddles and peaks. The geometric ambiguity survives the full point potential on a fixed sphere. Its extension to celestial mechanics remains open.</p></div></header>
+<main>
+<section><div class="eyebrow">01 &nbsp; / &nbsp; The inverse problem</div><h2>Keep the vertices. Move the other 24 points.</h2>
+<p>Victor Logvinovich’s <a href="https://zenodo.org/records/21625774">field-equations paper</a> and <a href="https://zenodo.org/records/21627201">Micro–Macro Bridge</a> describe a configuration compatible with four conditions. The papers qualify the claim as “unique known” and distinguish necessary conditions from a proof of uniqueness. This experiment asks whether those conditions can locate the sites independently.</p>
+<div class="diagram"><div><svg viewBox="0 0 400 400" role="img" aria-label="Rotatable projection of the cuboctahedron and the secondary sites"><circle cx="200" cy="200" r="182" fill="#163946" stroke="#446673"/><g id="wires"></g></svg>
+<label class="small">Rotate both shells <input id="turn" aria-label="Rotation angle" type="range" min="0" max="360" value="28"></label>
+</div><div><div class="eyebrow">Compare site positions</div><h3 id="title">Published midpoints</h3>
+<div class="buttons"><button aria-pressed="true">Published</button><button aria-pressed="false">Model F</button><button aria-pressed="false">Model G</button></div>
+<p><span style="color:#ffce72">● 12 fixed vertices</span> &nbsp; <span style="color:#66e3cd">◆ 24 secondary sites</span></p>
+<p id="info" aria-live="polite"></p>
+<p>The thin lines connect the original vertices. Only the published placement puts the secondary points on those lines. Dimmed markers are on the far side. We use the radii of the vertices and edge midpoints in the geometric construction.</p></div></div>
+<p>The 12 primary sites are the signed permutations of (1, 1, 0)/√2. The 24 secondary sites are all signed permutations of a unit direction multiplied by √3/2, preserving the published midpoint radius. A signed permutation reorders coordinates and independently changes their signs. All three layouts retain full octahedral symmetry.</p>
+<table class="compact"><thead><tr><th>Layout</th><th>Secondary direction</th><th>Angle to nearest axis</th><th>Mass ratio μ</th></tr></thead><tbody>
+<tr><td>Published</td><td>(2, 1, 1)/√6</td><td>35.264°</td><td>−0.093894</td></tr>
+<tr><td>F</td><td>(1, √2, √2)/√5</td><td>50.768°</td><td>0.065436</td></tr>
+<tr><td>G</td><td>(√2, √5, √5)/√12</td><td>49.797°</td><td>0.139931</td></tr>
+</tbody></table>
+<p class="small">Each angle is measured relative to axes fixed by the primary shell. A rotation or relabeling cannot change it. The mass column is the secondary-to-primary mass per site required for zero tangential force at the specified secondary locations at r = 0.75. The negative entry is a result of this test and is not a mass proposed by Logvinovich.</p>
+<div class="callout"><b>What I chose.</b> I held the two source radii fixed, constrained a test particle to a sphere at three quarters of the primary radius, and solved for a different mass ratio in each case. I measured harmonic strength by its root-mean-square value over the sphere. These are exploratory choices. Neither result is a parameter-free prediction.</div>
+</section>
+<section><div class="eyebrow">02 &nbsp; / &nbsp; Evidence by condition</div><h2>What survives the test?</h2>
+<table><thead><tr><th>Condition</th><th>Result</th><th>Limit</th></tr></thead><tbody>
+<tr><td>Transverse and traceless stress</td><td>Every site direction admits a nonzero transverse, traceless Fourier tensor. All 36 direction checks pass in each layout.</td><td>Linearized conservation only. A common gravitational solution coupling these tensors to the wells has yet to be derived.</td></tr>
+<tr><td>Multipoles</td><td>Degrees 1, 2, 3 and 5 vanish. Degree 4 is strongest among all nonspherical degrees. Degree 6 exceeds degree 12.</td><td>The papers give no numerical cutoff for how large the separation must be. Degrees 8 and 10 are also present.</td></tr>
+<tr><td>KAM stability</td><td>Each well in F and G has positive curvatures and two locally nonresonant frequencies. Local invariant tori follow for the analytic two-degree-of-freedom Hamiltonian.</td><td>The particle stays on the sphere by construction. Radial motion, other planets, dissipative effects and the full orbital problem are outside this test.</td></tr>
+<tr><td>Dark energy ratio</td><td>Ω<sub>Λ</sub> = (3 + 2√2)/(3 + 2√2 + φ²) = 0.6900436818, where φ = (1+√5)/2.</td><td>Coordinates never enter. Holding the paper’s two constants fixed gives the same number for any arrangement.</td></tr></tbody></table>
+<h3>Results with all angular terms retained</h3>
+<table class="compact"><thead><tr><th>Model</th><th>Degree 4 RMS</th><th>Degree 6 RMS</th><th>Degree 8 RMS</th><th>Degree 12 RMS</th></tr></thead><tbody>
+<tr><td>F</td><td>0.3975</td><td>0.2401</td><td>0.1409</td><td>0.0496</td></tr>
+<tr><td>G</td><td>0.5540</td><td>0.1701</td><td>0.1643</td><td>0.0392</td></tr></tbody></table>
+<p>G illustrates why the definition matters. Its degree-8 component nearly matches degree 6. Both examples meet the stated ordering in RMS. Neither establishes that a three-term approximation captures the full dynamics.</p>
+<div class="cols"><div><h3>Exactly 36 wells</h3><p>For F and G an interval calculation exhausts a symmetry region of the sphere. There are 12 deeper primary wells, 24 shallower secondary wells, 48 saddles and 14 peaks. The two kinds of peak occur at the centers of the triangular and square faces.</p></div>
+<div><h3>An observable difference</h3><p>Each alternative splits the 48 saddles into two symmetry classes of 24. The total count by itself cannot distinguish one class of 48 from two classes of 24. The critical-point table in §IV of the Bridge explicitly specifies one orbit of 48. F and G fail that stronger test. The three free harmonic examples A–C each have a single orbit of 48.</p></div></div>
+<details><summary>How the mass and stability checks work</summary>
+<p>With n a unit direction, p a primary direction and s a secondary direction, I used the full two-shell point potential from the field-equations paper, section 4.1. Units set G and the mass of one primary to one. Fixed-radius central contributions are constant.</p>
+<span class="formula">U(n) = −Σ<sub>p</sub> 1/|r n − p| − μ Σ<sub>s</sub> 1/|r n − (√3/2)s|</span>
+<p>At the secondary direction one tangential derivative vanishes by reflection. Write U = A + μB and solve μ = −A′/B′ for the other derivative. For H = |p<sub>tangent</sub>|²/2 + U on the unit sphere, the angular Hessian gives squared oscillation frequencies. A common change of inertia only rescales time.</p>
+<table><thead><tr><th>Model</th><th>Primary curvatures</th><th>Secondary curvatures</th></tr></thead><tbody><tr><td>F</td><td>46.854, 39.124</td><td>11.009, 30.309</td></tr><tr><td>G</td><td>49.217, 33.298</td><td>37.906, 63.029</td></tr></tbody></table>
+<p>Each squared ratio changes under a verified algebraic conjugation. The two frequencies at a well therefore have algebraic irrational ratio, giving a Diophantine bound for every nonzero integer pair. The local result uses <a href="https://arxiv.org/pdf/1401.5748#page=4">Eliasson, Fayad and Krikorian, Theorems 1.3–1.4</a>. A shallower potential need not have lower curvature in both directions, as G shows. We have not imposed a separate requirement that both secondary frequencies be much smaller.</p></details>
+<details><summary>What conservation actually checks</summary><p>For each unit wave direction n, form P = I − nnᵀ and use Q = diag(2,−1,−1). Then E = PQP − P tr(PQ)/2 satisfies En = 0 and tr E = 0 exactly. A static sum of E cos(n·x) is divergence-free in flat space. The constant vacuum term is separate. Using the site directions as Fourier directions is a witness to compatibility. The manuscripts supply no unique map from the 36 positions into the stress tensor and back to the orbital dynamics.</p></details>
+</section>
+<section><div class="eyebrow">03 &nbsp; / &nbsp; Exact check of the published locations</div><h2>A sign conflict at the edge midpoints</h2>
+<p>Section IV of <a href="https://zenodo.org/records/21627201">The Micro–Macro Bridge</a> uses a smooth octahedrally invariant angular potential made of harmonics of degrees 4, 6 and 12. It assigns wells to the edge midpoints and peaks to both kinds of face center. I allowed arbitrary real amplitudes, including both independent invariant harmonics at degree 12.</p>
+<p>Let A and B be directional curvatures at a square center and a triangular center. Let C and E be the two perpendicular curvatures at a projected midpoint, taken at unit speed on the sphere. Whenever that midpoint is stationary, exact differentiation gives</p>
+<span class="formula">342 A + 1305 B = 258 C + 1384 E.</span>
+<p>A pair of ordinary peaks makes the left side negative. A well makes the right side positive. <strong>These assignments cannot coexist in that three-degree potential.</strong> This argument is independent of the fitted mass ratios and the observation radius. Adding other harmonics changes the calculation.</p>
+<details><summary>Proof and reproducible derivative directions</summary><p>Use X = (1,0,0), D = (1,1,1)/√3, M = (2,1,1)/√6, U = (−1,1,1)/√3 and V = (0,1,−1)/√2. Evaluate A at X along (0,1,0), B at D along V, and C, E at M along U, V. Curvature means the second derivative along n cos θ + h sin θ.</p>
+<p>Signed-permutation invariants are symmetric polynomials in x²,y²,z². Their elementary generators have degrees 2, 4 and 6. Removing multiples of the squared radius gives harmonic dimensions 1, 1 and 2 at degrees 4, 6 and 12. A basis is given by sums of Legendre polynomials about the three axes at each degree, plus the degree-12 sum about the four body diagonals.</p>
+<p>The four-by-five matrix of the derivative along U divided by √2 and the four curvatures has rank four. Its null vector is (−2394, −342, −1305, 258, 1384). The first term drops at a stationary midpoint. Even weak inequalities force all four curvatures to vanish, hence a constant potential by rank. The companion code checks the identity again in symmetric polynomial coordinates.</p></details>
+</section>
+<section><div class="eyebrow">04 &nbsp; / &nbsp; Robustness</div><h2>What changed when more terms were restored?</h2>
+<p>I tested the equations at three levels. This separates the effect of choosing the harmonic coefficients from the effect of the sources themselves.</p>
+<table><thead><tr><th>Test</th><th>Finding</th></tr></thead><tbody>
+<tr><td>Free coefficients · A–C</td><td>Three exact polynomial examples produce 36 wells, 48 saddles and 14 peaks. A and C share the same terms of degrees 6 and 12. Changing the amplitude at degree 4 moves the secondary sites.</td></tr>
+<tr><td>Projected sources · D–E</td><td>Two positive source layouts pass after retaining only 4, 6 and 12. Restoring all terms leaves nonzero slopes of about 0.103 and 0.107 at the two respective target sites. The same parameters therefore fail.</td></tr>
+<tr><td>Full sources · F–G</td><td>Of 99,800 pairs of geometry and radius screened, 732 passed a preliminary numerical filter. F came from that scan. G is a separate rational choice nearby. Both were checked independently over the entire angular domain.</td></tr>
+</tbody></table>
+<p>The grid count includes repeated layouts sampled at different radii. It measures neither probability nor the total number of physical solutions. Each example was selected after examining the constraints.</p>
+<div class="callout"><b>Bottom line.</b> Several layouts survive the individual angular tests. The midpoint radius and a requirement that sites stay inside the solid carry extra information. A stronger physical uniqueness claim needs a coupled stress and orbital model, independently constrained masses, an observation radius and quantitative tolerances. No observation of a new celestial body or independent measurement of dark energy enters this calculation.</div>
+</section>
+<section><div class="eyebrow">05 &nbsp; / &nbsp; A conditional recovery</div><h2>When do the midpoints follow?</h2>
+<p>Assume the full critical-point table in §IV, including one orbit of 48 saddles, and allow any smooth potential with the stated symmetry. On the short mirror arc between a square-face peak and a triangular-face peak, a minimum lies between the endpoints. Reflection forces its transverse derivative to vanish. A mirror point has at most 24 images, so it cannot belong to the orbit of 48 saddles. No primary vertex lies on this open arc. The minimum must therefore be a secondary well.</p>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 472" style="max-width:100%;height:auto" role="img" aria-labelledby="mid-title mid-desc">
+<title id="mid-title">Where can a secondary well sit?</title>
+<desc id="mid-desc">In the symmetry plane y equals z, the short circular arc from the square center direction X to the triangular center direction D touches the shaded cuboctahedron at just one point M. A site in model A is outside the solid. The two face inequalities force q equal to one half on this arc.</desc>
+<rect style="max-width:100%;height:auto" rx="16" fill="#102d38"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#f9f7ed">
+<text x="32" y="39" fill="#76dfcd" font-weight="bold" font-size="15" letter-spacing="2">MIRROR SECTION    /    y = z</text>
+<text x="32" y="75" font-size="25" font-weight="bold">Where can a secondary well sit?</text>
+<path d="M485 100 V438" stroke="#45616b"/>
+
+<path d="M44 425 L340.985 425.000 L340.985 215.000 L241.990 145.000 Z" fill="#21545c" stroke="#69babe" stroke-width="2"/>
+<path d="M44 425 L254.000 128.015 M44 425 L340.985 215.000 M44 425 H438" stroke="#b1cfcf" opacity=".63" stroke-width="1.4" stroke-dasharray="6 5"/>
+<path d="M254.000 128.015 A363.7307 363.7307 0 0 1 407.731 425.000" fill="none" stroke="#ffca6e" stroke-width="4"/>
+<circle cx="407.731" cy="425.000" r="6" fill="#ffca6e" stroke="#102d38" stroke-width="2"/>
+<circle cx="254.000" cy="128.015" r="6" fill="#ffca6e" stroke="#102d38" stroke-width="2"/>
+<circle cx="301.196" cy="167.804" r="6" fill="#fb8e81" stroke="#102d38" stroke-width="2"/>
+<circle cx="340.985" cy="215.000" r="8" fill="#72f4d9" stroke="#102d38" stroke-width="2"/>
+<text x="79" y="118" fill="#ffca6e" font-size="17" font-weight="bold">D   Triangle</text>
+<path d="M193 115 L247 127 M310 162 L341 133 H362 M350 215 H374" stroke="#cbd9d8" fill="none" stroke-width="1.4"/>
+<text x="368" y="132" fill="#fb998b" font-size="16" font-weight="bold">Model A</text>
+<text x="379" y="221" fill="#72f4d9" font-size="19" font-weight="bold">M</text>
+<text x="166" y="363" fill="#b9e8e4" font-size="16" font-weight="normal">Inside the solid</text>
+<text x="279" y="452" fill="#ffca6e" font-size="17" font-weight="bold">Square    X</text>
+<text x="37" y="449" fill="#f8f7ee" font-size="15" font-weight="normal">O</text>
+<text x="518" y="119" fill="#87e7d6" font-size="20" font-weight="bold">01    Follow the mirror arc</text>
+<text x="518" y="152" fill="#f8f7ee" font-size="18" font-weight="normal">X and D are peaks. Along the gold arc,</text>
+<text x="518" y="178" fill="#f8f7ee" font-size="18" font-weight="normal">a low point must lie between them.</text>
+<text x="518" y="204" fill="#f8f7ee" font-size="18" font-weight="normal">A saddle in a group of 48 cannot sit here.</text>
+<text x="518" y="254" fill="#87e7d6" font-size="20" font-weight="bold">02    Keep the site inside the solid</text>
+<text x="518" y="286" fill="#f8f7ee" font-size="18" font-weight="normal">On this arc, write the direction as (1, q, q).</text>
+<text x="518" y="313" fill="#f8f7ee" font-size="18" font-weight="normal">At radius √3/2 the two faces constrain q.</text>
+<text x="518" y="351" fill="#c7dede" font-size="17" font-weight="normal">Square face</text>
+<text x="755" y="351" fill="#ffca6e" font-size="19" font-weight="bold">q ≥ 1/2</text>
+<text x="518" y="382" fill="#c7dede" font-size="17" font-weight="normal">Triangle face</text>
+<text x="755" y="382" fill="#ffca6e" font-size="19" font-weight="bold">q ≤ 1/2</text>
+<path d="M518 400 H983" stroke="#497078"/>
+<text x="518" y="431" fill="#87e7d6" font-size="21" font-weight="bold">Only M remains, the edge midpoint.</text>
+</g></svg>
+
+<p>Now add two assumptions. Place the secondary sites on the sphere of radius √3/2 and require them to lie on or inside the primary cuboctahedron. Its square and triangular faces give opposite bounds on the direction (1, q, q) with 0 &lt; q &lt; 1.</p>
+<span class="formula">4q² ≥ 1 &nbsp; and &nbsp; (2q − 1)(2q − 5) ≥ 0.</span>
+<p>Only q = 1/2 survives. Symmetry generates the 24 edge midpoints. This is a necessary position under the extra hypotheses. Existence still requires a suitable potential. All five layouts A–C and F–G lie outside the solid at this radius. The source uses the cuboctahedral skeleton, so its intended role as a constraint matters.</p></section>
+<footer><b>Primary sources and methods</b><p>V. Logvinovich, 27 July 2026. <a href="https://zenodo.org/records/21625774">Integration of the IT3 Framework with Einstein’s Field Equations</a>, v5, §§1, 2, 4, 6. <a href="https://zenodo.org/records/21627201">The Micro–Macro Bridge</a>, v3, §§IV, V, VIII. <a href="https://github.com/Dr-Logvinovich/IT3-Solar-System-Quantum-Architecture/blob/8a4aadf1c52041cb5d058ba77221057a7ac8a8ff/it3_master_v23.0.py#L4425-L4453">Published coordinate construction</a>. <a href="https://dlmf.nist.gov/14.30.E9">NIST spherical harmonic addition theorem</a>. <a href="https://ptm.ulb.be/gcompere/GW1.pdf#page=17">Flat-space TT projection</a>. See the accompanying ZIP for technical details, exact coefficients, interval checks and replay instructions.</p></footer>
+</main>
+<script>
+const S=document.querySelector("#wires"), slider=document.querySelector("#turn"),btn=[...document.querySelectorAll("button")];
+let selected=0;
+const pts=(v)=>{let d=new Map();for(let i=0;i<3;i++)for(let a of [-1,1])for(let b of [-1,1])for(let c of [-1,1]){let w=[a,b,c].map((s,j)=>s*v[+(j!==i)]);d.set(w.join(","),w)}return [...d.values()]};
+const P=pts([0,Math.SQRT1_2]),steps=[1/6,.4,5/12];
+function scene(){
+ let t=steps[selected], B=pts([Math.sqrt(1-2*t),Math.sqrt(t)]).map(p=>p.map(x=>x*Math.sqrt(.75)));
+ let h=slider.value*Math.PI/180,k=.37;
+ function project([x,y,z]){let X=x*Math.cos(h)-y*Math.sin(h),Y=x*Math.sin(h)+y*Math.cos(h);return [200+182*X,200-182*(z*Math.cos(k)-Y*Math.sin(k)),Y*Math.cos(k)+z*Math.sin(k)]}
+ let els=[];
+ P.forEach((u,i)=>P.slice(i+1).forEach(v=>{if(Math.abs(Math.hypot(...v.map((s,j)=>s-u[j]))-1)<1e-6){let [x,y,z]=project(u),[X,Y,Z]=project(v);els.push('<path d="M'+x+' '+y+' L'+X+' '+Y+'" stroke="#98c1c9" stroke-width="1.4" opacity="'+(Z+z<0?.34:.85)+'"/>')}}));
+ P.concat(B).map((v,i)=>[...project(v),i]).sort((a,b)=>a[2]-b[2]).forEach(([x,y,z,i])=>{els.push('<g transform="translate('+x+' '+y+')" stroke="#102934" stroke-width="1.6" opacity="'+(z<0?.56:1)+'">'+(i<12?'<circle r="7.5" fill="#ffce72"/>':'<path d="M0 -7 L7 0 0 7 -7 0Z" fill="#66e3cd"/>')+'</g>')}); S.innerHTML=els.join('');
+ document.querySelector('#title').textContent=['Published midpoints','F · secondary angle 50.768°','G · secondary angle 49.797°'][selected];
+ document.querySelector('#info').textContent=['The published positions bisect the 24 edges. Their directions are proportional to (2, 1, 1).','Directions proportional to (1, √2, √2) give a positive mass ratio of 0.065436 and 36 angular wells.','Directions proportional to (√2, √5, √5) give a positive mass ratio of 0.139931 and 36 angular wells.'][selected]}
+slider.addEventListener('input',scene);btn.forEach((b,i)=>b.addEventListener('click',()=>{selected=i;btn.forEach((a,j)=>a.setAttribute('aria-pressed',String(j===i)));scene()}));scene();
+</script></body></html>

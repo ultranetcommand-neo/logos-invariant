@@ -1,0 +1,342 @@
+{
+  "midpoint_sign_obstruction": {
+    "derivative_matrix": [
+      [
+        "-35/12",
+        "-35/2",
+        "35/3",
+        "35/4",
+        0
+      ],
+      [
+        "35/32",
+        "-63/8",
+        -14,
+        "203/32",
+        "-231/16"
+      ],
+      [
+        "431431/663552",
+        "-28977/256",
+        "-5785/648",
+        "-33493109/663552",
+        "-1429649/55296"
+      ],
+      [
+        "-6167161/3779136",
+        "-5785/486",
+        "-3178136/59049",
+        "24678875/3779136",
+        "-4545307/78732"
+      ]
+    ],
+    "rank": 4,
+    "relation": [
+      -2394,
+      -342,
+      -1305,
+      258,
+      1384
+    ],
+    "residual": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "omega_lambda": 0.6900436817773661,
+  "other_models": {
+    "A": {
+      "angular_potential": "1088*u**3 - 432*u**2 - 1440*u*v - 3*u - 1008*v**2 + 510*v",
+      "axis_curvature": -6,
+      "coefficients": {
+        "a": -3,
+        "b": 510,
+        "f": 1088,
+        "g": -1008
+      },
+      "critical_counts": {
+        "maxima": 14,
+        "minima": 36,
+        "saddles": 48
+      },
+      "cubic_discriminant": "-54857191121/9059414784 + 28549363*sqrt(102559)/1509902464",
+      "diagonal_curvature": "-124/27",
+      "edge_derivative": "3264*u**2 - 864*u - 3",
+      "equal_coordinate_polynomial": "3*(4*t - 1)*(2784*t**3 - 2136*t**2 + 410*t + 1)",
+      "frequencies_in_field": [
+        "sqrt(30)",
+        "2*sqrt(15)",
+        "sqrt(3)/2",
+        "9/2"
+      ],
+      "frequency_square_classes": [
+        30,
+        15,
+        3,
+        1
+      ],
+      "interior_hessian_determinant": "-13824*sqrt(102559)",
+      "interior_uv": [
+        "-3/119 + sqrt(102559)/952",
+        "10835/39984 - 5*sqrt(102559)/6664"
+      ],
+      "nonzero_TT_direction_tests": 36,
+      "polar_angle_from_nearest_axis_degrees": 45.0,
+      "primary_K4": "-1/10",
+      "primary_P1": 0,
+      "primary_P12": "2265551/524288",
+      "primary_P2": 0,
+      "primary_P3": 0,
+      "primary_P4": "7/16",
+      "primary_P5": 0,
+      "primary_P6": "507/128",
+      "primary_and_secondary_hessian": [
+        30,
+        60,
+        "3/4",
+        "81/4"
+      ],
+      "rms": [
+        2.9364892994109693,
+        1.130315277843587,
+        0.337961035824179
+      ],
+      "rms_squared": [
+        "52768908/6119575",
+        "35549312/27824797",
+        "89162776576/780639134275"
+      ],
+      "secondary_K4": "-9/40",
+      "secondary_P1": 0,
+      "secondary_P12": "913326975/1073741824",
+      "secondary_P2": 0,
+      "secondary_P3": 0,
+      "secondary_P4": "567/128",
+      "secondary_P5": 0,
+      "secondary_P6": "21675/4096",
+      "secondary_max_coordinate_squared": "1/2",
+      "secondary_minus_primary": "55/32",
+      "secondary_unit_representative": [
+        "sqrt(2)/2",
+        "1/2",
+        "1/2"
+      ],
+      "squared_frequency_ratios": [
+        "1/2",
+        "1/27"
+      ],
+      "t": "1/4"
+    },
+    "B": {
+      "angular_potential": "64528*u**3 - 26100*u**2 - 65304*u*v - 1449*u - 136836*v**2 + 31218*v",
+      "axis_curvature": -2898,
+      "coefficients": {
+        "a": -1449,
+        "b": 31218,
+        "f": 64528,
+        "g": -136836
+      },
+      "critical_counts": {
+        "maxima": 14,
+        "minima": 36,
+        "saddles": 48
+      },
+      "cubic_discriminant": "-18461396069132941381292575/24341852005257234017113488 + 1284842618680537583*sqrt(206456989217109)/24341852005257234017113488",
+      "diagonal_curvature": "-52/3",
+      "edge_derivative": "193584*u**2 - 52200*u - 1449",
+      "equal_coordinate_polynomial": "3*(10*t - 3)*(76320*t**3 - 52776*t**2 + 8668*t + 161)",
+      "frequencies_in_field": [
+        "40*sqrt(3)",
+        "29*sqrt(6)",
+        "186*sqrt(10)/125",
+        "114*sqrt(5)/25"
+      ],
+      "frequency_square_classes": [
+        3,
+        6,
+        10,
+        5
+      ],
+      "interior_hessian_determinant": "-1728*sqrt(206456989217109)",
+      "interior_uv": [
+        "483269/5109811 + sqrt(206456989217109)/61317732",
+        "21326446837/233068699332 - 907*sqrt(206456989217109)/233068699332"
+      ],
+      "nonzero_TT_direction_tests": 36,
+      "polar_angle_from_nearest_axis_degrees": 50.768479516407744,
+      "primary_K4": "-1/10",
+      "primary_P1": 0,
+      "primary_P12": "2265551/524288",
+      "primary_P2": 0,
+      "primary_P3": 0,
+      "primary_P4": "7/16",
+      "primary_P5": 0,
+      "primary_P6": "507/128",
+      "primary_and_secondary_hessian": [
+        4800,
+        5046,
+        "69192/3125",
+        "12996/125"
+      ],
+      "rms": [
+        259.5355223002049,
+        96.89611633233345,
+        20.834240102352354
+      ],
+      "rms_squared": [
+        "486666516/7225",
+        "2159033472/229957",
+        "338848563478528/780639134275"
+      ],
+      "secondary_K4": "-13/50",
+      "secondary_P1": 0,
+      "secondary_P12": "188372707329263/64000000000000",
+      "secondary_P2": 0,
+      "secondary_P3": 0,
+      "secondary_P4": "1183/200",
+      "secondary_P5": 0,
+      "secondary_P6": "8598747/1000000",
+      "secondary_max_coordinate_squared": "2/5",
+      "secondary_minus_primary": "482593/3125",
+      "secondary_unit_representative": [
+        "sqrt(10)/5",
+        "sqrt(30)/10",
+        "sqrt(30)/10"
+      ],
+      "squared_frequency_ratios": [
+        "800/841",
+        "1922/9025"
+      ],
+      "t": "3/10"
+    },
+    "C": {
+      "angular_potential": "1088*u**3 - 432*u**2 - 1440*u*v - 21813975*u/5764801 - 1008*v**2 + 510*v",
+      "axis_curvature": "-43627950/5764801",
+      "coefficients": {
+        "a": "-21813975/5764801",
+        "b": 510,
+        "f": 1088,
+        "g": -1008
+      },
+      "critical_counts": {
+        "maxima": 14,
+        "minima": 36,
+        "saddles": 48
+      },
+      "cubic_discriminant": "-6460378360100129/1065831089922816 + 479803533033*sqrt(12091574699)/8704287234369664",
+      "diagonal_curvature": "-552130732/155649627",
+      "edge_derivative": "3264*u**2 - 864*u - 21813975/5764801",
+      "equal_coordinate_polynomial": "3*(98*t - 25)*(655069632*t**3 - 499254336*t**2 + 94760512*t + 290853)/5764801",
+      "interior_hessian_determinant": "-13824*sqrt(12091574699)/343",
+      "interior_uv": [
+        "-3/119 + sqrt(12091574699)/326536",
+        "10835/39984 - 5*sqrt(12091574699)/2285752"
+      ],
+      "nonzero_TT_direction_tests": 36,
+      "polar_angle_from_nearest_axis_degrees": 45.584691402807024,
+      "primary_K4": "-1/10",
+      "primary_P1": 0,
+      "primary_P12": "2265551/524288",
+      "primary_P2": 0,
+      "primary_P3": 0,
+      "primary_P4": "7/16",
+      "primary_P5": 0,
+      "primary_P6": "507/128",
+      "primary_and_secondary_hessian": [
+        "181983174/5764801",
+        "341368488/5764801",
+        "75572250/40353607",
+        "235934708400/13841287201"
+      ],
+      "rms": [
+        3.0049219455064486,
+        1.130315277843587,
+        0.337961035824179
+      ],
+      "rms_squared": [
+        "73454140984629148428/8134856443618641583",
+        "35549312/27824797",
+        "89162776576/780639134275"
+      ],
+      "secondary_K4": "-5521/24010",
+      "secondary_P1": 0,
+      "secondary_P12": "6720790973923830723987929/7174552902718171733819392",
+      "secondary_P2": 0,
+      "secondary_P3": 0,
+      "secondary_P4": "30481441/6588344",
+      "secondary_P5": 0,
+      "secondary_P6": "102432053883/18078415936",
+      "secondary_max_coordinate_squared": "24/49",
+      "secondary_minus_primary": "23098178160/13841287201",
+      "secondary_unit_representative": [
+        "2*sqrt(6)/7",
+        "5*sqrt(2)/14",
+        "5*sqrt(2)/14"
+      ],
+      "squared_frequency_ratios": [
+        "30330529/56894748",
+        "7513415/68386872"
+      ],
+      "t": "25/98"
+    }
+  },
+  "published_directions_example_with_extra_wells": {
+    "angular_potential": "-u**3 + 45*u**2/161 + 144*u*v/23 - 1189*u/23184 - 18*v**2 - v",
+    "coefficients": {
+      "a": "-1189/23184",
+      "b": -1,
+      "f": -1,
+      "g": -18
+    },
+    "diagonal_curvature": "125/1932",
+    "extra_body_diagonal_minima_at_least": 8,
+    "nonzero_TT_direction_tests": 36,
+    "polar_angle_from_nearest_axis_degrees": 35.264389682754654,
+    "primary_K4": "-1/10",
+    "primary_P1": 0,
+    "primary_P12": "2265551/524288",
+    "primary_P2": 0,
+    "primary_P3": 0,
+    "primary_P4": "7/16",
+    "primary_P5": 0,
+    "primary_P6": "507/128",
+    "primary_and_secondary_hessian": [
+      "41/207",
+      "38/207",
+      "7/207",
+      "43/4347"
+    ],
+    "rms": [
+      0.0018440520278234277,
+      0.0010679647849320254,
+      0.0005717442616557744
+    ],
+    "rms_squared": [
+      "8388911281/2466943831598400",
+      "569504/499324543641",
+      "41084672/125682900618275"
+    ],
+    "secondary_K4": "-1/10",
+    "secondary_P1": 0,
+    "secondary_P12": "30922327559/15479341056",
+    "secondary_P2": 0,
+    "secondary_P3": 0,
+    "secondary_P4": "7/8",
+    "secondary_P5": 0,
+    "secondary_P6": "1369/1728",
+    "secondary_max_coordinate_squared": "2/3",
+    "secondary_minus_primary": "8/1863",
+    "secondary_unit_representative": [
+      "sqrt(6)/3",
+      "sqrt(6)/6",
+      "sqrt(6)/6"
+    ],
+    "squared_frequency_ratios": [
+      "41/38",
+      "147/43"
+    ],
+    "t": "1/6"
+  }
+}

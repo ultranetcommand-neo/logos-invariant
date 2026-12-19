@@ -10,6 +10,10 @@ Matthew Scott Gibson · Crimson University
 
 Three pairs appear when the centers of faces with 2, 3 and 6 vertices project onto the 37-point edge. Five of 51 candidate models match the positions. Counting the hits at site 9 identifies one. The study also shows why retaining six sites gives 6,666 in 11D and how including nine-vertex faces changes that result.
 
+**[Do 36 wells force the edge midpoints?](research/it3-four-conditions/README.md)** · [Mirror diagram](research/it3-four-conditions/Midpoint.svg) · [Download the complete study](https://github.com/ultranetcommand-neo/logos-invariant/raw/main/research/it3-four-conditions/IT3_Four_Conditions.zip)
+
+Five alternative angular layouts reproduce 36 wells, 48 saddles and 14 peaks. Three keep all 48 saddles in one symmetry class. An independent check of Victor Logvinovich’s IT³ model shows which extra assumptions recover the midpoints and why the proposed three harmonic degrees cannot produce the stated peaks and midpoint wells together.
+
 **[Can five readings reveal their order?](research/five-layer-reconstruction/README.md)** · [Two orders side by side](research/five-layer-reconstruction/two-orders.svg) · [Download the study ZIP](https://github.com/ultranetcommand-neo/logos-invariant/raw/main/research/five-layer-reconstruction/Five_Layer_Reconstruction.zip)
 
 Two orders in the first atlas profile share the same closure, largest internal jump and return. Across 28 profiles, five anonymous readings and five unordered jump lengths left two opposite directions every time. The sign of the longest jump resolved all 28 at full precision. Rounding the lengths to one decimal reduced unique recovery to eight.
@@ -95,7 +99,7 @@ Use Python 3.11 or newer with the standard library. From a checkout or extracted
 python verify.py
 ```
 
-This checks hashes, repeats the text and mechanical experiments, runs the [spin-ice checks](research/spin-ice/README.md#check-the-paper), [shadow reconstruction tests](research/shadow-and-source/README.md#reproduce-the-paper), [translation checks](research/translation-audit/README.md#files-and-replay) and [five-layer reconstruction](research/five-layer-reconstruction/README.md#reproduce-offline), rebuilds the ordered chains and checks the Bayesian calculations by two methods. It writes intermediate files in a temporary directory. To independently rescore all 137,554 words and regenerate the keyword markers, obtain the [pinned Greek source](textual/README.md#reproduce) and run from this directory.
+This checks hashes, repeats the text and mechanical experiments, runs the [spin-ice checks](research/spin-ice/README.md#check-the-paper), [shadow reconstruction tests](research/shadow-and-source/README.md#reproduce-the-paper), [translation checks](research/translation-audit/README.md#files-and-replay) and [five-layer reconstruction](research/five-layer-reconstruction/README.md#reproduce-offline), rebuilds the ordered chains and checks the Bayesian calculations by two methods. It also checks the [IT³ curvature identity, midpoint geometry and package](research/it3-four-conditions/README.md). The [full IT³ simulations](research/it3-four-conditions/METHODS.md#reproduction) run separately with scientific Python packages and C++17. The main verifier writes intermediate files in a temporary directory. To independently rescore all 137,554 words and regenerate the keyword markers, obtain the [pinned Greek source](textual/README.md#reproduce) and run from this directory.
 
 ```sh
 python verify.py --source ../sblgnt-source

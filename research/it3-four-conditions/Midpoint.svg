@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 472" width="1024" height="472" role="img" aria-labelledby="mid-title mid-desc">
+<title id="mid-title">Where can a secondary well sit?</title>
+<desc id="mid-desc">In the symmetry plane y equals z, the short circular arc from the square center direction X to the triangular center direction D touches the shaded cuboctahedron at just one point M. A site in model A is outside the solid. The two face inequalities force q equal to one half on this arc.</desc>
+<rect width="1024" height="472" rx="16" fill="#102d38"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#f9f7ed">
+<text x="32" y="39" fill="#76dfcd" font-weight="bold" font-size="15" letter-spacing="2">MIRROR SECTION    /    y = z</text>
+<text x="32" y="75" font-size="25" font-weight="bold">Where can a secondary well sit?</text>
+<path d="M485 100 V438" stroke="#45616b"/>
+
+<path d="M44 425 L340.985 425.000 L340.985 215.000 L241.990 145.000 Z" fill="#21545c" stroke="#69babe" stroke-width="2"/>
+<path d="M44 425 L254.000 128.015 M44 425 L340.985 215.000 M44 425 H438" stroke="#b1cfcf" opacity=".63" stroke-width="1.4" stroke-dasharray="6 5"/>
+<path d="M254.000 128.015 A363.7307 363.7307 0 0 1 407.731 425.000" fill="none" stroke="#ffca6e" stroke-width="4"/>
+<circle cx="407.731" cy="425.000" r="6" fill="#ffca6e" stroke="#102d38" stroke-width="2"/>
+<circle cx="254.000" cy="128.015" r="6" fill="#ffca6e" stroke="#102d38" stroke-width="2"/>
+<circle cx="301.196" cy="167.804" r="6" fill="#fb8e81" stroke="#102d38" stroke-width="2"/>
+<circle cx="340.985" cy="215.000" r="8" fill="#72f4d9" stroke="#102d38" stroke-width="2"/>
+<text x="79" y="118" fill="#ffca6e" font-size="17" font-weight="bold">D   Triangle</text>
+<path d="M193 115 L247 127 M310 162 L341 133 H362 M350 215 H374" stroke="#cbd9d8" fill="none" stroke-width="1.4"/>
+<text x="368" y="132" fill="#fb998b" font-size="16" font-weight="bold">Model A</text>
+<text x="379" y="221" fill="#72f4d9" font-size="19" font-weight="bold">M</text>
+<text x="166" y="363" fill="#b9e8e4" font-size="16" font-weight="normal">Inside the solid</text>
+<text x="279" y="452" fill="#ffca6e" font-size="17" font-weight="bold">Square    X</text>
+<text x="37" y="449" fill="#f8f7ee" font-size="15" font-weight="normal">O</text>
+<text x="518" y="119" fill="#87e7d6" font-size="20" font-weight="bold">01    Follow the mirror arc</text>
+<text x="518" y="152" fill="#f8f7ee" font-size="18" font-weight="normal">X and D are peaks. Along the gold arc,</text>
+<text x="518" y="178" fill="#f8f7ee" font-size="18" font-weight="normal">a low point must lie between them.</text>
+<text x="518" y="204" fill="#f8f7ee" font-size="18" font-weight="normal">A saddle in a group of 48 cannot sit here.</text>
+<text x="518" y="254" fill="#87e7d6" font-size="20" font-weight="bold">02    Keep the site inside the solid</text>
+<text x="518" y="286" fill="#f8f7ee" font-size="18" font-weight="normal">On this arc, write the direction as (1, q, q).</text>
+<text x="518" y="313" fill="#f8f7ee" font-size="18" font-weight="normal">At radius √3/2 the two faces constrain q.</text>
+<text x="518" y="351" fill="#c7dede" font-size="17" font-weight="normal">Square face</text>
+<text x="755" y="351" fill="#ffca6e" font-size="19" font-weight="bold">q ≥ 1/2</text>
+<text x="518" y="382" fill="#c7dede" font-size="17" font-weight="normal">Triangle face</text>
+<text x="755" y="382" fill="#ffca6e" font-size="19" font-weight="bold">q ≤ 1/2</text>
+<path d="M518 400 H983" stroke="#497078"/>
+<text x="518" y="431" fill="#87e7d6" font-size="21" font-weight="bold">Only M remains, the edge midpoint.</text>
+</g></svg>
