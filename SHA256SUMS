@@ -4,7 +4,7 @@ b4584f182b11dd1149f3fb331ce55b3ca69811003fe456aa1a1119cd0bfb9f0e  ./.github/work
 29ee2997bc66ed3d27825513f7ffcab55f3991a670ddf584bdc18980d056b446  ./CITATION.cff
 cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30  ./LICENSE
 e15137dd5b61fccc993ef2cea27f1e88c8ce9825a4182808216fb1463d9aa480  ./NOTICE
-4f89206ba2c566ea78d1aa005cb13c0f9531b1d3a35e407f10876b670c4b1034  ./README.md
+6d59a9ce7b37a9d900619361e238a45937666809b808e717bebced5fb75ee784  ./README.md
 7c45afdc05c4b3938e5d6774af509a3dc9dc266ffe9b2a781c0752630a5c3b1c  ./controls/check.py
 90790042e587fc2d65d05c5ea736ebc34b0499bf6947d0f57c1ef25a9fd04911  ./controls/compare.py
 eda492ed64078582dda273fcaceb6b56181b823678dcc01c0aff0869c2fb4c1b  ./controls/markers.py
@@ -24,7 +24,14 @@ db502eaf70596937b5511ac2fb0c69311f4ed5255d9dc23253f2ffee9fa2aeb3  ./geometry/REA
 f5ba79f40d63511ff7e72f2fee86e43b4ab858b37e5f8c8e95eca92aecabc742  ./geometry/results.json
 d38c0e2a6f24928268acd275cbe58a9263986bea069f7fd0c016c1d5976b8a19  ./geometry/verify.py
 a9c8a52ab4a161c66da0fd3aa347d0802e492177ad664386dd65a1c4f0e727cc  ./methodology/analysis.md
-fb76fff0062e3b0dc483869daed7193ae25f0c54370fc396d6f9bc3b67460af8  ./preregistrations/README.md
+a19ae2a5269d6de270a80d4ef2bb614c1da61998489b2c04f095a2b795588e6b  ./preregistrations/2026-12-18-logos-predictor-v1/Logos_Predictor/README.md
+338b2306c7ea357c8d4c6afa22663e1d0b6841b953e5536eaf2528fc8d75a8d2  ./preregistrations/2026-12-18-logos-predictor-v1/Logos_Predictor/engine.py
+4cbd4ff617c5e57dbdcc81a06abf70c8ea466fd88d7328bbdcc809761606ddf0  ./preregistrations/2026-12-18-logos-predictor-v1/Logos_Predictor/forecast.json
+5214298ba521d7741d6a6d89c0297010bcf07775f2057191f83a2425a74aa3e3  ./preregistrations/2026-12-18-logos-predictor-v1/Logos_Predictor/protocol.md
+495bff47c2711aab1dce9e06cb992927b0d25a9d4d22183df00b873fcb51f62c  ./preregistrations/2026-12-18-logos-predictor-v1/Logos_Predictor/test_engine.py
+a4440c244eeb24d288bdd7ef22a46d0c5f6740c3144d31927770bf6e0b2087ce  ./preregistrations/2026-12-18-logos-predictor-v1/Logos_Predictor_v1.zip
+961915a4c4577d8af12f4e30dad170ffe8986de780323900e029cba23dc9d7ff  ./preregistrations/2026-12-18-logos-predictor-v1/README.md
+aec9aa787b69f56d8b074196fddfaec6b018dcaf34c73238ffeba6610b774647  ./preregistrations/README.md
 39c8ac9c821ee16195bcdad8047bebf584b6a824896dc2ce04f06e60b23be3a8  ./results/audit.json
 f683f97c6da4296ac4b59866ac039cda26a041ce927f7cee815615d8be873380  ./results/chains_counted.csv
 e4b123e351b676616fcbde007b33684602254ee93c17e4ae42ed6e5be5ec9bd9  ./results/chains_omitted.csv

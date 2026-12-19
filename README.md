@@ -10,6 +10,8 @@ This project investigates relationships between the language of Scripture, numbe
 
 [Eight experiments](experiments/README.md) · [Statistical methods](methodology/analysis.md) · [Data sources](datasets/README.md) · [Inside the Logos Invariant — T112](https://doi.org/10.5281/zenodo.25332606) · [The Logos Invariant Checksum](https://doi.org/10.5281/zenodo.24849764)
 
+[Logos Predictor v1 preregistration](preregistrations/2026-12-18-logos-predictor-v1/README.md) · Three Hebrew forecasts, the original ZIP and the verification record.
+
 ## One equality, two spellings
 
 The Hebrew value of Genesis 1:1 is 2,701. Add the Greek value of John 1:1 and compare it with the complete text of 1 Peter 2:22.

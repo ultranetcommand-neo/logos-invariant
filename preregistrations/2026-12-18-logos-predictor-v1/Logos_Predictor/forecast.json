@@ -1,0 +1,49 @@
+{
+  "baseline": "9e9a34fb4a62b2f5a11dad5e81675304de8a9387",
+  "geometry": {
+    "missing": 3240,
+    "repairs": [
+      [
+        82,
+        2
+      ],
+      [
+        82,
+        81
+      ]
+    ],
+    "rows": 161
+  },
+  "rules": {
+    "building": [
+      [
+        68,
+        1129,
+        3245,
+        5553,
+        6697
+      ],
+      "proper whole-word prefix = T(k), odd k >= 5"
+    ],
+    "creation": [
+      [
+        1254,
+        3335
+      ],
+      "T(k) = 2701 + complete verse"
+    ],
+    "healing": [
+      [
+        7495,
+        4832
+      ],
+      "at least one complete word scores 6, 28 or 496"
+    ]
+  },
+  "sha256": {
+    "engine.py": "338b2306c7ea357c8d4c6afa22663e1d0b6841b953e5536eaf2528fc8d75a8d2",
+    "protocol.md": "5214298ba521d7741d6a6d89c0297010bcf07775f2057191f83a2425a74aa3e3",
+    "test_engine.py": "495bff47c2711aab1dce9e06cb992927b0d25a9d4d22183df00b873fcb51f62c"
+  },
+  "source": "db6c5c9b46b8f39346f10915ddb1a70dcd429901"
+}

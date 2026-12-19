@@ -1,6 +1,14 @@
 # Prospective studies
 
-No study in this initial commit was preregistered here. Copy the fields below to a new dated file, commit before opening outcomes and record the immutable commit ID in the later report. Preserve the first protocol and disclose amendments.
+| Registered | Study | Scope at registration |
+|---|---|---|
+| 18 December 2026 | [Logos Predictor v1](2026-12-18-logos-predictor-v1/README.md) | Three unscored Hebrew forecasts and one separate geometry check |
+
+The original [eight experiments](../experiments/README.md) remain exploratory.
+
+## Template for future studies
+
+Copy the fields below to a new dated file, commit before opening outcomes and record the immutable commit ID in the later report. Preserve the first protocol and disclose amendments.
 
 - Investigator and independent scorer
 - Hypothesis and rationale for passage selection
