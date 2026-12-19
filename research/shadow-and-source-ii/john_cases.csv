@@ -1,0 +1,8 @@
+opening,word_count,later_verse,other_candidate,opening_counted,opening_omitted,later_counted,later_omitted,both_triangular_counted,shared_verb_token_frequencies,includes_taste
+Mt 12:4,10,Mt 12:15,Heb 10:10,5578,5578,9205,9195,0,,0
+Mk 12:21,13,Mk 12:32,Col 1:11,5116,5116,8743,8733,0,,0
+Lk 1:17,8,Lk 1:64,Mt 4:3,5416,5416,9043,9033,0,,0
+Lk 7:25,1,Lk 7:48,1Co 4:20,62,62,3689,3679,0,,0
+Lk 7:26,1,Lk 7:48,1Co 4:20,62,62,3689,3679,0,,0
+1Co 1:6,3,1Co 1:28,Re 3:11,2471,2471,6098,6088,0,,0
+1Pe 2:3,4,1Pe 2:22,Mt 27:34,2701,2701,6328,6318,1,15,1

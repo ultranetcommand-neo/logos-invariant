@@ -43,6 +43,7 @@ def main():
     print(run('geometry/verify.py', ROOT).strip())
     print(run('research/spin-ice/verify.py', ROOT).strip())
     print(run('research/shadow-and-source/verify.py', ROOT).strip())
+    print(run('research/shadow-and-source-ii/verify.py', ROOT).strip())
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
         for path in ('textual','datasets'):

@@ -1,0 +1,11 @@
+comparison,eligible,share_any_verb,share_verb_at_most_15_tokens,share_taste
+"4-word opening vs 12-word verse, different books",3463767,146633,221,4
+All eligible numerical cases,40219,3627,5,1
+"Eligible cases, counted per anchor",47376,4292,5,1
+Different books only,37018,3038,3,1
+Opening length 4,4474,295,2,1
+"Opening length 4, other length 12",426,18,2,1
+John 1:1,7,1,1,1
+Two counted triangles,6,2,1,1
+John 1:1 and two counted triangles,1,1,1,1
+"Distinct ordered candidate pairs, any eligible opening",1160,457,4,1

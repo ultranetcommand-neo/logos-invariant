@@ -6,6 +6,10 @@
 
 Matthew Scott Gibson · Crimson University
 
+**[The Shadow and the Source II](research/shadow-and-source-ii/README.md)** · [Preprint](research/shadow-and-source-ii/The_Shadow_and_the_Source_II.pdf) · [Reproduce all 40,219 cases](research/shadow-and-source-ii/LEDGERS.md) · [Word scores and verb lemmas](research/shadow-and-source-ii/data/words.csv.gz)
+
+Two Greek verses have the same totals under both iota rules. An earlier opening in 1 Peter distinguishes them. Of 40,219 comparisons, 3,627 share a verb. Excluding 13 comparisons of an opening with its own verse leaves 3,614. All five rare-verb matches survive, including the link between Matthew 27:34 and 1 Peter 2:3.
+
 **[Gold edge challenge · 342 vs. 396](research/shadow-and-source/gold-edge/README.md)** · [Run the test](research/shadow-and-source/gold-edge/CHALLENGE.md) · [All 51 models](research/shadow-and-source/gold-edge/results/models.csv) · [Paper, Appendix B](research/shadow-and-source/The_Shadow_and_the_Source.pdf#page=11)
 
 A total of 2,080 selected faces and 342 through one edge identify a single model under the complete-layer rules. Change 342 to 396 and three models fit. An extra three-way count narrows those three to two. One yes-or-no question to the original source separates the pair.
