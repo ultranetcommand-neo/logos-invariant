@@ -26,6 +26,8 @@ For the Inspector General, bind observations to the objective, execution, source
 
 Automatic live inspection supplied identical model inputs on all 269 fresh pairs. This makes it an essential baseline. The signed path took more bytes. A controlled study of unsigned retained observations could separate the effect of retention from authentication under loss. The results do not establish a universal advantage of deterministic systems, a general failure of LLM judges, a reduction in total computing cost or an industry-wide law.
 
+See the [matched timing comparison and prior gate studies](RELATED_EVIDENCE.md) for the supported decision counts, time denominators and proposed end-to-end test.
+
 ## Reproduction and next test
 
 The [extra checks](study_vi_checks.py) and [repository replay](verify.py) distinguish retrospective analyses from frozen outcomes. The 17 paired reversals, 4B unsupported agreements and four five-stage examples are retrospective. They illustrate the reported findings without creating more trials.

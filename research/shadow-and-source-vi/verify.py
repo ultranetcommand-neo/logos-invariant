@@ -89,6 +89,7 @@ def main():
         b = unpack(Path(tmp), HERE/'experiment_06.zip', SCALING, HERE/'browse', 1107)
         audit(b)
         run(HERE/'study_vi_checks.py', b)
+        run(HERE/'timing_check.py', b)
         if args.full:
             run(a/'verify_results.py')
             run(b/'verify_results.py')

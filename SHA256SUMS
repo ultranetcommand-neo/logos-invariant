@@ -212,8 +212,9 @@ dfc4e3b056e6a35026c70c98a322cc08a0f62ce9a854370c3a8f65d35e2d956e  ./research/sha
 cada7396d65532ae923356d159d3fd844caf39f07e98fcfe890dd3559c3f7bf5  ./research/shadow-and-source-v/playback_gate.py
 bb1188f85a28d68042c1a4f91992c2bf993df6297ebf5699fb585398d92881ac  ./research/shadow-and-source-v/results.json
 62c6f4766e21d2fc83483043c5d6567490e1ac721736458c22f2d514cb10d378  ./research/shadow-and-source-v/verify.py
-758accb3854b4e6a57f83affdce41c3599be424d01b5476b8723273e2a8b2fd4  ./research/shadow-and-source-vi/IMPLICATIONS.md
-82c018cde4ed6eec903e39c4e23ae859b2bec61bece3cc704200afae9312b981  ./research/shadow-and-source-vi/README.md
+1e2ed4a79b733b9f3580525716d14ddcec4e52ab1b004fd4e836b00ceac1d371  ./research/shadow-and-source-vi/IMPLICATIONS.md
+06ff8c5b219450c7dfa0683ba1bc06cbf8f826e8c875f1d2ae86a5b775e1cfe4  ./research/shadow-and-source-vi/README.md
+cc9ad592da0fc99337fb5637e564c654a322209407449d49fa4ba234f957643e  ./research/shadow-and-source-vi/RELATED_EVIDENCE.md
 16787a38f4d7d8f2c1022e69176181e75f1643d65eb764cebcf1fafe6fc3f62c  ./research/shadow-and-source-vi/browse/Crimson OS - Reconstruction Debt - Three Scaling Experiments.ipynb
 f34ded9629b9426013b9540d248baf5c85c8b7298318b80c4b7091d17b0188d4  ./research/shadow-and-source-vi/browse/E05_environment_20261220T064530261151Z.zip
 f9c87883a8b0cae96d0342398dec13c1701620bd3f8f17f8e081dc8161bb9a9a  ./research/shadow-and-source-vi/browse/MANIFEST.sha256
@@ -312,7 +313,8 @@ ab35c0f2dbd42e7fba8e6d683ddc4172ae597b5ea323dff919c2ae331ddd08e3  ./research/sha
 bf62f243d778c6da1258a0f9ca7b9dfb2628622f5abfdae233c45782cff3ef92  ./research/shadow-and-source-vi/browse/verify_results.py
 621f9182afe627032fc95d5aee6bd6062702543841b288c431461ce9c8405b48  ./research/shadow-and-source-vi/experiment_06.zip
 9826dd261bb77ff77d18145c58d973ccea3b910cfe18deaefd0dd29759fb188a  ./research/shadow-and-source-vi/study_vi_checks.py
-ccd89ebead6ae86f21ae558c3c4114a81454e23c7be29fb6fa4150b2d121afed  ./research/shadow-and-source-vi/verify.py
+4eb7a97ea46ffbc01c2ed5e82dd5875be8ec4d371fcd684adf52472cd0a40a31  ./research/shadow-and-source-vi/timing_check.py
+c3e4a7e442b57c31618d5d03c431386dc0a2b42510b9f84dcf9b7cf79fe015d1  ./research/shadow-and-source-vi/verify.py
 638d3c1336bb6aefdc2724b58b4f840733813c3ac8954773281522fdfbb968f1  ./research/shadow-and-source/.gitattributes
 6f944af4fd3046fbacfec563219dfb3d1021a9712696ef9f46be69330773baba  ./research/shadow-and-source/CITATION.cff
 5bfb0ae63cff8ea68675944265774971e722b062c878cf497704bdda188d8c7b  ./research/shadow-and-source/README.md

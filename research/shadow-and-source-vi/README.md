@@ -25,6 +25,8 @@ The [30-audit pilot](../experiment-05-reconstruction-debt/README.md) used a diff
 
 **Authority.** After simulated access loss, the direct rule could support six definitive decisions in 100 historical cases. Fresh records restored 40 passes and 26 failures. The other 28 still warranted HOLD. The veto blocked 34 unsupported 72B approval attempts across repeated conditions. It never upgraded a hold. The direct rule achieved the same or greater coverage with zero model tokens because the observations were already categorized.
 
+[Matched timing ratios and earlier gate studies](RELATED_EVIDENCE.md) · [Recalculate the ratios](timing_check.py)
+
 ## Reproduce from a clone
 
 From the repository root run these commands in Python 3.12. The first command uses only the standard library. For full validation install the analysis dependencies in an isolated environment.
