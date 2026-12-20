@@ -6,6 +6,8 @@ Matthew Scott Gibson · Crimson University · Crimson Symphony Media LLC
 
 Research preprint · 20 December 2026
 
+Reserved Zenodo DOI: [10.5281/zenodo.25440242](https://doi.org/10.5281/zenodo.25440242) (publication pending).
+
 [Illustrated paper](The_Shadow_and_the_Source_V.pdf) · [Theorems](THEOREMS.md) · [Reconstruction debt](RECONSTRUCTION_DEBT.md) · [Primary references](WHEELER_SHANNON_LANDAUER.md) · [Crimson OS specification](CRIMSON_OS_SPEC.md) · [Exact benchmark ledger](BENCHMARKS.csv) · [Results](results.json)
 
 [Three Physicists Walk Into an Operating System](Three_Physicists_Walk_Into_an_Operating_System.md) · [X share caption](X_SHARE_CAPTION.md)

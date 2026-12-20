@@ -4,7 +4,7 @@ b4584f182b11dd1149f3fb331ce55b3ca69811003fe456aa1a1119cd0bfb9f0e  ./.github/work
 29ee2997bc66ed3d27825513f7ffcab55f3991a670ddf584bdc18980d056b446  ./CITATION.cff
 cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30  ./LICENSE
 5f1c37625142f4f014fe7d678abc7f167fdab8b631e6149672470f62f816d3d6  ./NOTICE
-69b4a8ba0c3b7eb8d16457749da2f804034369fe6a4a26ee9e1376f6b7203d94  ./README.md
+a6c6672c5b55ab2b5604789626c1f7473d9b808b85de439c13d5c44249d440b6  ./README.md
 7c45afdc05c4b3938e5d6774af509a3dc9dc266ffe9b2a781c0752630a5c3b1c  ./controls/check.py
 90790042e587fc2d65d05c5ea736ebc34b0499bf6947d0f57c1ef25a9fd04911  ./controls/compare.py
 eda492ed64078582dda273fcaceb6b56181b823678dcc01c0aff0869c2fb4c1b  ./controls/markers.py
@@ -162,7 +162,7 @@ dd433152fe3b0b8996e9ddd38b9cf2a0866b79a7e47c6ec50fba3652ecb51caa  ./research/sha
 f962dbd86cae9853f4b4f07f4b266df98fecb0d661d678fbbb1ab724bdc16e41  ./research/shadow-and-source-iv/verify.py
 f2842d3c07f1f8749d5e539c335455570e9385eda8129c7400837693a65c748a  ./research/shadow-and-source-v/BENCHMARKS.csv
 2d6b1492cd6c5f2427b5981ad976109bc082f0ea98947cb830c21cf200503981  ./research/shadow-and-source-v/CRIMSON_OS_SPEC.md
-167a8889325955faca38512f255f57d0719675675d6b67b95b9281c6c2ce81e8  ./research/shadow-and-source-v/README.md
+812889fc246d07ca5087bd6a1f4d82d46c05b7c24034268b76a2132b2bb92b71  ./research/shadow-and-source-v/README.md
 d7fbd24e6c441fa89b65170c799e7981ad43d29e7db794bbee10766ee242b52f  ./research/shadow-and-source-v/RECONSTRUCTION_DEBT.md
 d503f3ce13d20259d0242a1e6974c56ad17fae6f30a10f06ecc9503ee6894bff  ./research/shadow-and-source-v/RESEARCH_INDEX.md
 ceb6ada32b548428fefd34e14023b098a25a7df2238ee893dc58e2261663f7f9  ./research/shadow-and-source-v/THEOREMS.md
@@ -170,8 +170,8 @@ b769dde6b09e1704fc0a97efde6a8722f8597513972ebdcefe595bdf287f5ff1  ./research/sha
 813f7b22f36b59ae9b1905fe2d2d2110e80951c9c0906eda90945c9c6ff59572  ./research/shadow-and-source-v/Three_Physicists_Walk_Into_an_Operating_System.md
 0e390a52c1b2681db78a4733fa0cb7067835ec381a43cbb2cbb6e9a850f7cdb7  ./research/shadow-and-source-v/WHEELER_SHANNON_LANDAUER.md
 74a48401f8dac293250e3cccaa199a3c35e09c11772f2d5bb60a62c09a9415b6  ./research/shadow-and-source-v/X_SHARE_CAPTION.md
-8f9beaf7354331652856d5c606fe94a1ec93ce04545ae1a5818d20dcc75377b9  ./research/shadow-and-source-v/ZENODO_DEPOSIT.md
-b943e14c206c4ec313e0be49058cc2045103f702b23d74d0192e8a288fc6da37  ./research/shadow-and-source-v/ZENODO_METADATA.json
+7727a551000cb062c9e0ca8ee6e9d9f9c235919d8c6f15f28116d08b75bdd2ef  ./research/shadow-and-source-v/ZENODO_DEPOSIT.md
+31b678d78f4b642eeed96fde8d7d2d893757e038690d088ab588e1707e539450  ./research/shadow-and-source-v/ZENODO_METADATA.json
 1bf411eec528d89002e94a41bade03a67b01a9b54d4158e0ab675bfe26f98c2c  ./research/shadow-and-source-v/evidence.py
 0094eef54b8c8c0cc147035c04bb1fb545ee2cacab4e552a4073384475a989bd  ./research/shadow-and-source-v/john.csv
 9008629f94ccb151aaedecd3039144188ca069ff38a6867fa8ec4f779ae633d0  ./research/shadow-and-source-v/paper/build.py
