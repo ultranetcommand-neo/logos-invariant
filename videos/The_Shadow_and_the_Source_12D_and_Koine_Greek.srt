@@ -1,0 +1,99 @@
+1
+00:00:00,380 --> 00:00:05,860
+What does my twelve-dimensional geometry
+have in common with the Greek word for “tasted”?
+
+2
+00:00:06,220 --> 00:00:07,880
+Watch the gold line.
+
+3
+00:00:08,240 --> 00:00:12,140
+All 78 edges are exactly the same length.
+
+4
+00:00:12,540 --> 00:00:14,980
+What you see is a projection.
+
+5
+00:00:15,200 --> 00:00:18,490
+And a projection can hide information.
+
+6
+00:00:18,980 --> 00:00:23,890
+I found five different models that put dots
+in exactly these six positions.
+
+7
+00:00:24,050 --> 00:00:26,140
+Which one did I start with?
+
+8
+00:00:26,540 --> 00:00:29,050
+Count the hits at position nine.
+
+9
+00:00:29,560 --> 00:00:32,290
+Only one model gives me eleven.
+
+10
+00:00:32,820 --> 00:00:34,820
+Now look at Koine Greek.
+
+11
+00:00:35,020 --> 00:00:37,600
+John, chapter two. Hebrews, chapter six.
+
+12
+00:00:37,920 --> 00:00:40,580
+A singular verb. A plural participle.
+
+13
+00:00:40,770 --> 00:00:43,680
+Five English translations. One identical word.
+
+14
+00:00:43,920 --> 00:00:44,940
+Tasted.
+
+15
+00:00:45,450 --> 00:00:47,200
+Now watch them together.
+
+16
+00:00:47,680 --> 00:00:50,830
+Different sources. Identical shadows.
+
+17
+00:00:51,120 --> 00:00:53,820
+What did each shadow leave out?
+
+18
+00:00:54,120 --> 00:00:55,970
+On the left, the count.
+
+19
+00:00:56,120 --> 00:00:58,110
+On the right, grammatical number.
+
+20
+00:00:58,430 --> 00:01:01,810
+It’s the same mathematical reconstruction problem.
+
+21
+00:01:02,130 --> 00:01:06,380
+I tested 608 combinations across 15 passages.
+
+22
+00:01:06,590 --> 00:01:11,780
+One extra bit from the Greek resolved
+every remaining ambiguity in this table.
+
+23
+00:01:12,060 --> 00:01:16,380
+What has to survive a transformation
+for me to recover the source?
+
+24
+00:01:16,610 --> 00:01:19,680
+That’s the question behind the Logos Invariant.

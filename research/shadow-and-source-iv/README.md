@@ -5,6 +5,8 @@
 Matthew Scott Gibson · Crimson University · Crimson Symphony Media LLC ·
 Exploratory study · 19 December 2026
 
+[**Watch the 81-second film**](https://github.com/ultranetcommand-neo/logos-invariant/raw/refs/heads/main/videos/The_Shadow_and_the_Source_12D_and_Koine_Greek.mp4) · [Scene guide and captions](../../videos/README.md#12d-geometry-and-koine-greek) · [Six points on the gold edge](../shadow-and-source/gold-edge/six-points/README.md)
+
 [Illustrated preprint](The_Shadow_and_the_Source_IV.pdf) · [Corpus controls](CORPUS.md) · [Verse panel](panel.tsv) · [All 608 comparisons](search.csv) · [Results](results.json) · [Verification code](verify.py) · [Study III](../shadow-and-source-iii/)
 
 Five English translations use **tasted** in both John 2:9 and Hebrews 6:5. John uses ἐγεύσατο, a third-person singular indicative. Hebrews uses γευσαμένους, an accusative masculine plural participle. With just those five English words, a reader cannot tell which of the two Greek forms produced the observation.

@@ -6,6 +6,10 @@
 
 Matthew Scott Gibson · Crimson University
 
+[**Watch The Shadow and the Source · 12D Geometry and Koine Greek**](https://github.com/ultranetcommand-neo/logos-invariant/raw/refs/heads/main/videos/The_Shadow_and_the_Source_12D_and_Koine_Greek.mp4) · 81 seconds · [Scene guide and captions](videos/README.md#12d-geometry-and-koine-greek)
+
+At 0:45, watch the two halves of the screen together. Five geometric models produce the same six gold points. Two Greek forms become “tasted” in English. What extra information lets you recover the source?
+
 **[The Shadow and the Source III · Recovering the links behind a score](research/shadow-and-source-iii/README.md)** · [Illustrated preprint](research/shadow-and-source-iii/The_Shadow_and_the_Source_III.pdf) · [All 16 examples](research/shadow-and-source-iii/witnesses.csv) · [Exact query costs](research/shadow-and-source-iii/queries.txt)
 
 Two additions in 1 Peter 2 reach 6,328 across the same verses. Which one produced the match? Even keeping all 81 placement flags leaves 16 possible lists of qualifying links. Recovering the full list takes four yes-or-no questions in the worst case, five if each question can inspect only one book, and six if those local questions must be chosen in advance.

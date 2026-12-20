@@ -1,3 +1,27 @@
+# 12D Geometry and Koine Greek
+
+[**Watch The Shadow and the Source**](https://github.com/ultranetcommand-neo/logos-invariant/raw/refs/heads/main/videos/The_Shadow_and_the_Source_12D_and_Koine_Greek.mp4) · [MP4 on GitHub](The_Shadow_and_the_Source_12D_and_Koine_Greek.mp4) · [English captions](The_Shadow_and_the_Source_12D_and_Koine_Greek.srt) · [Study IV](../research/shadow-and-source-iv/README.md)
+
+[![Five projected models share six gold points. Two Greek forms share the English word “tasted.”](koine-greek.jpg)](https://github.com/ultranetcommand-neo/logos-invariant/raw/refs/heads/main/videos/The_Shadow_and_the_Source_12D_and_Koine_Greek.mp4)
+
+**At 0:45, watch both halves of the screen.** Follow the paths from the sources to their shared observations. As the paths reverse, see which clue picks out a source on each side.
+
+| Time | What to watch |
+|---|---|
+| 0:08 | The projected lengths change as the simplex rotates. All 78 edges retain unit length in twelve dimensions. |
+| 0:19 | Five models put dots at [the same six positions](../research/shadow-and-source/gold-edge/six-points/README.md). Only one of the five gives 11 hits at position 9. |
+| 0:33 | John 2:9 uses ἐγεύσατο and Hebrews 6:5 uses γευσαμένους. [Five translations](../research/translation-audit/Taste_Translation_Comparison.md) render both Greek forms as “tasted.” |
+| 0:45 | The split screen compares recovering the geometric model from a count with distinguishing two Greek forms by grammatical number. |
+| 1:02 | The lights represent the [15 occurrences of γεύομαι](../research/shadow-and-source-iv/panel.tsv) in order. Each light marks a row whose Greek grammatical tag is unique given the displayed information. |
+
+The final row uses a singular flag supplied by the Greek source. It resolves all 15 rows within the known table. In the [withheld-verse check](../research/shadow-and-source-iv/README.md#what-the-lookup-table-can-do), the smallest successful pair of translations plus that flag gives five correct answers and ten cases with no matching entry.
+
+Matthew Scott Gibson · Crimson University · [MattGibson.net](https://mattgibson.net)
+
+81 seconds · 1080p at 30 fps · Synthetic narration, original score and English captions
+
+---
+
 # What Does a Shadow Sound Like?
 
 [**Watch the film**](https://github.com/ultranetcommand-neo/logos-invariant/raw/refs/heads/main/videos/What_Does_a_Shadow_Sound_Like.mp4) · [MP4 on GitHub](What_Does_a_Shadow_Sound_Like.mp4) · [Experiment 04](../research/choice-and-ambiguity/README.md)

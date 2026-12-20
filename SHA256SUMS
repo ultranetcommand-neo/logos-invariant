@@ -4,7 +4,7 @@ b4584f182b11dd1149f3fb331ce55b3ca69811003fe456aa1a1119cd0bfb9f0e  ./.github/work
 29ee2997bc66ed3d27825513f7ffcab55f3991a670ddf584bdc18980d056b446  ./CITATION.cff
 cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30  ./LICENSE
 5f1c37625142f4f014fe7d678abc7f167fdab8b631e6149672470f62f816d3d6  ./NOTICE
-9575bcc1834c6b9927a1732990027f7f52dfee63cea67ae9d3e412e07053adff  ./README.md
+dba6d66469c859dee05bd59c55abb8e8e8fd3264e93d4ebf97a4d1622f1050cd  ./README.md
 7c45afdc05c4b3938e5d6774af509a3dc9dc266ffe9b2a781c0752630a5c3b1c  ./controls/check.py
 90790042e587fc2d65d05c5ea736ebc34b0499bf6947d0f57c1ef25a9fd04911  ./controls/compare.py
 eda492ed64078582dda273fcaceb6b56181b823678dcc01c0aff0869c2fb4c1b  ./controls/markers.py
@@ -150,7 +150,7 @@ b1105418ab3b675e487b694ca6e9509f82afbb11e1fb374e21c50729a9d22015  ./research/sha
 eeceffb7c01eec4156d35b829d207c151f2d1c3874f1b338cc7ab7571589cac6  ./research/shadow-and-source-iii/verify.py
 93236ec1b553accd8441a832d85e6d95a2d735195bb5e8cfb5096d96689342a0  ./research/shadow-and-source-iii/witnesses.csv
 9d19320d8f5ce02590634677244a6c9607eaea9a8fa52fde2990182ed26c940c  ./research/shadow-and-source-iv/CORPUS.md
-dd7434eba61ee191cd4256ff50a786664f2e99b6732842a5f3d818150d2de7dd  ./research/shadow-and-source-iv/README.md
+0307d93419da7e4ea5a412919e57b86a6c5f622263cd81286f0108a1dfa24af8  ./research/shadow-and-source-iv/README.md
 eebfb6512bd4a9fa83202b53b9c5f960765f204073aed53a6ad4c598451fd02b  ./research/shadow-and-source-iv/The_Shadow_and_the_Source_IV.pdf
 8695a0a5d89adb25cb8ef64f5ed188509284fb1a3856aee0a0baa85ab26b6634  ./research/shadow-and-source-iv/corpus-counts.json
 80ccbbfab7f8a6d5cd757330ed6c97d78e55e81e3006e8f77101d37ea7c773c1  ./research/shadow-and-source-iv/corpus-results.json
@@ -334,8 +334,11 @@ bd4e94b63ce608b12f0ec077d8c06219dba7b9767018f7c9afd0c3a2375d7de1  ./textual/gree
 1cf451c92f864b1805213682ba968c567c822c0e0882c8d87556ade51c74d642  ./textual/source_hashes.csv
 0eaa3b65af6b0776a6699f2332130f8c3613b09d7b2a27415053cd70421a7d06  ./textual/verify.py
 44efb984e0a3b237a8a2348630eea660d85feb880eadc2ce3526b9ba8e9f94e5  ./verify.py
-8fa9d6a5d39391159cdc679d1648596455380f913e80df80e3338c2ca2925e8c  ./videos/README.md
+ba35bd8da9dabcbc48fdce6e5b5dec22bed92abbf8322a177489caac74274366  ./videos/README.md
 0afacabdaf716122411d173eac9d4272a38674a45a5802398c009e4ec435bca2  ./videos/Row_37_The_Fold_and_the_Shadow.mp4
+bc36b6b768108b41a3e3e6a33415428bba4612f557cbfb06f21880b59489a373  ./videos/The_Shadow_and_the_Source_12D_and_Koine_Greek.mp4
+bbbcc251060412fa039f33581657181387e2aedc639ebd96302c69ad6b4b0ea7  ./videos/The_Shadow_and_the_Source_12D_and_Koine_Greek.srt
 d442b0a3c475ce09bf743bab83c40479a69a9e8812f76cfab7999987428564e7  ./videos/What_Does_a_Shadow_Sound_Like.mp4
+99e4d422eb04158c02326290c7439af118ec684a598d2791527596ea3acea9db  ./videos/koine-greek.jpg
 651291db47ea8a6f19ede79208ba44cff2b63d1e42d237f07fc8e4f5ca744f05  ./videos/row-37.jpg
 3cc20a1e58f4ed725c64e9b963c9a54f438cc2ece181ff55905dec479d92effc  ./videos/shadow-and-sound.jpg
