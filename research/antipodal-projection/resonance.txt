@@ -1,0 +1,10 @@
+fixed_sun axis prime det_mod_prime
+0 100 8089 3128
+0 110 8761 2127
+0 111 28081 17242
+0 123 8089 1074
+1 100 8761 608
+1 110 8089 614
+1 111 19009 13489
+1 123 19009 13944
+PASS. None of these eight generators has a rational imaginary frequency.
