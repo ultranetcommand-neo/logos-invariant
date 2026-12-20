@@ -11,6 +11,8 @@ Matthew Scott Gibson · Crimson University
 
 **[Three Physicists Walk Into an Operating System](research/shadow-and-source-v/Three_Physicists_Walk_Into_an_Operating_System.md)** · [X share caption](research/shadow-and-source-v/X_SHARE_CAPTION.md) — a public-facing article on reconstruction debt and Crimson OS.
 
+[Research series index](research/shadow-and-source-v/RESEARCH_INDEX.md) · [Zenodo deposit preparation](research/shadow-and-source-v/ZENODO_DEPOSIT.md)
+
 A conclusion is determined by an observation exactly when every compatible source agrees on the conclusion. Study V brings together geometry, translation, music, statistical links and verification. It replays the ambiguity certificates, distinguishes target recovery from full reconstruction, and computes exact global, local and static query costs. It also specifies four verifier states and separates the mathematical costs from untested energy and cognitive-workload hypotheses.
 
 [**Watch The Shadow and the Source · 12D Geometry and Koine Greek**](https://github.com/ultranetcommand-neo/logos-invariant/raw/refs/heads/main/videos/The_Shadow_and_the_Source_12D_and_Koine_Greek.mp4) · 81 seconds · [Scene guide and captions](videos/README.md#12d-geometry-and-koine-greek)

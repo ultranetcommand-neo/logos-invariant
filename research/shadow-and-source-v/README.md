@@ -10,6 +10,8 @@ Research preprint · 20 December 2026
 
 [Three Physicists Walk Into an Operating System](Three_Physicists_Walk_Into_an_Operating_System.md) · [X share caption](X_SHARE_CAPTION.md)
 
+[Research series index](RESEARCH_INDEX.md) · [Zenodo deposit preparation](ZENODO_DEPOSIT.md)
+
 ## The central criterion
 
 For permitted states X, observation I, target Q and allowed measurements M, verify the target when the nonempty fiber F(y) = {x : I(x) = y} lies in one answer class:

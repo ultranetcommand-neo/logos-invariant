@@ -1,0 +1,42 @@
+{
+  "title": "The Shadow and the Source V — Minimum Sufficient Evidence and the Cost of Reconstruction",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Gibson, Matthew Scott",
+      "affiliation": "Crimson University; Crimson Symphony Media LLC"
+    }
+  ],
+  "description": "<p>This preprint unifies task-relative verification across discrete geometry, music, Koine Greek morphology, statistical inference, and software execution. A target is determined by an observation exactly when all compatible source states agree on the target. The study applies established factorization and information-theoretic principles to reproducible finite models, derives exact global and local binary-query costs, and proposes a four-state evidence contract for Crimson OS.</p><p>In the statistical chain model, 16 output lists remain compatible with the observed 81 indicators. Conditional entropy is 0.604437558 bits; optimal unrestricted mean query cost is 1.141733720 with maximum depth 15. At a common depth cap of five, local adaptive auditing costs approximately 2.49 times the global mean. The static local minimum is six questions. The study distinguishes logical non-injectivity from physical erasure and does not claim measured energy, token or cognitive-load savings. The Greek results are closed-panel identification, not general translation decoding. The work is an AI-assisted, self-published research preprint.</p>",
+  "keywords": [
+    "Reconstruction Debt",
+    "Minimum Sufficient Evidence",
+    "Relational Sufficiency",
+    "Information Theory",
+    "Inverse Problems",
+    "Decision Trees",
+    "AI Verification",
+    "Crimson OS",
+    "Logos Invariant"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/ultranetcommand-neo/logos-invariant",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.24849764",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25332606",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "version": "1.0"
+}
