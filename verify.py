@@ -53,6 +53,7 @@ def main():
     print(run('research/it3-four-conditions/check.py', ROOT).strip())
     print(run('research/it3-stability/check.py', ROOT).strip())
     print(run('research/antipodal-projection/check.py', ROOT).strip())
+    print(run('research/choice-and-ambiguity/check.py', ROOT).strip())
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
         for path in ('textual','datasets'):
