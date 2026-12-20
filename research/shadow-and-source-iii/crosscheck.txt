@@ -1,0 +1,8 @@
+counted books uniform | eligible 57 | sides separately possible 28 | jointly possible 25 | observed 1 | PASS
+counted books john_fixed | eligible 57 | sides separately possible 26 | jointly possible 23 | observed 1 | PASS
+counted chapters uniform | eligible 57 | sides separately possible 2 | jointly possible 2 | observed 1 | PASS
+counted chapters john_fixed | eligible 57 | sides separately possible 2 | jointly possible 2 | observed 1 | PASS
+omitted books uniform | eligible 74 | sides separately possible 26 | jointly possible 21 | observed 0 | PASS
+omitted books john_fixed | eligible 74 | sides separately possible 24 | jointly possible 19 | observed 0 | PASS
+omitted chapters uniform | eligible 74 | sides separately possible 1 | jointly possible 1 | observed 0 | PASS
+omitted chapters john_fixed | eligible 74 | sides separately possible 1 | jointly possible 1 | observed 0 | PASS

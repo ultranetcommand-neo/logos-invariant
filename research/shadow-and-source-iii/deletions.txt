@@ -1,0 +1,22 @@
+Counted iota. Total chains 57 covering cornerstone vocabulary 3
+Starting at 2701 1 with creation/Logos increment 1 with both a marked increment and a cornerstone interval 1
+Opening | Prefix | Added verse | Added score | End | Marked increment
+1Pe 2:3 | 15 | Jn 16:10 | 6313 | 1Pe 2:22 | False
+1Pe 2:3 | 2701 | Jn 1:1 | 3627 | 1Pe 2:22 | True
+1Pe 2:1 | 4950 | Mt 24:25 | 1378 | 1Pe 2:22 | False
+Deleted prefixes | 1Pe scoring offsets | score | BF | posterior | eligible sites | all eligible sites unchanged
+none | 21/100 | 3 | 6.95584486 | 87.430625% | 412 | True
+15 | 21/100 | 3 | 6.95584486 | 87.430625% | 412 | True
+2701 | 21/100 | 3 | 6.95584486 | 87.430625% | 412 | True
+4950 | 19/100 | 3 | 7.28040039 | 87.923289% | 410 | False
+15, 2701 | 21/100 | 3 | 6.95584486 | 87.430625% | 412 | True
+15, 4950 | 19/100 | 3 | 7.28040039 | 87.923289% | 410 | False
+2701, 4950 | 19/100 | 3 | 7.28040039 | 87.923289% | 410 | False
+15, 2701, 4950 | 4/100 | 2 | 2.32697662 | 69.942680% | 395 | False
+Single deletions leaving the entire eligible set unchanged: 38
+Conditional comparisons for the unmodified catalog
+Fixed [] upper tail 2.910657656% incremental BF 6.95584486
+Fixed ['Col', 'Jn'] upper tail 50.587399594% incremental BF 0.22648848
+Fixed ['1Pe', 'Col', 'Jn'] upper tail 100.000000000% incremental BF 0.07037262
+No additional hits 62.547595450%
+All comparisons are retrospective. No search-wide probability is implied.

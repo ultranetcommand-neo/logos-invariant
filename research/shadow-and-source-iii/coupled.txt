@@ -1,0 +1,31 @@
+counted iota, books. 57 eligible, 1 observed.
+uniform                  active=25 E=0.003854871 any=0.383647483% specific=0.021939954% after deletion=0.361870632%
+  Exact Pr(any) = 1583107129105597751412216193/412646296418031502679186880000 specific = 19/86600
+john_fixed               active=23 E=0.193409037 any=19.198145738% specific=19.000000000% after deletion=0.339393075%
+john_creation_point      active=23 E=0.030551894 any=3.033500598% specific=2.714285714% after deletion=0.339393075%
+  Exact Pr(any) = 5325355237834331979511667/175551481398214447475040000 specific = 19/700
+john_and_peter_points    active=23 E=0.136325659 any=13.533668079% specific=12.925170068% after deletion=0.704584634%
+  Exact Pr(any) = 592478960312132682742739/4377815067367972783908810 specific = 19/147
+all_book_scores          active= 4 E=0.134041541 any=13.336198145% specific=12.925170068% after deletion=0.477953352%
+  Exact Pr(any) = 382715863/2869752375 specific = 19/147
+all_track_flags          active= 4 E=0.134041541 any=13.336198145% specific=12.925170068% after deletion=0.477953352%
+  Exact Pr(any) = 382715863/2869752375 specific = 19/147
+john_peter_fixed         active=21 E=1.003371147 any=100.000000000% specific=100.000000000% after deletion=0.335771814%
+
+counted iota, chapters. 57 eligible, 1 observed.
+uniform                  active= 2 E=0.027760638 any=2.757067279% specific=1.552287582% after deletion=1.223776224%
+   Mk 12:12 [5565] + Mk 10:44 -> Mk 12:41 7/572
+   1Pe 2:3 [2701] + Jn 1:1 -> 1Pe 2:22 19/1224
+john_fixed               active= 2 E=0.803904429 any=79.421620047% specific=79.166666667% after deletion=1.223776224%
+
+omitted iota, books. 74 eligible, 0 observed.
+uniform                  active=21 E=0.001464639 any=0.135475383% specific=0.000000000% after deletion=0.135475383%
+john_fixed               active=19 E=0.001442701 any=0.133306464% specific=0.000000000% after deletion=0.133306464%
+
+omitted iota, chapters. 74 eligible, 0 observed.
+uniform                  active= 1 E=0.015957447 any=1.595744681% specific=0.000000000% after deletion=1.595744681%
+   Lk 20:22 [630] + Heb 6:14 -> Lk 20:38 3/188
+john_fixed               active= 1 E=0.015957447 any=1.595744681% specific=0.000000000% after deletion=1.595744681%
+
+The probabilities are for at least one qualifying chain. With zero observed, the observed upper tail is 1.
+PASS. Exact results agree with exact.json.

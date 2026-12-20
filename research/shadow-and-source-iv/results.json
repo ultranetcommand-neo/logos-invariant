@@ -1,0 +1,294 @@
+{
+  "ESV_minus_NASB1995_conditional_bits_on_13_matches": {
+    "participle": 0.065750229,
+    "tag": 0.277664652
+  },
+  "ambiguous_five_annotated": [
+    {
+      "John 8:52": "3AMS-S--",
+      "Luke 9:27": "3AMS-P--",
+      "Mark 9:1": "3AMS-P--",
+      "Matthew 16:28": "3AMS-P--"
+    },
+    {
+      "Hebrews 6:5": "-AMPAPM-",
+      "John 2:9": "3AMI-S--"
+    },
+    {
+      "Acts 10:10": "-AMN----",
+      "Acts 20:11": "-AMPNSM-"
+    }
+  ],
+  "distinct_tags_per_code": {
+    "ESV": {
+      "-": 2,
+      "D": 4,
+      "V": 5
+    },
+    "KJV": {
+      "-": 2,
+      "D": 4,
+      "V": 4
+    },
+    "NASB1995": {
+      "-": 2,
+      "D": 3,
+      "G": 1,
+      "V": 5
+    },
+    "NIV": {
+      "-": 2,
+      "D": 3,
+      "G": 1,
+      "N": 1,
+      "V": 3
+    },
+    "NLT": {
+      "-": 5,
+      "D": 4,
+      "N": 2,
+      "V": 1
+    }
+  },
+  "leave_one_out_with_singular": {
+    "NIV_NLT": {
+      "correct": 5,
+      "group_sizes": {
+        "1": 10,
+        "2": 1,
+        "3": 1
+      },
+      "incorrect": 0,
+      "rows": [
+        {
+          "observed": "3AMS-P--",
+          "prediction": "3AMS-P--",
+          "reference": "Matthew 16:28",
+          "training_matches": 2
+        },
+        {
+          "observed": "-AMPNSM-",
+          "prediction": null,
+          "reference": "Matthew 27:34",
+          "training_matches": 0
+        },
+        {
+          "observed": "3AMS-P--",
+          "prediction": "3AMS-P--",
+          "reference": "Mark 9:1",
+          "training_matches": 2
+        },
+        {
+          "observed": "3AMS-P--",
+          "prediction": "3AMS-P--",
+          "reference": "Luke 9:27",
+          "training_matches": 2
+        },
+        {
+          "observed": "3FMI-S--",
+          "prediction": null,
+          "reference": "Luke 14:24",
+          "training_matches": 0
+        },
+        {
+          "observed": "3AMI-S--",
+          "prediction": null,
+          "reference": "John 2:9",
+          "training_matches": 0
+        },
+        {
+          "observed": "3AMS-S--",
+          "prediction": null,
+          "reference": "John 8:52",
+          "training_matches": 0
+        },
+        {
+          "observed": "-AMN----",
+          "prediction": "-AMN----",
+          "reference": "Acts 10:10",
+          "training_matches": 1
+        },
+        {
+          "observed": "-AMPNSM-",
+          "prediction": null,
+          "reference": "Acts 20:11",
+          "training_matches": 0
+        },
+        {
+          "observed": "-AMN----",
+          "prediction": "-AMN----",
+          "reference": "Acts 23:14",
+          "training_matches": 1
+        },
+        {
+          "observed": "2AMS-S--",
+          "prediction": null,
+          "reference": "Colossians 2:21",
+          "training_matches": 0
+        },
+        {
+          "observed": "3AMS-S--",
+          "prediction": null,
+          "reference": "Hebrews 2:9",
+          "training_matches": 0
+        },
+        {
+          "observed": "-AMPAPM-",
+          "prediction": null,
+          "reference": "Hebrews 6:4",
+          "training_matches": 0
+        },
+        {
+          "observed": "-AMPAPM-",
+          "prediction": null,
+          "reference": "Hebrews 6:5",
+          "training_matches": 0
+        },
+        {
+          "observed": "2AMI-P--",
+          "prediction": null,
+          "reference": "1 Peter 2:3",
+          "training_matches": 0
+        }
+      ],
+      "unseen_key": 10
+    },
+    "all_five": {
+      "correct": 3,
+      "group_sizes": {
+        "1": 12,
+        "3": 1
+      },
+      "incorrect": 0,
+      "rows": [
+        {
+          "observed": "3AMS-P--",
+          "prediction": "3AMS-P--",
+          "reference": "Matthew 16:28",
+          "training_matches": 2
+        },
+        {
+          "observed": "-AMPNSM-",
+          "prediction": null,
+          "reference": "Matthew 27:34",
+          "training_matches": 0
+        },
+        {
+          "observed": "3AMS-P--",
+          "prediction": "3AMS-P--",
+          "reference": "Mark 9:1",
+          "training_matches": 2
+        },
+        {
+          "observed": "3AMS-P--",
+          "prediction": "3AMS-P--",
+          "reference": "Luke 9:27",
+          "training_matches": 2
+        },
+        {
+          "observed": "3FMI-S--",
+          "prediction": null,
+          "reference": "Luke 14:24",
+          "training_matches": 0
+        },
+        {
+          "observed": "3AMI-S--",
+          "prediction": null,
+          "reference": "John 2:9",
+          "training_matches": 0
+        },
+        {
+          "observed": "3AMS-S--",
+          "prediction": null,
+          "reference": "John 8:52",
+          "training_matches": 0
+        },
+        {
+          "observed": "-AMN----",
+          "prediction": null,
+          "reference": "Acts 10:10",
+          "training_matches": 0
+        },
+        {
+          "observed": "-AMPNSM-",
+          "prediction": null,
+          "reference": "Acts 20:11",
+          "training_matches": 0
+        },
+        {
+          "observed": "-AMN----",
+          "prediction": null,
+          "reference": "Acts 23:14",
+          "training_matches": 0
+        },
+        {
+          "observed": "2AMS-S--",
+          "prediction": null,
+          "reference": "Colossians 2:21",
+          "training_matches": 0
+        },
+        {
+          "observed": "3AMS-S--",
+          "prediction": null,
+          "reference": "Hebrews 2:9",
+          "training_matches": 0
+        },
+        {
+          "observed": "-AMPAPM-",
+          "prediction": null,
+          "reference": "Hebrews 6:4",
+          "training_matches": 0
+        },
+        {
+          "observed": "-AMPAPM-",
+          "prediction": null,
+          "reference": "Hebrews 6:5",
+          "training_matches": 0
+        },
+        {
+          "observed": "2AMI-P--",
+          "prediction": null,
+          "reference": "1 Peter 2:3",
+          "training_matches": 0
+        }
+      ],
+      "unseen_key": 12
+    }
+  },
+  "observations": {
+    "NIV_NLT_annotated": {
+      "conditional_bits": 0.53333333,
+      "groups": 9,
+      "resolved_rows": 6
+    },
+    "NIV_NLT_annotated_plus_singular": {
+      "conditional_bits": 0.0,
+      "groups": 12,
+      "resolved_rows": 15
+    },
+    "five_annotated": {
+      "conditional_bits": 0.4830075,
+      "groups": 10,
+      "resolved_rows": 7
+    },
+    "five_annotated_plus_singular": {
+      "conditional_bits": 0.0,
+      "groups": 13,
+      "resolved_rows": 15
+    },
+    "five_bare": {
+      "conditional_bits": 0.61634083,
+      "groups": 9,
+      "resolved_rows": 5
+    },
+    "five_bare_plus_singular": {
+      "conditional_bits": 0.13333333,
+      "groups": 12,
+      "resolved_rows": 13
+    }
+  },
+  "occurrences": 15,
+  "successes": 10,
+  "tags": 9,
+  "tested": 608
+}

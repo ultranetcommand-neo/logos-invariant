@@ -6,6 +6,14 @@
 
 Matthew Scott Gibson · Crimson University
 
+**[The Shadow and the Source III · Recovering the links behind a score](research/shadow-and-source-iii/README.md)** · [Illustrated preprint](research/shadow-and-source-iii/The_Shadow_and_the_Source_III.pdf) · [All 16 examples](research/shadow-and-source-iii/witnesses.csv) · [Exact query costs](research/shadow-and-source-iii/queries.txt)
+
+Two additions in 1 Peter 2 reach 6,328 across the same verses. Which one produced the match? Even keeping all 81 placement flags leaves 16 possible lists of qualifying links. Recovering the full list takes four yes-or-no questions in the worst case, five if each question can inspect only one book, and six if those local questions must be chosen in advance.
+
+**[The Shadow and the Source IV · Recovering Greek morphology from English word choices](research/shadow-and-source-iv/README.md)** · [Illustrated preprint](research/shadow-and-source-iv/The_Shadow_and_the_Source_IV.pdf) · [All 608 comparisons](research/shadow-and-source-iv/search.csv) · [Greek corpus controls](research/shadow-and-source-iv/CORPUS.md)
+
+John 2:9 and Hebrews 6:5 both read “tasted” in five English translations. The Greek forms differ. In a table of 15 occurrences of γεύομαι, the five English labels, with nouns and verbs distinguished, identify the Greek grammatical tag in seven rows. Preserving one extra bit from the Greek resolves all 15 rows. When each verse is withheld in turn, the smallest successful pair of translations plus that bit gives five correct lookups and ten without a match. A separate [census](research/shadow-and-source-iv/mixed-verses.csv) finds 22 verses containing both singular and plural forms of σύ.
+
 **[Experiment 04 · Creative choice and reconstruction ambiguity](research/choice-and-ambiguity/README.md)** · [Results](research/choice-and-ambiguity/summary.csv) · [Download the study and listening examples](https://github.com/ultranetcommand-neo/logos-invariant/raw/main/research/Choice_and_Ambiguity.zip)
 
 How much can you reconstruct from a chord or a projection? In Markus J. Buehler’s published chorales, counting the voices on each pitch class across a passage distinguishes 79 of 80 pairs. BWV 324 preserves those counts throughout. Hear the difference and compare it with five geometries that cast the same six-point shadow.
@@ -113,7 +121,11 @@ Use Python 3.11 or newer with the standard library. From a checkout or extracted
 python verify.py
 ```
 
-This checks hashes, repeats the text and mechanical experiments, runs the [spin-ice checks](research/spin-ice/README.md#check-the-paper), [shadow reconstruction tests](research/shadow-and-source/README.md#reproduce-the-paper), [translation checks](research/translation-audit/README.md#files-and-replay) and [five-layer reconstruction](research/five-layer-reconstruction/README.md#reproduce-offline), rebuilds the ordered chains and checks the Bayesian calculations by two methods. It also checks the [IT³ curvature identity, midpoint geometry and package](research/it3-four-conditions/README.md). The [stability checks](research/it3-stability/README.md#reproduce) verify seven follow-ups and recount both stability spectra. The [music and geometry comparison](research/choice-and-ambiguity/README.md#reproduction) checks the saved musical classes, all 51 models and the offline package. The separate source replay reads the original MusicXML. The [antipodal comparison](research/antipodal-projection/README.md#reproduce) checks Stewart’s clock, the two embeddings, the harmonic ranks and the paired spectrum ledger. Its separate full replay recomputes the eight spectra and exact frequency tests. The [full IT³ simulations](research/it3-four-conditions/METHODS.md#reproduction) run separately with scientific Python packages and C++17. The main verifier writes intermediate files in a temporary directory. To independently rescore all 137,554 words and regenerate the keyword markers, obtain the [pinned Greek source](textual/README.md#reproduce) and run from this directory.
+The same command verifies [Study III](research/shadow-and-source-iii/README.md#reproduce) by rebuilding both chain catalogs, cross-checking exact probabilities and proving the query bounds. It replays [Study IV](research/shadow-and-source-iv/README.md#reproduce) from the verse tables and aggregate Greek counts, including the withheld lookups.
+
+The verifier also checks hashes, repeats the text and mechanical experiments, runs the [spin-ice checks](research/spin-ice/README.md#check-the-paper), [shadow reconstruction tests](research/shadow-and-source/README.md#reproduce-the-paper), [translation checks](research/translation-audit/README.md#files-and-replay) and [five-layer reconstruction](research/five-layer-reconstruction/README.md#reproduce-offline), rebuilds the ordered chains and checks the Bayesian calculations by two methods. It also checks the [IT³ curvature identity, midpoint geometry and package](research/it3-four-conditions/README.md). The [stability checks](research/it3-stability/README.md#reproduce) verify seven follow-ups and recount both stability spectra. The [music and geometry comparison](research/choice-and-ambiguity/README.md#reproduction) checks the saved musical classes, all 51 models and the offline package. The separate source replay reads the original MusicXML. The [antipodal comparison](research/antipodal-projection/README.md#reproduce) checks Stewart’s clock, the two embeddings, the harmonic ranks and the paired spectrum ledger. Its separate full replay recomputes the eight spectra and exact frequency tests. The [full IT³ simulations](research/it3-four-conditions/METHODS.md#reproduction) run separately with scientific Python packages and C++17. The main verifier writes intermediate files in a temporary directory.
+
+To independently rescore all 137,554 words, regenerate the keyword markers, rebuild the Study II ledgers and check Study IV's Greek annotations and corpus counts, obtain the [pinned Greek source](textual/README.md#reproduce) and run from this directory.
 
 ```sh
 python verify.py --source ../sblgnt-source
@@ -122,6 +134,8 @@ python verify.py --source ../sblgnt-source
 ## How much depends on the model?
 
 The within-book comparison gives 87.43% posterior weight to a model favoring lexical alignment under equal prior odds. Changing the comparison to within chapters gives 49.74%. Neither number estimates the probability of divine authorship. The features were chosen after seeing the observations. [Read the assumptions and unfavorable results](methodology/analysis.md) or inspect [every model run](results/odds.txt).
+
+[Study III](research/shadow-and-source-iii/README.md#two-ways-to-count-a-match) shows why deleting the 2,701 and John 1:1 chain leaves the 87.43% result unchanged. Another record covers the same interval. Testing which added verse carries the creation marker requires the original chain identities.
 
 ## Contribute
 

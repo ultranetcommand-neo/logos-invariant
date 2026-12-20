@@ -1,0 +1,23 @@
+verse,case_number_in_token_order,mixed_without_genitives
+1Co 12:21,GS GP,0
+2Ti 4:22,GS GP,0
+Ac 25:26,GP GS,0
+Ac 3:25,NP GP GS,0
+Ac 5:9,DP GS AS,1
+Ga 6:1,NP NS,1
+Jn 14:9,GP NS,0
+Jn 3:7,DS AP,1
+Jn 8:25,NS DP,1
+Lk 10:13,DS DS DP,1
+Lk 22:67,NS DP,1
+Lk 22:70,NS NP,1
+Lk 9:41,AP GP GS,0
+Mk 8:29,NP NS,1
+Mt 11:21,DS DS DP,1
+Mt 11:24,DP DS,1
+Mt 26:64,NS DP,1
+Mt 5:39,DP AS,1
+Mt 6:2,GS DP,0
+Mt 6:9,NP GS,0
+Re 2:10,GP DS,0
+Tit 3:15,AS GP,0

@@ -1,0 +1,9 @@
+All 16 integer masses and witnesses replayed. Total offsets in F81 656539072985878322092242042751062145420013775000000000
+After both positive index tests 84858791746474068841854413688912794305988175000000000 placements in 8 answer classes
+Depth 4 local impossible
+fixed mean 6 = 6.000000000 depth probabilities {6: '1'}
+initial mean 88/21 = 4.190476190 depth probabilities {4: '17/21', 5: '4/21'}
+Peter-first mean 86/21 = 4.095238095 depth probabilities {3: '2/21', 4: '5/7', 5: '4/21'}
+cap5 mean 514/147 = 3.496598639 depth probabilities {3: '34/49', 4: '17/147', 5: '4/21'}
+cap6 mean 503/147 = 3.421768707 depth probabilities {3: '39/49', 4: '2/147', 5: '8/49', 6: '4/147'}
+Arbitrary global questions, no depth cap, Huffman mean 1.141733720

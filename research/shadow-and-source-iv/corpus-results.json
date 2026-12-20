@@ -1,0 +1,56 @@
+{
+  "label_bits": 6.580804815,
+  "labels": 602,
+  "normalized": {
+    "ambiguous_types": 1005,
+    "conditional_label_bits": 0.206296261,
+    "observed_type_label_pairs": 18796,
+    "tokens_in_ambiguous_types": 44969,
+    "types": 17566
+  },
+  "pronoun": {
+    "case_number_counts": {
+      "AP": 431,
+      "AS": 195,
+      "DP": 607,
+      "DS": 215,
+      "GP": 559,
+      "GS": 478,
+      "NP": 236,
+      "NS": 173
+    },
+    "idealized_four_labels": {
+      "conditional_case_number_bits": 0.767724912,
+      "conditional_number_bits": 0.0,
+      "label_bits": 1.647440674,
+      "label_counts": {
+        "thee": 410,
+        "thou": 173,
+        "ye": 236,
+        "you": 1038
+      }
+    },
+    "invariant_you": {
+      "conditional_case_number_bits": 2.415165586,
+      "conditional_number_bits": 0.897677432,
+      "label_bits": 0.0,
+      "label_counts": {
+        "you": 1857
+      }
+    },
+    "mixed_non_genitive_verses": 12,
+    "mixed_verses": 22,
+    "non_genitive_tokens": 1857,
+    "non_genitive_verses": 1495,
+    "tokens": 2894,
+    "verses": 2023
+  },
+  "stripped": {
+    "ambiguous_types": 1047,
+    "conditional_label_bits": 0.198470219,
+    "observed_type_label_pairs": 20606,
+    "tokens_in_ambiguous_types": 43067,
+    "types": 19335
+  },
+  "tokens": 137554
+}

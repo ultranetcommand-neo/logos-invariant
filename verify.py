@@ -16,8 +16,8 @@ from textual.verify import verify as verify_text
 ROOT = Path(__file__).resolve().parent
 
 
-def run(script, directory):
-    return subprocess.check_output([sys.executable, '-X', 'utf8', '-B', ROOT/script],
+def run(script, directory, *args):
+    return subprocess.check_output([sys.executable, '-X', 'utf8', '-B', ROOT/script, *args],
                                    cwd=directory, text=True, encoding='utf8')
 
 
@@ -47,7 +47,10 @@ def main():
     print(run('research/itzhak-bars/Check_Simplex_Counts.py', ROOT).strip().splitlines()[-1])
     print(run('research/package_gold_edge.py', ROOT).strip())
     print(run('research/shadow-and-source/verify.py', ROOT).strip())
-    print(run('research/shadow-and-source-ii/verify.py', ROOT).strip())
+    source_args = ('--source', str(source)) if source else ()
+    print(run('research/shadow-and-source-ii/verify.py', ROOT, *source_args).strip())
+    print(run('research/shadow-and-source-iii/verify.py', ROOT).strip())
+    print(run('research/shadow-and-source-iv/verify.py', ROOT, *source_args).strip())
     print(run('research/translation-audit/verify.py', ROOT).strip())
     print(run('research/five-layer-reconstruction/verify.py', ROOT).strip())
     print(run('research/it3-four-conditions/check.py', ROOT).strip())
