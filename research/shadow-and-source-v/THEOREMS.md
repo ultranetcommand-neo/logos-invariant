@@ -14,6 +14,10 @@ Proof. (1) and (2) are the same condition. For (2)⇒(3), define q(y) as Q(x) fo
 
 For a single observation use the restricted domain F(y). Q may be determined even where I is non-injective. If Q is Boolean, the image of the fiber is {true}, {false}, {true,false}, or empty. These are VERIFIED, FAILED, UNDERDETERMINED and INCONSISTENT respectively. Test emptiness first. A certificate of ambiguity is a pair in the same fiber with different Q values. A pair is sufficient to refute identification but cannot certify that the rest of the modeled state space was exhaustively searched.
 
+## Creative choice and inverse ambiguity
+
+When a generator can choose any permitted state subject to I(x)=y, its choices are precisely the fiber F(y). The observer receiving y has the same set of possible source states under the identical constraints. Additional generator rules must also be included in X; otherwise the two sets can differ. This is the identity between creative freedom and inverse ambiguity in the [Buehler score comparison](../choice-and-ambiguity/). There is no implied bijection between the musical and geometric populations.
+
 ## 2. Measurement sufficiency and impossibility
 
 For a transcript t of follow-up readings let S(y,t) be the intersection of F(y) with their inverse images. A verifier may conclude Q=z only when S is nonempty and every member has Q=z. If there exist x₁,x₂ in F(y) with Q(x₁)≠Q(x₂) and m(x₁)=m(x₂) for every m in M, every deterministic adaptive strategy receives identical answers on the pair. Induction on the transcript proves that no such strategy separates them. Randomization independent of x cannot make exact discrimination possible.

@@ -10,6 +10,10 @@ Define the permitted state model and Boolean target Q before classifying. Keep u
 
 Use the cheapest authorized distinguishing measurement, chosen from the known state model and costs. Continue autonomously where evidence is available. Escalate to Bin 13 only if authority, human intent, or essential data cannot be obtained through permitted actions. Do not require a human to inspect every file when a trustworthy targeted observation is enough. Recheck stale evidence where time changes the truth of Q. No irreversible action is authorized by an ambiguity certificate.
 
+## Other motivating cases
+
+The earlier pigeon acoustics discussion used two mechanical configurations producing the same pulse rate. If pulse events per revolution are not known, the pulse rate alone cannot determine rotation rate. A refrigerator image and a table image can depict the same loaf moved or distinct loaves, so the quantity requires identity or temporal tracking. A marketing preview can pass programmed checks while lacking accessible playback. These motivate the schema; no new physical or inventory measurement is reported here. For the previously discussed 72 internally staged assignments, the known checks alone do not establish downstream installation. The six earlier preview failures must be distinguished from unresolved outcomes for the remaining assignments.
+
 ## Example: correct sound reaches a digital monitor
 
 In Experiment 03 the objective was a particular two-second synthetic recording, complete within a fixed observation window. Identical HTML and status receipts could describe correct sound, wrong sound, silence, interruption, or a synthetic success event. A separate monitor and source reference supplied target identity and completion evidence. Archived evidence includes 28 trials, one interrupted fixture excluded because it never started, and 27 correctly classified valid receipts. Four withheld receipts were identical despite different underlying fixtures. The baseline published scaffold returned the same score 4.6 across all 28. The prototype abstained on missing critical output evidence.
