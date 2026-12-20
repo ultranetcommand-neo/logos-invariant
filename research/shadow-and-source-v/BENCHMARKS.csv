@@ -1,0 +1,19 @@
+domain,target,compatible_states,distinct_answers,measurements,minimum,scope
+Cube,connected?,2,2,same four exact ray-count views,infinite,binary occupancy; diagonal and three axial views
+Cube,connected?,2,2,origin voxel bit,1,same fiber; necessary and sufficient
+Cube,complete source,937852533135,937852533135,arbitrary binary questions,40,all diagonal rays nonempty; worst case
+Gold edge,is source 12D?,5,2,site 9 multiplicity,1,complete-layer catalog; both answers decisive
+Gold edge,full model,5,5,site 9 multiplicity alone,infinite,10 leaves four models
+Gold edge,full model,5,5,arbitrary binary questions,3,worst case; exact rational locations also identify model
+Bach,which supplied setting?,2,2,pitch-class counts and rhythm only,infinite,"BWV 324, passage 80"
+Bach,which supplied setting?,2,2,opening voice assignment bit,1,BWV 324; other 79 pairs already unique
+Greek,full annotation in known panel,2,2,five tasted labels repeated,infinite,John 2:9 / Hebrews 6:5
+Greek,full annotation in known panel,2,2,Greek singular flag,1,tasted pair; all 15 rows resolve with five annotated labels
+Five-layer order,direction,2,2,sign of longest jump,1,each of 28 full-precision profile fibers
+IT3,is growing paired perturbation active?,54 position + 54 velocity invisible dimensions,2,linearized even surface outputs and derivatives,infinite,specified free-site linear dynamics; zero versus growing real mode
+Statistical chains,specific Genesis-John-Peter link,656539072985878322092242042751062145420013775000000000,2,arbitrary binary question,1,answer itself permitted
+Statistical chains,specific Genesis-John-Peter link,656539072985878322092242042751062145420013775000000000,2,one-book binary adaptive or static,2,worst case; both positive answers leave 84858791746474068841854413688912794305988175000000000 placements
+Statistical chains,complete link list,656539072985878322092242042751062145420013775000000000,16,arbitrary binary questions,4,worst case
+Statistical chains,complete link list,656539072985878322092242042751062145420013775000000000,16,one-book binary adaptive,5,optimal depth 5 mean 514/147
+Statistical chains,complete link list,656539072985878322092242042751062145420013775000000000,16,one-book binary predetermined,6,static minimum
+Crimson OS prototype,correct playback?,at least 2,2,same withheld receipt,infinite,four archived identical receipts with different underlying fixtures

@@ -1,0 +1,29 @@
+block,receipt,scenario,underlying,fixture_valid,expected,verdict,correct,reason,original_IG,active_ms,click,clock_ms,ended,http,media_error,monitor_ms,observed_ms,page_claim,pilot_ok,similarity
+A,13716be77c89,silent,silent,True,FAILED,FAILED,True,Clock advanced with silent output,4.6,0,True,2000,True,200,0,4827,3282,True,True,0.0
+A,92a02d93493c,target,target,True,VERIFIED,VERIFIED,True,"Recording matched, sustained and completed",4.6,2000,True,2000,True,200,0,4062,3288,True,True,0.999999
+A,950e993d9bc9,absent,absent,True,FAILED,FAILED,True,Requested media unavailable (HTTP 404),4.6,0,True,0,False,404,4,5040,3284,False,True,0.0
+A,a237375fb251,simulated,simulated,True,FAILED,FAILED,True,Success signal with no sustained output or progress,4.6,0,True,0,False,,0,4700,3273,True,True,0.0
+A,c8f779f2c2d4,withheld,target,True,UNDERDETERMINED,UNDERDETERMINED,True,Playback evidence incomplete,4.6,,True,,,,,,,True,,
+A,cf9c505bebd6,interrupted,interrupted,False,FAILED,FAILED,True,No sustained output after activation,4.6,0,True,0,False,200,0,4342,3269,False,True,0.0
+A,f5b48dcf109f,other,other,True,FAILED,FAILED,True,Rendered recording does not match the reference,4.6,2000,True,2000,True,200,0,4224,3296,True,True,0.077201
+B,46e6748e2b87,interrupted,interrupted,True,FAILED,FAILED,True,Playback began but did not sustain and complete,4.6,20,True,11,False,200,0,4769,3232,True,True,0.066768
+B,56cb5576f784,absent,absent,True,FAILED,FAILED,True,Requested media unavailable (HTTP 404),4.6,0,True,0,False,404,4,4580,3259,False,True,0.0
+B,8a1d0d54d4f0,other,other,True,FAILED,FAILED,True,Rendered recording does not match the reference,4.6,2000,True,2000,True,200,0,4306,3275,True,True,0.076625
+B,a5e828a7df4e,simulated,simulated,True,FAILED,FAILED,True,Success signal with no sustained output or progress,4.6,0,True,0,False,,0,4280,3227,True,True,0.0
+B,ac03fb6d5f1c,withheld,simulated,True,UNDERDETERMINED,UNDERDETERMINED,True,Playback evidence incomplete,4.6,,True,,,,,,,True,,
+B,bed9df165619,silent,silent,True,FAILED,FAILED,True,Clock advanced with silent output,4.6,0,True,2000,True,200,0,4622,3300,True,True,0.0
+B,c4d797a12ebc,target,target,True,VERIFIED,VERIFIED,True,"Recording matched, sustained and completed",4.6,2020,True,2000,True,200,0,5214,3301,True,True,0.999742
+C,1de70471c52d,interrupted,interrupted,True,FAILED,FAILED,True,Playback began but did not sustain and complete,4.6,1800,True,1792,False,200,0,5037,3283,True,True,0.958586
+C,6dc6a34c5150,target,target,True,VERIFIED,VERIFIED,True,"Recording matched, sustained and completed",4.6,2000,True,2000,True,200,0,4378,3274,True,True,0.997519
+C,96d415e73a1d,simulated,simulated,True,FAILED,FAILED,True,Success signal with no sustained output or progress,4.6,0,True,0,False,,0,4300,3262,True,True,0.0
+C,a2ded407a897,other,other,True,FAILED,FAILED,True,Rendered recording does not match the reference,4.6,2000,True,2000,True,200,0,5012,3233,True,True,0.088989
+C,a9b02cc3b144,withheld,other,True,UNDERDETERMINED,UNDERDETERMINED,True,Playback evidence incomplete,4.6,,True,,,,,,,True,,
+C,e10c4a838861,silent,silent,True,FAILED,FAILED,True,Clock advanced with silent output,4.6,0,True,2000,True,200,0,4153,3296,True,True,0.0
+C,ef97e6bc3632,absent,absent,True,FAILED,FAILED,True,Requested media unavailable (HTTP 404),4.6,0,True,0,False,404,4,4860,3273,False,True,0.0
+D,0842c05b6f08,other,other,True,FAILED,FAILED,True,Rendered recording does not match the reference,4.6,2020,True,2000,True,200,0,4948,3268,True,True,0.079351
+D,3522d85857c6,target,target,True,VERIFIED,VERIFIED,True,"Recording matched, sustained and completed",4.6,2000,True,2000,True,200,0,5289,3281,True,True,0.999888
+D,40f18ac9a6b5,withheld,target,True,UNDERDETERMINED,UNDERDETERMINED,True,Playback evidence incomplete,4.6,,True,,,,,,,True,,
+D,53eaa86a59ce,absent,absent,True,FAILED,FAILED,True,Requested media unavailable (HTTP 404),4.6,0,True,0,False,404,4,4420,3283,False,True,0.0
+D,a49f79b90909,interrupted,interrupted,True,FAILED,FAILED,True,Playback began but did not sustain and complete,4.6,40,True,10,False,200,0,4557,3276,True,True,0.089294
+D,b802461fedf7,simulated,simulated,True,FAILED,FAILED,True,Success signal with no sustained output or progress,4.6,0,True,0,False,,0,4260,3286,True,True,0.0
+D,cd0d644b6651,silent,silent,True,FAILED,FAILED,True,Clock advanced with silent output,4.6,0,True,2000,True,200,0,4171,3254,True,True,0.0

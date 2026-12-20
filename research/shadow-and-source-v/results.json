@@ -1,0 +1,22 @@
+{
+  "answer_classes": 16,
+  "chain_states": 656539072985878322092242042751062145420013775000000000,
+  "empty_probability": "2487036512/2869752375",
+  "entropy_bits": 0.604437558,
+  "global_depth4_mean": "4",
+  "global_depth5_mean": "96758785/68874057",
+  "global_depth6_mean": "9889313654/8609257125",
+  "global_huffman_depth": 15,
+  "global_huffman_mean": "37951657/33240375",
+  "landauer_joule_300K": 2.870978885078724e-21,
+  "local_depth5_mean": "514/147",
+  "local_depth6_mean": "503/147",
+  "local_static_mean": "6",
+  "playback_correct": 27,
+  "playback_total": 28,
+  "playback_valid": 27,
+  "playback_withheld": 4,
+  "refined_states": 84858791746474068841854413688912794305988175000000000,
+  "specific_probability": "19/147",
+  "target_local_depth2_mean": "8/7"
+}

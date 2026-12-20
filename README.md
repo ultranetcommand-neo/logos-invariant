@@ -6,6 +6,11 @@
 
 Matthew Scott Gibson · Crimson University
 
+
+**[The Shadow and the Source V · Minimum Sufficient Evidence and the Cost of Reconstruction](research/shadow-and-source-v/README.md)** · [Illustrated paper](research/shadow-and-source-v/The_Shadow_and_the_Source_V.pdf) · [Theorems](research/shadow-and-source-v/THEOREMS.md) · [Exact ledger](research/shadow-and-source-v/BENCHMARKS.csv) · [Crimson OS specification](research/shadow-and-source-v/CRIMSON_OS_SPEC.md)
+
+A conclusion is determined by an observation exactly when every compatible source agrees on the conclusion. Study V brings together geometry, translation, music, statistical links and verification. It replays the ambiguity certificates, distinguishes target recovery from full reconstruction, and computes exact global, local and static query costs. It also specifies four verifier states and separates the mathematical costs from untested energy and cognitive-workload hypotheses.
+
 [**Watch The Shadow and the Source · 12D Geometry and Koine Greek**](https://github.com/ultranetcommand-neo/logos-invariant/raw/refs/heads/main/videos/The_Shadow_and_the_Source_12D_and_Koine_Greek.mp4) · 81 seconds · [Scene guide and captions](videos/README.md#12d-geometry-and-koine-greek)
 
 At 0:45, watch the two halves of the screen together. Five geometric models produce the same six gold points. Two Greek forms become “tasted” in English. What extra information lets you recover the source?
