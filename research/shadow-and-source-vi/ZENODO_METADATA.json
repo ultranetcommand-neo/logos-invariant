@@ -1,0 +1,35 @@
+{
+  "title": "The Shadow and the Source VI — Intelligence, Evidence, and the Authority to Verify",
+  "creators": [
+    {
+      "name": "Gibson, Matthew Scott",
+      "orcid": "0009-0001-4167-201X",
+      "affiliation": "Crimson University · Crimson Symphony Media LLC"
+    }
+  ],
+  "publication_type": "preprint",
+  "upload_type": "publication",
+  "language": "eng",
+  "version": "1.0",
+  "description": "When can a software reviewer certify that a build succeeded? I tested three ways an audit can go wrong. A reviewer can spend unnecessary work recovering evidence, lose access to a decisive observation, or approve a claim the evidence leaves unresolved. Three paired experiments on generated workflows and status lists produced 3,840 trials and 5,677 constrained model calls across three Qwen configurations. For Qwen2.5 32B, early signed observations reduced mean tokens by 54.7% relative to on-demand inspection while increasing total reads by 43.4%. Automatic live inspection produced identical model inputs and actions in all 269 fresh comparisons across models. Adding truthful counts to unchanged lists shifted unsupported approvals in opposite directions on 17 of 55 matched cases for 4B and 72B. After simulated source loss, fresh records allowed a deterministic rule to support 72 definitive decisions in 100 historical audits, compared with six using remaining live access. A separate veto blocked 34 unsupported approval attempts. The findings distinguish the value of early measurement, the value of retaining evidence, and the authority to accept a verdict. They apply to fixed artifacts and explicit acceptance criteria.",
+  "keywords": [
+    "Reconstruction debt",
+    "AI verification",
+    "LLM agents",
+    "Evidence preservation",
+    "Runtime enforcement",
+    "Software provenance",
+    "Selective classification",
+    "Prompt sensitivity",
+    "Crimson OS",
+    "The Logos Invariant"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/ultranetcommand-neo/logos-invariant/tree/ff949261fde12a3b0492e4e4b187580df0c93b4c/research/shadow-and-source-vi",
+      "relation": "isSupplementedBy",
+      "scheme": "url",
+      "resource_type": "dataset"
+    }
+  ]
+}

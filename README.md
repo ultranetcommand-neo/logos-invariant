@@ -15,7 +15,7 @@ Matthew Scott Gibson · Crimson University
 
 Study V reserved DOI: [10.5281/zenodo.25440242](https://doi.org/10.5281/zenodo.25440242) (publication pending).
 
-**[Study VI · Evidence and verification in Crimson OS](research/shadow-and-source-vi/README.md)** · [Complete Experiment 06 archive](research/shadow-and-source-vi/experiment_06.zip) · [Results](research/shadow-and-source-vi/browse/REPORT.md) · [Implications for AI reviewers](research/shadow-and-source-vi/IMPLICATIONS.md)
+**[The Shadow and the Source VI · Intelligence, Evidence, and the Authority to Verify](research/shadow-and-source-vi/README.md)** · [19-page preprint](research/shadow-and-source-vi/The_Shadow_and_the_Source_VI.pdf) · [Matched timings and earlier gates](research/shadow-and-source-vi/RELATED_EVIDENCE.md) · [Complete Experiment 06 archive](research/shadow-and-source-vi/experiment_06.zip) · [Results](research/shadow-and-source-vi/browse/REPORT.md) · [Implications for AI reviewers](research/shadow-and-source-vi/IMPLICATIONS.md)
 
 Across 3,840 synthetic trials and 5,677 model calls, early observation saved turns. The same truthful totals pushed 4B and 72B toward opposite decisions on 17 matched lists. After simulated source loss, fresh records preserved 66 additional supported decisions per 100 workflows under the direct rule. [Replay instructions and limits](research/shadow-and-source-vi/README.md#reproduce-from-a-clone).
 

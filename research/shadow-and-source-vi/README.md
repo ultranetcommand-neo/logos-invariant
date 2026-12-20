@@ -1,6 +1,8 @@
-# The Shadow and the Source VI · Experimental evidence
+# The Shadow and the Source VI — Intelligence, Evidence, and the Authority to Verify
 
 Matthew Scott Gibson · Crimson University · Crimson Symphony Media LLC · 20 December 2026
+
+[Read the 19-page preprint](The_Shadow_and_the_Source_VI.pdf) · [Manuscript source](paper/manuscript.md) · [Zenodo metadata](ZENODO_METADATA.json) · [Related studies](RELATED_EVIDENCE.md)
 
 **When should a build reviewer keep an observation?** This follow-up to [Study V, §12](../shadow-and-source-v/The_Shadow_and_the_Source_V.pdf#page=13) tests the cost of collecting evidence, how a model acts on it, and which decisions remain justified after handoff.
 
@@ -42,6 +44,10 @@ The standard check authenticates neither a signer nor a host. It checks both arc
 The complete ZIP preserves the original directory, including all 1,107 manifest entries plus the manifest itself. The [browse folder](browse/) mirrors original files byte for byte for reading on GitHub. To avoid duplicating unpacked fixtures, raw model blocks and frozen trees here, the browser view includes those in their respective ZIPs. Use the full archive for a standalone replay. SHA-256 of the original ZIP is `621f9182afe627032fc95d5aee6bd6062702543841b288c431461ce9c8405b48`.
 
 This work measures controlled synthetic tasks. The observer and driver share one trusted process. Signatures cannot independently attest that host. No production release, energy measurement, human workload test or general effect of model scale is claimed.
+
+### Rebuild the paper
+
+From the repository root, install `reportlab==4.4.10` and run `python -B research/shadow-and-source-vi/paper/build.py`. The program reads the [manuscript](paper/manuscript.md), deposit metadata, archived tables and fonts bundled with Studies I and II. The original data are fixed at [ea13c82](https://github.com/ultranetcommand-neo/logos-invariant/tree/ea13c827c3ae847105be4bb458e70c374235516a/research). The [additional code at ff94926](https://github.com/ultranetcommand-neo/logos-invariant/tree/ff949261fde12a3b0492e4e4b187580df0c93b4c/research/shadow-and-source-vi) checks Table 11. The matched 32B and 72B full audits took about 500 and 951 times as long as the direct component at equal supported coverage. The comparison applies to already categorized checks.
 
 ### Replay compatibility
 
