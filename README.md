@@ -7,7 +7,7 @@
 Matthew Scott Gibson · Crimson University
 
 
-**[The Shadow and the Source V · Minimum Sufficient Evidence and the Cost of Reconstruction](research/shadow-and-source-v/README.md)** · [Illustrated paper](research/shadow-and-source-v/The_Shadow_and_the_Source_V.pdf) · [Theorems](research/shadow-and-source-v/THEOREMS.md) · [Exact ledger](research/shadow-and-source-v/BENCHMARKS.csv) · [Crimson OS specification](research/shadow-and-source-v/CRIMSON_OS_SPEC.md)
+**[The Shadow and the Source V · Minimum Sufficient Evidence and the Cost of Reconstruction](research/shadow-and-source-v/README.md)** · [14-page preprint](research/shadow-and-source-v/The_Shadow_and_the_Source_V.pdf) · [Theorems](research/shadow-and-source-v/THEOREMS.md) · [Exact ledger](research/shadow-and-source-v/BENCHMARKS.csv) · [Crimson OS specification](research/shadow-and-source-v/CRIMSON_OS_SPEC.md)
 
 **[Three Physicists Walk Into an Operating System](research/shadow-and-source-v/Three_Physicists_Walk_Into_an_Operating_System.md)** · [X share caption](research/shadow-and-source-v/X_SHARE_CAPTION.md) — a public-facing article on reconstruction debt and Crimson OS.
 

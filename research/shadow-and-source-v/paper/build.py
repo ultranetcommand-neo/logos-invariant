@@ -1,123 +1,201 @@
-"""Generate the illustrated preprint. Install reportlab==4.4.10."""
+"""Typeset the preprint with ReportLab 4.4.10 and the series' bundled fonts."""
 from pathlib import Path
-import json
+from xml.sax.saxutils import escape
+import json, re, csv, math, os
 from fractions import Fraction
-from reportlab.lib import colors
-from reportlab.lib.styles import ParagraphStyle
-from reportlab.lib.enums import TA_CENTER
-from reportlab.lib.pagesizes import letter
-from reportlab.pdfbase import pdfmetrics
+from reportlab.pdfgen.canvas import Canvas
+from reportlab.lib.colors import HexColor as C
+from reportlab.pdfbase import pdfmetrics as fm
 from reportlab.pdfbase.ttfonts import TTFont
-from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, Table, TableStyle, PageBreak, Flowable
-
+from reportlab.lib.styles import ParagraphStyle
+from reportlab.platypus import Paragraph, Table, TableStyle
+from reportlab.lib.pagesizes import letter
+os.environ['SOURCE_DATE_EPOCH']='1797768000'
 H=Path(__file__).resolve().parents[1]
-fonts=H.parent/'shadow-and-source/paper/fonts'
-for name,file in [('Inter','Inter_400Regular.ttf'),('InterBold','Inter_700Bold.ttf'),('Lora','Lora_400Regular.ttf')]:
-    pdfmetrics.registerFont(TTFont(name,str(fonts/file)))
-pdfmetrics.registerFontFamily('Inter',normal='Inter',bold='InterBold')
-ink=colors.HexColor('#142a31'); teal=colors.HexColor('#087f83'); gold=colors.HexColor('#C29143'); pale=colors.HexColor('#eaf4f3'); red=colors.HexColor('#bb5358'); muted=colors.HexColor('#536971')
-styles={
-    'title':ParagraphStyle('title',fontName='Lora',fontSize=32,leading=38,textColor=ink,spaceAfter=12),
-    'h':ParagraphStyle('h',fontName='Lora',fontSize=20,leading=26,textColor=ink,spaceBefore=6,spaceAfter=8),
-    'p':ParagraphStyle('p',fontName='Inter',fontSize=10,leading=15,textColor=ink,spaceAfter=9),
-    'small':ParagraphStyle('small',fontName='Inter',fontSize=8.4,leading=12,textColor=muted,spaceAfter=7),
-    'cell':ParagraphStyle('cell',fontName='Inter',fontSize=8.8,leading=12,textColor=ink),
-    'eq':ParagraphStyle('eq',fontName='InterBold',fontSize=13,leading=19,textColor=teal,alignment=TA_CENTER,spaceBefore=5,spaceAfter=12)
-}
-story=[]
-def p(x,s='p'):story.append(Paragraph(x,styles[s]))
-def h(x):p(x,'h')
-def table(rows,widths):
-    data=[[Paragraph(str(t),styles['cell']) for t in r] for r in rows]
-    t=Table(data,colWidths=widths,repeatRows=1,hAlign='LEFT')
-    t.setStyle(TableStyle([('BACKGROUND',(0,0),(-1,0),colors.HexColor('#d9e9e8')),('ROWBACKGROUNDS',(0,1),(-1,-1),[colors.white,colors.HexColor('#f4f8f7')]),('VALIGN',(0,0),(-1,-1),'TOP'),('BOTTOMPADDING',(0,0),(-1,-1),7),('TOPPADDING',(0,0),(-1,-1),7),('LINEBELOW',(0,0),(-1,0),.6,teal)]))
-    story.append(t);story.append(Spacer(1,10))
-
-class Fiber(Flowable):
-    def __init__(self):
-        super().__init__(); self.width=478; self.height=166
-    def draw(self):
-        c=self.canv;c.setFillColor(pale);c.roundRect(0,0,478,166,9,fill=1,stroke=0)
-        c.setFont('InterBold',10);c.setFillColor(ink);c.drawString(14,143,'Same observation, different answers');c.drawString(258,143,'Refine with a distinguishing bit')
-        c.setStrokeColor(muted)
-        c.roundRect(14,25,200,100,9,fill=0,stroke=1)
-        for i in range(16):
-            c.setFillColor(teal if i%4 else red);c.circle(35+(i%6)*29,103-(i//6)*27,5,fill=1,stroke=0)
-        c.setStrokeColor(gold);c.setLineWidth(2);c.line(224,76,248,76);c.line(241,82,248,76);c.line(241,70,248,76)
-        for j,(label,col,num) in enumerate([('True',teal,12),('False',red,4)]):
-            y=76-j*50;c.setFillColor(colors.white);c.roundRect(258,y,205,43,6,fill=1,stroke=0);c.setFillColor(col);c.setFont('InterBold',10);c.drawString(268,y+27,label)
-            for i in range(num):c.circle(330+(i%6)*20,y+28-(i//6)*16,4,fill=1,stroke=0)
-        c.setFillColor(muted);c.setFont('Inter',8);c.drawString(14,10,'Schematic only. The target can be known even while many source states remain.')
-
-class Bars(Flowable):
-    def __init__(self):
-        super().__init__(); self.width=478; self.height=199
-    def draw(self):
-        c=self.canv;c.setFillColor(pale);c.roundRect(0,0,478,199,8,fill=1,stroke=0)
-        vals=[('Global Huffman / cap 15',1.141733720),('Global / cap 5',1.404865478),('Local adaptive / cap 5',514/147),('Local adaptive / cap 6',503/147),('Static local / cap 6',6)]
-        c.setFont('InterBold',10);c.setFillColor(ink);c.drawString(14,178,'Mean binary recovery queries')
-        for k,(label,v) in enumerate(vals):
-            y=151-k*28;c.setFont('Inter',9);c.setFillColor(ink);c.drawString(14,y,label)
-            c.setFillColor(teal if k<2 else gold);c.roundRect(200,y-3,230*v/6,13,3,fill=1,stroke=0)
-            c.setFillColor(ink);c.setFont('InterBold',9);c.drawRightString(464,y,f'{v:.3f}')
-        c.setFont('Inter',8);c.setFillColor(muted);c.drawString(14,14,'Shannon entropy: 0.604438 bits/trial (not a single-trial query count).')
-
-def page():story.append(PageBreak())
-p('CRIMSON UNIVERSITY  /  LOGOS INVARIANT  /  RESEARCH PREPRINT V','small')
-p('The Shadow and the Source V','title')
-p('Minimum Sufficient Evidence and the Cost of Reconstruction','h')
-p('Matthew Scott Gibson · Crimson Symphony Media LLC<br/>20 December 2026 · AI-assisted research and verification','small')
-h('Abstract')
-p('Projection, translation and summarization can preserve observations while discarding relationships needed to justify a conclusion. We formalize the task-relative test using factorization through an observation map, quantify the cost of distinguishing remaining answers, and replay exact examples in geometry, music, language, physics and statistical inference. The same criterion gives a proposed four-state verification contract for Crimson OS. We separate established mathematical principles, new finite calculations, and untested operational hypotheses.')
-p('I(x₁) = I(x₂)  ⇒  Q(x₁) = Q(x₂)','eq')
-story.append(Fiber());story.append(Spacer(1,10))
-p('Given a nonempty observation fiber, a claim is resolved precisely when every compatible source agrees on its answer. Independent evidence can separate the relevant alternatives without reconstructing the full source.')
-p('Repository: <link href="https://github.com/ultranetcommand-neo/logos-invariant">github.com/ultranetcommand-neo/logos-invariant</link> · Theorems, exact CSV ledger, independent finite solver and archived receipt replay.','small')
-page()
-h('1. Sufficiency and impossibility')
-p('<b>Factorization.</b> Let X be the permitted state space, I:X→Y the observation, Q:X→Z the target and M the allowed deterministic follow-up measurements. For y in I(X), let F(y)={x : I(x)=y}. Q is constant on each such fiber if and only if Q=q∘I for a unique q on I(X). Proof: define q(y)=Q(x) for any x in F(y). Constancy guarantees independence from representative; composition proves the converse. For a finite distribution of full support, equivalently H(Q|I)=0. Without full support, entropy establishes the statement only almost surely.')
-p('<b>Witness certificate.</b> If x₁ and x₂ match all available readings and disagree on the target, every adaptive transcript is identical on them by induction over its questions. Exact recovery is impossible with those measurements. For finite X, if every disagreeing pair has a separating measurement, a finite static sufficient set exists by selecting one per pair. Noise, time-varying states and sensor trust must be incorporated into the state space.')
-p('<b>Minimum questions.</b> A binary tree with depth d has at most 2ᵈ leaves. If r distinct target answers remain, ceil(log₂ r) ≤ d(adaptive) ≤ d(static). Unrestricted membership tests on the target attain the lower bound. For a finite family, optimal adaptive costs follow by minimizing over informative splits, using maximum child depth for worst case and the sum of weighted child costs plus the current mass for expected length. The included implementation independently computes both.')
-table([['Compatible Boolean answers','Decision'],['True only','VERIFIED'],['False only','FAILED'],['True and false','UNDERDETERMINED'],['Empty state set','INCONSISTENT']], [305,173])
-p('The empty case is checked first to prevent a vacuous proof. All conclusions are conditional on the completeness of the modeled state set and reliability of observations. A hash or self-reported success alone cannot establish an operational result.')
-h('2. Historical foundations')
-p('Shannon [1] studies a correction channel with capacity given by equivocation in the asymptotic setting. Landauer [2] characterizes logical irreversibility by a non-unique inverse. Wheeler [3] contrasts the fixed-word and surprise versions of Twenty Questions. Our finite proofs do not assume any physical interpretation. Projection need not erase physical information if the underlying source is retained.')
-page()
-h('3. The cross-domain benchmark')
-table([
-['Domain and target','Common observation','Distinguishing evidence'],
-['4×4×4 cube: connected?','Two grids, 37 points each; same four exact ray-count views','One origin occupancy bit; views alone cannot resolve.'],
-['12D gold edge: dimension 12?','Five complete-layer models have six identical positions','Site 9 count: 11 vs 10. Full model still ambiguous at 10.'],
-['Bach: which supplied score?','BWV 324 matches rhythm and pitch-class counts','One opening-voice distinction. Other 79 pairs already separate.'],
-['Koine Greek: morphology','John 2:9 and Hebrews 6:5 both give five “tasted” labels','Singular flag separates two parses in known panel.'],
-['Five-layer order: direction','Exact unordered jump lengths and anonymous readings','Sign of longest jump; 28/28 profiles resolve.'],
-['IT³: growing paired motion?','Linearized even outputs miss 54 shared positions and velocities','No finite sequence of these outputs separates a growing mode from zero.'],
-['Chains: specific link','6.565391×10⁵³ placements match the 81 flags','Two local bits, or one unrestricted target test.'],
-['Chains: all links','16 possible lists among those placements','4 global / 5 adaptive local / 6 static local bits, worst case.'],
-['Crimson OS: playback','Identical withheld receipts, different underlying fixtures','Independent output evidence and source identity under fixture contract.']
-], [132,169,177])
-p('These bounds are scoped to the explicit candidate sets and sensors. IT³ is a free-site linear perturbation model, not a theorem about all continuous field dynamics. In the Greek panel the singular flag resolves all 15 known rows with the annotated labels, but with NIV and NLT labels and that bit, leaving one verse out yields just five correct lookups and ten unknowns. This is closed-codebook identification, not general grammatical decoding.','small')
-page()
-h('4. Recovering the relationship')
-p('The original statistical placement map collapses distinct qualifying chains into the same interval union. For 57 counted records, deleting the 2,701 + John 1:1 link leaves all 412 eligible verse sites and the earlier 87.43% model weight unchanged. An explicit alternative uses 15 + John 16:10. The coupled predicate requires creation markers on the added verse and cornerstone markers inside that same record’s interval.')
-p('With the other books fixed at offset zero, seven John rotations preserve the original 81 indicators; only the original rotation retains the target chain. Across the joint 81-flag fiber there are 16 possible output lists. The specific chain survives in 19/147 of placements; 86.6638% have no qualifying chain. Two positive local refinements preserve the specific link while 8.485879×10⁵² placements and eight full lists remain.')
-p('The reduced answer vector is (J·[p&gt;0], M, L·[p=2], T·[p=2]). Four binary increment flags and three Peter zones produce 48 weighted classes; all 16 outputs have positive mass. At the all-ones answer, changing any of five books can alter the result. Hence at least five local adaptive questions are needed in the worst case. A depth-five policy achieves it. A fixed set needs four increment questions plus two for Peter’s three classes. The target conjunction alone needs two local questions, with mean 8/7.')
-h('5. The cost of reconstruction')
-story.append(Bars());story.append(Spacer(1,9))
-p('The globally optimal unrestricted Huffman mean is 37,951,657/33,240,375, but the deepest branch has 15 questions. A depth-four cap forces four questions for every list. At identical depth caps of five and six, the local means exceed global means by factors 2.49 and 2.98. The static local mean is six. Results derive from exact integer masses rather than a fit. No query ratio is a measured CPU, energy or human-workload ratio.')
-page()
-h('6. Engineering implications and future test')
-p('A preserved task answer requires ceil(log₂ r) fixed-width bits with an agreed codebook, plus the actual cost of identity, provenance and authentication. Four mask bits suffice for the chain list; one for the specific link. An authenticated answer supplied from the source would require zero downstream reconstruction queries under this model. If sensors cannot separate a disagreement, no amount of processing the same receipt guarantees the answer. Storing more information can itself impose overhead.')
-p('In the archived playback experiment a fixed synthetic listening objective is checked through transport, clock, calibrated independent digital activity, reference match and completion. Study V reclassifies 27 valid receipts correctly from 28 archived trials; one invalid interrupted fixture remains in the ledger. Four withheld receipts are identical across different underlying playback fixtures. The archived prototype uses three decisions. The four-state general specification is a proposed extension; this replay does not reacquire the audio or change Crimson OS.')
-p('A future A/B test will compare lossy receipts against receipts with authenticated minimal target-sufficient evidence on paired, blinded workflows. Predeclare state families, ground truth, budgets and verdict policy. Measure upstream bytes, downstream calls and reads, model tokens, completion, false approvals, abstentions and human interventions, with paired uncertainty. A power study must independently measure and integrate energy on calibrated hardware. The conventional ideal reset bound kBT ln 2 is approximately 2.871 × 10⁻²¹ J for an equiprobable bit at 300 K. This is not an observed hardware cost.')
-h('7. References and reproduction')
-p('[1] C. E. Shannon (1948). A Mathematical Theory of Communication. Bell System Technical Journal 27, 379–423, 623–656. §12, Fig. 8, Theorem 10. <link href="https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf">Original paper</link>.','small')
-p('[2] R. Landauer (1961). Irreversibility and Heat Generation in the Computing Process. IBM Journal of Research and Development 5(3), 183–191. §§3–4. <link href="https://doi.org/10.1147/rd.53.0183">doi:10.1147/rd.53.0183</link>.','small')
-p('[3] J. A. Wheeler (1990). Information, Physics, Quantum: The Search for Links. In W. H. Zurek (ed.), Complexity, Entropy, and the Physics of Information, 309–336. <link href="https://scienceplusplus.org/visions/assets/Wheeler1989.pdf">Original chapter, pp. 315–317</link>. See also Wheeler (1983), <link href="https://heyredhat.github.io/refs/wheeler_law_without_law.pdf#page=22">Law Without Law, pp. 201–202</link> for the two games.','small')
-p('[4] D. A. Huffman (1952). A Method for the Construction of Minimum-Redundancy Codes. Proceedings of the IRE 40(9), 1098–1101. <link href="https://doi.org/10.1109/JRPROC.1952.273898">doi:10.1109/JRPROC.1952.273898</link>.','small')
-p('Run python -B research/shadow-and-source-v/verify.py and python -B verify.py from the repository root. The source code, model constraints, tables, exact counts, fuller theorem proofs, primary references and proposed Inspector General contract accompany this preprint. Self-published; the evidence does not establish authorship probabilities, a quantum interpretation, or physical or cognitive efficiency gains.','small')
-def footer(c,doc):
-    c.setStrokeColor(teal);c.setLineWidth(.8);c.line(67,43,545,43)
-    c.setFont('Inter',8);c.setFillColor(muted);c.drawString(67,29,'THE SHADOW AND THE SOURCE  /  V');c.drawRightString(545,29,str(doc.page))
-doc=SimpleDocTemplate(str(H/'The_Shadow_and_the_Source_V.pdf'),pagesize=letter,leftMargin=67,rightMargin=67,topMargin=44,bottomMargin=58,title='The Shadow and the Source V — Minimum Sufficient Evidence and the Cost of Reconstruction',author='Matthew Scott Gibson',invariant=True)
-doc.build(story,onFirstPage=footer,onLaterPages=footer)
+f=H.parent/'shadow-and-source/paper/fonts'
+for name,file in [('I','Inter_400Regular.ttf'),('B','Inter_700Bold.ttf'),('L','Lora_400Regular.ttf'),('D',H.parent/'shadow-and-source-ii/paper/fonts/DejaVuSans.ttf')]:
+    fm.registerFont(TTFont(name,str(f/file)))
+fm.registerFontFamily('I',normal='I',bold='B')
+meta=json.loads((H/'ZENODO_METADATA.json').read_text())
+doi=meta['prereserve_doi']['doi']
+result=json.loads((H/'results.json').read_text())
+W,P=letter
+X=52
+A=W-2*X
+ink='#142E3C'; teal='#006C68'; gold='#AC5B22'; quiet='#455C69'; rule='#C5D6D7'; tint='#EFF6F5'; cream='#FBF3E8'
+c=Canvas(str(H/'The_Shadow_and_the_Source_V.pdf'),pagesize=letter,invariant=1,pageCompression=1)
+c.setTitle(meta['title'])
+c.setAuthor('Matthew Scott Gibson')
+c.setSubject('Preprint, version 1.0. DOI '+doi)
+c.setKeywords(', '.join(meta['keywords']))
+c.setCreator('The Logos Invariant / Study V')
+def txt(x,y,s,font='I',sz=10,col=ink,align='left',url=None):
+    c.setFont(font,sz);c.setFillColor(C(col))
+    w=fm.stringWidth(s,font,sz)
+    x-=w*dict(left=0,right=1,center=.5)[align]
+    assert x>=X-2 and x+w<=W-X+2,(s,x,w)
+    c.drawString(x,P-y,s)
+    if url:c.linkURL(url,(x,P-y-2,x+w,P-y+sz),relative=0)
+def line(x,y,x2,y2,col=rule,width=.7):
+    c.setStrokeColor(C(col)); c.setLineWidth(width); c.line(x,P-y,x2,P-y2)
+def rect(x,y,w,h,col):
+    c.setFillColor(C(col)); c.rect(x,P-y-h,w,h,fill=1,stroke=0)
+def circle(x,y,r,col):
+    c.setFillColor(C(col));c.circle(x,P-y,r,fill=1,stroke=0)
+def rich(s):
+    s=escape(s)
+    s=re.sub(r'\*\*(.*?)\*\*',r'<font name="B">\1</font>',s)
+    s=re.sub(r'`([^`]+)`',r'<font name="D">\1</font>',s)
+    s=re.sub(r'\[([^\]]+)\]\(([^)]+)\)',r'<link href="\2" color="#006C68"><u>\1</u></link>',s)
+    return s
+def para(s,font='L',size=10.6,lead=15.3,color=ink,align=0):
+    return Paragraph(rich(s),ParagraphStyle('text',fontName=font,fontSize=size,leading=lead,textColor=C(color),alignment=align,splitLongWords=0))
+def fig(name,t):
+    mid=W/2
+    if name=='trace':
+        rect(X,t,A,101,tint)
+        txt(X+13,t+18,'PAGE RECEIPT','B',8.3,quiet)
+        txt(X+187,t+18,'OUTPUT MONITOR','B',8.3,quiet)
+        txt(X+388,t+18,'DECISION','B',8.3,quiet)
+        txt(X+13,t+58,'Click + success','B',11)
+        for i,(label,val,color) in enumerate([('2,000 ms active','Verified',teal),('0 ms active','Failed',gold),('Reading absent','Underdetermined',quiet)]):
+            y=t+36+i*25
+            line(X+115,t+54,X+150,y,color,1)
+            circle(X+150,y,2.4,color)
+            txt(X+187,y+3,label,'I',9.5)
+            line(X+289,y,X+363,y,color,1)
+            circle(X+363,y,2.4,color)
+            txt(X+388,y+3,val,'B',9.2,color)
+    if name=='grid':
+        # 1 square for each equally weighted John / Peter offset pair.
+        tx=X+120
+        for i in range(7):
+            txt(X+92,t+39+13*i,('John +%d'%john[i][0]),'B' if not i else 'I',8.5,teal if not i else quiet,'right')
+            for j in range(21):
+                rect(tx+16*j,t+30+13*i,13,10,teal if not i and j>=2 else('#F1CB9C' if j<2 else '#D4E1E3'))
+        for j,k,label in [(0,2,'2'),(2,15,'15 middle'),(17,4,'4 late')]:
+            a=tx+j*16;b=a+k*16-3
+            txt((a+b)/2,t+14,label,'B',8.7,quiet,'center')
+            line(a,t+21,b,t+21,quiet,1)
+        txt(X,t+15,'PETER ZONES','B',8.3,quiet)
+        txt(X+120,t+137,'Early starts 1–2','B',8.4,gold)
+        txt(X+242,t+137,'Link present in 19 of 147 pairs','B',8.6,teal)
+    if name=='chart':
+        bars=[('Global', 'global_depth5_mean'),('Local', 'local_depth5_mean'),('Global','global_depth6_mean'),('Local','local_depth6_mean'),('Static local','local_static_mean')]
+        base=X+140;scale=49
+        for i in range(7):
+            x=base+scale*i
+            line(x,t+8,x,t+128,rule,.55);txt(x,t+142,str(i),'I',8.6,quiet,'center')
+        for i,(label,key) in enumerate(bars):
+            v=float(Fraction(result[key]));y=t+13+i*22+10*(i>=2)
+            if i in [0,2]:txt(X,y+9,('Cap 5' if i==0 else 'Cap 6'),'B',9.4)
+            txt(X+56,y+9,label,'I',9.2,quiet)
+            col=teal if label=='Global' else (gold if label=='Local' else quiet)
+            rect(base,y,scale*v,11,col)
+            txt(base+scale*v+7,y+9,'%.3f'%v,'B',9,col)
+        line(X,t+55,W-X,t+55,rule)
+    if name=='edge':
+        for j,label in enumerate(['11D','12D']):
+            y=t+21+43*j
+            txt(X,y+4,label,'B',10.5)
+            for i in range(37):
+                x=X+48+i*12.3
+                if i==0:line(x,y,x+36*12.3,y,rule,.8)
+                if i in [9,12,15,21,24,27]:
+                    circle(x,y,4.4,teal if i!=9 else gold)
+                    if j==0:txt(x,y-10,str(i),'B',8.8,quiet,'center')
+                    if i==9:txt(x,y+16,str(10+j)+' hits','B',8.6,gold,'center')
+                else:circle(x,y,1.4,quiet if i in [0,18,36] else rule)
+                if j==1 and i in [0,18,36]:txt(x,y+16,str(i),'I',8.3,quiet,'center')
+    if name=='voices':
+        for k,name in enumerate(['Soprano','Alto','Tenor','Bass']):
+            x=X+152+k*99
+            txt(x,t+11,name,'B',8.6,quiet,'center')
+            for j,chord in enumerate([['B4','D4','A3','G3'],['B4','D4','G3','A2']]):
+                y=t+20+24*j
+                col=ink if k<2 else (teal if chord[k][0]=='A' else gold)
+                rect(x-47,y,94,21,tint if k<2 else (cream if col==gold else '#DAEFEB'))
+                txt(x,y+14,chord[k],'B',10,col,'center')
+        for j in range(2):txt(X,t+34+24*j,['Setting A','Setting B'][j],'B',9.5)
+john=[(int(a['offset']),a) for a in csv.DictReader((H/'john.csv').open())]
+def tbl(rows,ratios,size):
+    cc=[A*r/sum(ratios) for r in ratios]
+    data=[]
+    for i,row in enumerate(rows):
+        assert len(row)==len(cc),row
+        data.append([para(v,'B' if i==0 else 'I',size-.45 if not i else size,size*1.35,('#FFFFFF' if i==0 else ink)) for v in row])
+    table=Table(data,colWidths=cc,hAlign='LEFT')
+    table.setStyle(TableStyle([('VALIGN',(0,0),(-1,-1),'MIDDLE'),('LEFTPADDING',(0,0),(-1,-1),7),('RIGHTPADDING',(0,0),(-1,-1),5),('TOPPADDING',(0,0),(-1,-1),4.7),('BOTTOMPADDING',(0,0),(-1,-1),4.7),('ROWBACKGROUNDS',(0,1),(-1,-1),[tint,'#FFFFFF']),('BACKGROUND',(0,0),(-1,0),C(ink)),('LINEBELOW',(0,-1),(-1,-1),.6,C(rule))]))
+    return table
+def content(s,z):
+    lines=s.splitlines(); blocks=[]
+    for l in lines:
+        if not l.strip():continue
+        if l.startswith('::'):
+            cols=list(map(float,l[2:].split())); data=[]
+        elif l.startswith('|'):
+            data.append([v.strip() for v in l.strip('|').split('|')])
+            if len(data)==1:blocks.append(('table',data,cols))
+        elif l.startswith('@'):blocks.append(('figure',l[1:],None))
+        elif l.startswith('## '):blocks.append(('sub',l[3:],None))
+        elif l.startswith('> '):blocks.append(('eq',l[2:],None))
+        elif l.startswith('~ '):blocks.append(('caption',l[2:],None))
+        elif l.startswith('+ '):blocks.append(('bib',l[2:],None))
+        else:blocks.append(('p',l,None))
+    built=[]
+    for kind,s,cols in blocks:
+        if kind=='figure':
+            h=dict(trace=101,grid=143,chart=146,edge=87,voices=67)[s]
+            built.append((kind,s,h,6));continue
+        if kind=='table':obj=tbl(s,cols,9.2*z);gap=9
+        elif kind=='sub':obj=para(s,'B',12.4*z,16.7*z,teal);gap=5
+        elif kind=='eq':obj=para(s,'D',11.6*z,17*z,ink,1);gap=10
+        elif kind=='caption':obj=para(s,'I',8.65*z,12.1*z,quiet);gap=12
+        elif kind=='bib':obj=para(s,'I',9.6*z,13.6*z,ink);gap=9
+        else:obj=para(s,'L',10.8*z,15.65*z);gap=9
+        h=obj.wrap(A-(20 if kind=='eq' else 0),850)[1]
+        built.append((kind,obj,h+(14 if kind=='eq' else 0),gap))
+    return built
+pages=(H/'paper/manuscript.md').read_text(encoding='utf8').strip().split('\n# ')
+for no,page in enumerate(pages,1):
+    title,body=page.split('\n',1)
+    key='page'+str(no)
+    c.bookmarkPage(key);c.addOutlineEntry(title,key)
+    txt(X,34,'THE LOGOS INVARIANT    /    RESEARCH PREPRINT','B',8.2,teal)
+    txt(W-X,34,('20 DECEMBER 2026     /     VERSION 1.0' if no==1 else 'THE SHADOW AND THE SOURCE     /     V'),'B',8.2,quiet,'right')
+    line(X,45,W-X,45)
+    line(X,748,W-X,748)
+    txt(X,766,'Matthew Scott Gibson','I',8,quiet)
+    txt(W/2,766,doi,'I',8,teal,'center','https://doi.org/'+doi)
+    txt(W-X,766,('%02d    /    %02d'%(no,len(pages))),'B',8.1,quiet,'right')
+    if no==1:
+        txt(X,93,'The Shadow and the Source V','L',32.5)
+        txt(X,128,'Minimum Sufficient Evidence and','L',23,teal)
+        txt(X,156,'the Cost of Reconstruction','L',23,teal)
+        txt(X,191,'Matthew Scott Gibson','B',12)
+        txt(W-X,191,'MattGibson.net','I',9.4,teal,'right','https://www.mattgibson.net')
+        txt(X,209,'Crimson University  ·  Crimson Symphony Media LLC','I',9.7,quiet)
+        txt(W-X,209,'DOI  '+doi,'I',9.4,teal,'right','https://doi.org/'+doi)
+        line(X,225,W-X,225);top=240
+    else:
+        txt(X,84,'%02d'%(no-1),'B',13,gold)
+        fs=min(24,466/fm.stringWidth(title,'L',1))
+        txt(X+34,85,title,'L',fs)
+        top=107
+    avail=730-top
+    for v in range(104,84,-1):
+        z=v/100
+        parts=content(body,z);used=sum(p[2] for p in parts);gaps=sum(p[3] for p in parts[:-1])
+        if used+gaps*.94<avail:break
+    scale=min(1.75,(avail-used)/gaps)
+    print(no,title,'font',round(z*10.8,2),'end',round(top+used+gaps*scale),'gap',round(scale,2))
+    if scale<.69:raise ValueError('Overfull '+title)
+    for kind,obj,h,gap in parts:
+        if kind=='figure':fig(obj,top)
+        elif kind=='eq':
+            rect(X,top,A,h,tint);rect(X,top,2.25,h,teal)
+            obj.drawOn(c,X+10,P-top-h+7)
+        else:obj.drawOn(c,X,P-top-h)
+        top+=h+gap*scale
+    c.showPage()
+c.save()

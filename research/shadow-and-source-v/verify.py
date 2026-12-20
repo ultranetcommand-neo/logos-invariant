@@ -126,6 +126,24 @@ def compute():
     tests=[{i for i,x in enumerate(X) if x[k]==v} for k,ww in enumerate(w) for v in (range(3) if len(ww)==3 else [1])]
     m,static=solver(ys,tests,mass)
     check(m(4) is None and m(5)==Fr(514,147) and m(6)==Fr(503,147) and static()==6,'local optimum')
+    # Pair the two upstream decision rules on the same weighted placements.
+    # Load only trusted, versioned project sources and restore the import path.
+    sys.path.insert(0, str(R/'shadow-and-source-iii'))
+    try:
+        policies = module(R/'shadow-and-source-iii/queries.py')
+    finally:
+        sys.path.pop(0)
+    changes = Counter()
+    for x, y, count in zip(X, ys, mass):
+        v5, path5 = policies.run_tree(x, 'cap5')
+        v6, path6 = policies.run_tree(x, 'cap6')
+        check(v5 == v6 == y, 'paired policy answer')
+        cost_change = len(path6) - len(path5)
+        check(cost_change == x[0] * (int(x[4] == 2) - int(x[4] == 1)), 'cost change')
+        changes[cost_change] += count
+    check({k: Fr(v, sum(mass)) for k,v in changes.items()} ==
+          {-1: Fr(15,147), 0: Fr(128,147), 1: Fr(4,147)}, 'paired query mass')
+    check(m(5) - m(6) == Fr(11,147), 'expected saving')
     target=[y[0] for y in ys]; mt,st=solver(target,tests,mass)
     # Peter membership p>0 equals complement of test p=0.
     check(mt(1) is None and mt(2) is not None and st()==2,'target optimum')
@@ -182,6 +200,10 @@ def compute():
     check(len(playback)==28 and len(valid)==27 and all(preds[i]==playback[i]['expected']==playback[i]['verdict'] for i in valid),'playback replay')
     hidden=[i for i,r in enumerate(playback) if r['scenario']=='withheld']
     check(len(hidden)==4 and len({json.dumps(receipts[i],sort_keys=True) for i in hidden})==1 and any(playback[i]['underlying']=='target' for i in hidden) and any(playback[i]['underlying']!='target' for i in hidden),'playback witness')
+    check(Counter(preds[i] for i in valid) ==
+          {'VERIFIED':4, 'FAILED':19, 'UNDERDETERMINED':4}, 'decision counts')
+    check(Counter(playback[i]['underlying'] for i in hidden) ==
+          {'target':2, 'simulated':1, 'other':1}, 'withheld split')
     add('Crimson OS prototype','correct playback?','at least 2',2,'same withheld receipt','infinite','four archived identical receipts with different underlying fixtures')
     result=dict(chain_states=N,refined_states=refined,answer_classes=16,empty_probability=str(p0),specific_probability='19/147',entropy_bits=round(entropy,9),global_huffman_mean=str(h),global_huffman_depth=d,global_depth4_mean=str(limited(raw,4)),global_depth5_mean=str(limited(raw,5)),global_depth6_mean=str(limited(raw,6)),local_depth5_mean=str(m(5)),local_depth6_mean=str(m(6)),local_static_mean='6',target_local_depth2_mean=str(mt(2)),playback_valid=len(valid),playback_total=len(playback),playback_correct=len(valid),playback_withheld=len(hidden),landauer_joule_300K=2.870978885078724e-21)
     check(math.isclose(1.380649e-23*300*math.log(2),result['landauer_joule_300K'],rel_tol=1e-7),'Landauer value')

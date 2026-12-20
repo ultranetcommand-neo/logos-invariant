@@ -23,6 +23,10 @@ The unconstrained Huffman mean is approximately 1.89 times entropy, and the loca
 
 The proposed four-question Huffman maximum was incorrect: 16 outputs and a cap of four require a full balanced binary tree. The actual unrestricted optimal code has a 15-question longest branch. The depth-limited solver independently computes the mean for caps 4, 5 and 6 by ordering masses from largest to smallest and assigning shallower leaves to heavier masses. It enumerates the number of leaves allocated at each depth, subject to the full-tree slot recurrence. The unrestricted Huffman merge costs are exact integers.
 
+## Which placements account for the lower local mean?
+
+At the same placement, the depth-six policy saves a question when John is positive and the Peter pair begins in the middle zone (15/147). It requires one extra question on a positive John reading in the late zone (4/147). All other placements have the same cost. The mean falls by 11/147. The Study V verifier checks these changes by weight against both Study III policies, including the exact answer on every local tuple.
+
 ## Upstream information and downstream work
 
 Four bits suffice for the full 16-list answer in this fiber, one for the particular link. The receiver may need authentication and source bindings, whose costs are not included in those widths. A fixed-width verse reference across 7,927 possible verses needs at least 13 bits (before further metadata). In the Greek 15-row panel the extra singular flag is one bit, conditioned on a shared codebook and existing English evidence. In the two-setting BWV 324 example one binary observation separates the pair; full voicing identifiers in a larger population need more information. In the five gold-edge candidates one count separates the 12D candidate from the other four, while exact identity requires three arbitrary binary queries in the worst case. The full diagonal cube support admits 937,852,533,135 states, requiring 40 bits for indexing, but connectedness in the particular four-view fiber requires only one voxel observation.
