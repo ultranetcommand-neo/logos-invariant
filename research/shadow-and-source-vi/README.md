@@ -2,6 +2,8 @@
 
 Matthew Scott Gibson · Crimson University · Crimson Symphony Media LLC · 20 December 2026
 
+**[Zenodo preprint · 10.5281/zenodo.25454733](https://doi.org/10.5281/zenodo.25454733)** · [Reading copy with DOI](The_Shadow_and_the_Source_VI_DOI.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
 [Read the 19-page preprint](The_Shadow_and_the_Source_VI.pdf) · [Manuscript source](paper/manuscript.md) · [Zenodo metadata](ZENODO_METADATA.json) · [Related studies](RELATED_EVIDENCE.md)
 
 **When should a build reviewer keep an observation?** This follow-up to [Study V, §12](../shadow-and-source-v/The_Shadow_and_the_Source_V.pdf#page=13) tests the cost of collecting evidence, how a model acts on it, and which decisions remain justified after handoff.
@@ -45,9 +47,19 @@ The complete ZIP preserves the original directory, including all 1,107 manifest 
 
 This work measures controlled synthetic tasks. The observer and driver share one trusted process. Signatures cannot independently attest that host. No production release, energy measurement, human workload test or general effect of model scale is claimed.
 
+### Citation and file identity
+
+Gibson, M. S. (2026). *The Shadow and the Source VI — Intelligence, Evidence, and the Authority to Verify*. Zenodo. [https://doi.org/10.5281/zenodo.25454733](https://doi.org/10.5281/zenodo.25454733)
+
+The [public record](https://zenodo.org/records/25454733) lists version v1, published 20 December 2026. Use the DOI above for this version or [10.5281/zenodo.25454732](https://doi.org/10.5281/zenodo.25454732) for the series of versions of Study VI. The CC BY 4.0 license covers the preprint. Code, data and fonts retain their respective terms.
+
+Zenodo lists an MD5 of `5a2770d3899a3c969cffd6487116c844`. The matching 153,312-byte copy begins with all 128,317 bytes of the [original repository PDF](The_Shadow_and_the_Source_VI.pdf), followed by a 24,995-byte incremental PDF update containing C2PA Content Credentials. All 19 pages matched in extracted text and rendered pixels in a 72 dpi comparison. The extra bytes explain the different file digests.
+
+The [DOI reading copy](The_Shadow_and_the_Source_VI_DOI.pdf) adds a clickable DOI to page 1 and includes the additional Zenodo keyword in its PDF metadata. It is a convenience copy of the same study. The deposited file remains unchanged.
+
 ### Rebuild the paper
 
-From the repository root, install `reportlab==4.4.10` and run `python -B research/shadow-and-source-vi/paper/build.py`. The program reads the [manuscript](paper/manuscript.md), deposit metadata, archived tables and fonts bundled with Studies I and II. The original data are fixed at [ea13c82](https://github.com/ultranetcommand-neo/logos-invariant/tree/ea13c827c3ae847105be4bb458e70c374235516a/research). The [additional code at ff94926](https://github.com/ultranetcommand-neo/logos-invariant/tree/ff949261fde12a3b0492e4e4b187580df0c93b4c/research/shadow-and-source-vi) checks Table 11. The matched 32B and 72B full audits took about 500 and 951 times as long as the direct component at equal supported coverage. The comparison applies to already categorized checks.
+From the repository root, install `reportlab==4.4.10` and run `python -B research/shadow-and-source-vi/paper/build.py`. Append `--doi` to build the separately named reading copy. The program reads the [manuscript](paper/manuscript.md), deposit metadata, archived tables and fonts bundled with Studies I and II. The original data are fixed at [ea13c82](https://github.com/ultranetcommand-neo/logos-invariant/tree/ea13c827c3ae847105be4bb458e70c374235516a/research). The [additional code at ff94926](https://github.com/ultranetcommand-neo/logos-invariant/tree/ff949261fde12a3b0492e4e4b187580df0c93b4c/research/shadow-and-source-vi) checks Table 11. The matched 32B and 72B full audits took about 500 and 951 times as long as the direct component at equal supported coverage. The comparison applies to already categorized checks.
 
 ### Replay compatibility
 

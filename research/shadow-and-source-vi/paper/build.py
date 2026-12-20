@@ -1,4 +1,5 @@
 """Typeset the preprint with ReportLab 4.4.10 and the series' bundled fonts."""
+from argparse import ArgumentParser
 from pathlib import Path
 from xml.sax.saxutils import escape
 import json, re, csv, math, os
@@ -11,6 +12,10 @@ from reportlab.lib.styles import ParagraphStyle
 from reportlab.platypus import Paragraph, Table, TableStyle
 from reportlab.lib.pagesizes import letter
 os.environ['SOURCE_DATE_EPOCH']='1797768000'
+parser=ArgumentParser(description=__doc__)
+parser.add_argument('--doi', action='store_true',
+                    help='Write a separate reading copy with the Zenodo version DOI on page one')
+with_doi=parser.parse_args().doi
 H=Path(__file__).resolve().parents[1]
 f=H.parent/'shadow-and-source/paper/fonts'
 for name,file in [('I','Inter_400Regular.ttf'),('B','Inter_700Bold.ttf'),('L','Lora_400Regular.ttf'),('D',H.parent/'shadow-and-source-ii/paper/fonts/DejaVuSans.ttf')]:
@@ -22,11 +27,14 @@ W,P=letter
 X=52
 A=W-2*X
 ink='#142E3C'; teal='#006C68'; gold='#AC5B22'; quiet='#455C69'; rule='#C5D6D7'; tint='#EFF6F5'; cream='#FBF3E8'
-c=Canvas(str(H/'The_Shadow_and_the_Source_VI.pdf'),pagesize=letter,invariant=1,pageCompression=1)
+name='The_Shadow_and_the_Source_VI_DOI.pdf' if with_doi else 'The_Shadow_and_the_Source_VI.pdf'
+c=Canvas(str(H/name),pagesize=letter,invariant=1,pageCompression=1)
 c.setTitle(meta['title'])
 c.setAuthor('Matthew Scott Gibson')
 c.setSubject('Preprint, version 1.0. Three experiments on evidence preservation in model-assisted software audits')
-c.setKeywords(', '.join(meta['keywords']))
+# The repository PDF predates the addition of this keyword on Zenodo.
+keywords=[k for k in meta['keywords'] if with_doi or k!='AI Safety']
+c.setKeywords(', '.join(keywords))
 c.setCreator('The Logos Invariant / Study VI')
 def txt(x,y,s,font='I',sz=10,col=ink,align='left',url=None):
     c.setFont(font,sz);c.setFillColor(C(col))
@@ -178,6 +186,8 @@ for no,page in enumerate(pages,1):
         txt(X,93,'The Shadow and the Source VI','L',32.5)
         txt(X,128,'Intelligence, Evidence, and the','L',23,teal)
         txt(X,156,'Authority to Verify','L',23,teal)
+        if with_doi:
+            txt(W-X,156,'doi.org/'+meta['doi'],'B',10.5,teal,'right','https://doi.org/'+meta['doi'])
         txt(X,191,'Matthew Scott Gibson','B',12)
         txt(W-X,191,'MattGibson.net','I',9.4,teal,'right','https://www.mattgibson.net')
         txt(X,209,'Crimson University  ·  Crimson Symphony Media LLC','I',9.7,quiet)

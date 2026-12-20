@@ -11,10 +11,11 @@
   "upload_type": "publication",
   "language": "eng",
   "version": "1.0",
-  "description": "When can a software reviewer certify that a build succeeded? I tested three ways an audit can go wrong. A reviewer can spend unnecessary work recovering evidence, lose access to a decisive observation, or approve a claim the evidence leaves unresolved. Three paired experiments on generated workflows and status lists produced 3,840 trials and 5,677 constrained model calls across three Qwen configurations. For Qwen2.5 32B, early signed observations reduced mean tokens by 54.7% relative to on-demand inspection while increasing total reads by 43.4%. Automatic live inspection produced identical model inputs and actions in all 269 fresh comparisons across models. Adding truthful counts to unchanged lists shifted unsupported approvals in opposite directions on 17 of 55 matched cases for 4B and 72B. After simulated source loss, fresh records allowed a deterministic rule to support 72 definitive decisions in 100 historical audits, compared with six using remaining live access. A separate veto blocked 34 unsupported approval attempts. The findings distinguish the value of early measurement, the value of retaining evidence, and the authority to accept a verdict. They apply to fixed artifacts and explicit acceptance criteria.",
+  "description": "When can a software reviewer certify that a build succeeded? I tested three ways an audit can go wrong. A reviewer can spend unnecessary work recovering evidence, lose access to a decisive observation, or approve a claim the evidence leaves unresolved.\n\nThree paired experiments on generated software workflows and checkpoint lists produced 3,840 trials and 5,677 constrained model calls across Qwen3 4B, Qwen2.5 32B and Qwen2.5 72B. A separate 30-audit pilot established the initial comparison.\n\nFor Qwen2.5 32B, providing signed observations before review reduced mean model tokens by 54.7% relative to on-demand inspection while increasing total reads by 43.4%. Automatic live inspection produced identical model inputs and actions in all 269 comparisons where signed records were fresh. The token savings came from making evidence available early.\n\nAdding accurate totals to unchanged lists produced opposite effects across models. On 55 lists with one unavailable observation and no further checks, unsupported approvals fell from 42 to 5 for 72B and rose from 0 to 26 for 4B. On 17 of those same lists, the two models changed their decisions in opposite directions.\n\nAfter simulated source loss, fresh signed records preserved 72 supported decisions per 100 historical audits, compared with six using remaining live access. A deterministic veto blocked all 34 unsupported approval attempts by the 72B model across four conditions. Once software had classified the observations, a direct rule reached the same supported coverage as the 32B and 72B reviewers with a veto, using zero model tokens. In matched signed-record trials, the full audits took approximately 500 and 951 times as long as the direct component, respectively.\n\nThe findings distinguish the cost of recovering evidence, the value of preserving it, and the authority to issue a verdict. They apply to generated tasks, fixed artifacts and explicit acceptance criteria. The accompanying archive contains the protocols, recorded model actions, signed observations, executed notebook and offline verification code.",
   "keywords": [
     "Reconstruction debt",
     "AI verification",
+    "AI Safety",
     "LLM agents",
     "Evidence preservation",
     "Runtime enforcement",
@@ -29,7 +30,19 @@
       "identifier": "https://github.com/ultranetcommand-neo/logos-invariant/tree/ff949261fde12a3b0492e4e4b187580df0c93b4c/research/shadow-and-source-vi",
       "relation": "isSupplementedBy",
       "scheme": "url",
-      "resource_type": "dataset"
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.5281/zenodo.25440242",
+      "relation": "references",
+      "scheme": "doi"
     }
-  ]
+  ],
+  "doi": "10.5281/zenodo.25454733",
+  "conceptdoi": "10.5281/zenodo.25454732",
+  "publication_date": "2026-12-20",
+  "publisher": "Zenodo",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "url": "https://zenodo.org/records/25454733"
 }

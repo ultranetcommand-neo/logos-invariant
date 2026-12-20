@@ -17,6 +17,8 @@ Study V reserved DOI: [10.5281/zenodo.25440242](https://doi.org/10.5281/zenodo.2
 
 **[The Shadow and the Source VI · Intelligence, Evidence, and the Authority to Verify](research/shadow-and-source-vi/README.md)** · [19-page preprint](research/shadow-and-source-vi/The_Shadow_and_the_Source_VI.pdf) · [Matched timings and earlier gates](research/shadow-and-source-vi/RELATED_EVIDENCE.md) · [Complete Experiment 06 archive](research/shadow-and-source-vi/experiment_06.zip) · [Results](research/shadow-and-source-vi/browse/REPORT.md) · [Implications for AI reviewers](research/shadow-and-source-vi/IMPLICATIONS.md)
 
+Study VI was published on Zenodo on 20 December 2026 under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite [10.5281/zenodo.25454733](https://doi.org/10.5281/zenodo.25454733) for v1 or [10.5281/zenodo.25454732](https://doi.org/10.5281/zenodo.25454732) for all versions.
+
 Across 3,840 synthetic trials and 5,677 model calls, early observation saved turns. The same truthful totals pushed 4B and 72B toward opposite decisions on 17 matched lists. After simulated source loss, fresh records preserved 66 additional supported decisions per 100 workflows under the direct rule. [Replay instructions and limits](research/shadow-and-source-vi/README.md#reproduce-from-a-clone).
 
 **[Experiment 05 · Deployment pilot](research/experiment-05-reconstruction-debt/README.md)** · [Original archive](research/experiment-05-reconstruction-debt/experiment_05.zip) · 30 matched-reference decisions in 30 audits, 29.2% fewer model tokens, 60% fewer follow-up checks and 40% more endpoint reads. This separate pilot used ten scenarios.
