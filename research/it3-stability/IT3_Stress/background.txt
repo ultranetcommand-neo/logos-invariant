@@ -1,0 +1,12 @@
+gravity P axial lower bound in primary units 23.146480024831693
+gravity S axial lower bound in primary units 33.74804618342399
+previous P axial lower bound in primary units 26.90935996246074
+previous S axial lower bound in primary units 33.738020932003806
+responsive P axial lower bound in primary units 22.90935996246074
+responsive S axial lower bound in primary units 33.738020932003806
+solar_gravity P axial lower bound in primary units 42168.21594497007
+solar_gravity S axial lower bound in primary units 97363.6168485897
+solar_links P axial lower bound in primary units 42171.97882490768
+solar_links S axial lower bound in primary units 97363.6068233384
+solar_responsive P axial lower bound in primary units 42167.9788249077
+solar_responsive S axial lower bound in primary units 97363.6068233384

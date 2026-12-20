@@ -1,0 +1,13 @@
+PASS 48 bonds. Gradients per unit stiffness are zero at secondaries and +P at primaries.
+3x3 balance matrix Matrix([[-7/4, -117/32, 891/128], [-63/64, 999/2048, -51381/32768], [-105*sqrt(2)/64, 945*sqrt(2)/2048, 31185*sqrt(2)/32768]]) determinant -838907685*sqrt(2)/67108864
+Eliminated amplitudes, affine coefficients in 1, mu, k: Matrix([[2.019560874], [3.779473512], [1.902204156]]) Matrix([[6.98078807], [15.0770616], [7.26823918]]) Matrix([[0.0950150552], [0.280733058], [0.0276839996]])
+D [mu,k exponents] = [((2, 0), -2050.7547434238036), ((1, 1), 2.405821344931415), ((1, 0), -472.4985278439608), ((0, 1), -39.38440950150552), ((0, 0), 57.216723635737395)]
+H_P [mu,k exponents] = [((1, 0), -89.45818463688342), ((0, 1), 5.631649381063901), ((0, 0), -22.86403077785097)]
+H_S [mu,k exponents] = [((2, 0), -53.2896124899222), ((1, 1), -1.966711274673804), ((1, 0), -42.97423427473225), ((0, 1), 2.0)]
+D+3 H_P+2 H_S [mu,k exponents] = [((2, 0), -2157.3339684036478), ((1, 1), -1.5276012044161926), ((1, 0), -826.8215503040756), ((0, 1), -18.489461358313818), ((0, 0), -11.375368697815514)]
+PASS simultaneous minimum excluded for regular degrees 4,6,8 for every mu>0, k>=0.
+PASS pure 8 dilation curvature -9A-12B at stationarity.
+n=2: 17.485281374238568 [ 0.05341429 -0.04132302  0.00894164]
+Smallest scaled |x j_l(x)| among 2997 tests: 0.0011909838532935528 n,ell 867 6
+PASS coefficient of Z8 in Z4 squared is 980/1287.
+PASS 342 A + 1305 B = 258 C + 1384 E at stationary M for the full 4,6,12 space.

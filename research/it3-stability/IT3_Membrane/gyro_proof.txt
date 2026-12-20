@@ -1,0 +1,18 @@
+Columns 1, mu, s. Rows c4, c6, omega squared
+Matrix([[-0.146425498313, -1.29535146104, -0.0342603630374], [0.00148470314602, 0.641530987628, -0.121814624133], [6.54393524360, 25.0040913746, 2.25801053220]])
+power (mu,s) (0, 0) coefficient 1518348718.8567154
+power (mu,s) (0, 1) coefficient -152586538.5693514
+power (mu,s) (0, 2) coefficient 70028227.21329044
+power (mu,s) (0, 3) coefficient -2328978.2962226807
+power (mu,s) (0, 4) coefficient 1187263.3218924876
+power (mu,s) (1, 0) coefficient 7051890734.869671
+power (mu,s) (1, 1) coefficient 262169454.28457457
+power (mu,s) (1, 2) coefficient 212983858.80769172
+power (mu,s) (1, 3) coefficient 21492487.782152716
+power (mu,s) (2, 0) coefficient 16841125177.116966
+power (mu,s) (2, 1) coefficient 1454378418.7307105
+power (mu,s) (2, 2) coefficient 434853304.6200105
+power (mu,s) (3, 0) coefficient 20780435320.58142
+power (mu,s) (3, 1) coefficient 3176413300.065775
+power (mu,s) (4, 0) coefficient 18867893252.668434
+PASS squared-frequency moments violate Cauchy-Schwarz for every mu>0, s>=0 and every spin axis.

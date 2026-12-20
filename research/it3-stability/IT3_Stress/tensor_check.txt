@@ -1,0 +1,4 @@
+Time-averaged full curvature tensors 1080
+Peak direct quadrature discrepancy for jets 2.3019041950418856e-12
+Peak contracted intensity mismatch 6.366435156834882e-16
+Peak R00 mean identity discrepancy 9.992007221626409e-16

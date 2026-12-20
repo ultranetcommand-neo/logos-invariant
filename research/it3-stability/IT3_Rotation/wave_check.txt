@@ -1,0 +1,11 @@
+ell 2 n 2 p 5 detuning in clock units 0.1041107039719015
+ell 2 n 628 p 2017 detuning in clock units -0.0001286882736822752
+ell 4 n 2 p 4 detuning in clock units 0.07039403528360026
+ell 4 n 628 p 2016 detuning in clock units -0.0002380624046266076
+ell 6 n 2 p 3 detuning in clock units 0.01397301579154239
+ell 6 n 867 p 2783 detuning in clock units 0.0001179760221055945
+9633 natural radial branches through 1000 times the clock frequency, with 86689 angular components per frequency sign.
+2997 lock tests. At ell=4, n=2, j_l= -0.041323016316592194
+Minimum rotating frequency magnitude (clock units) 0.01397301579154231
+Unforced phase slip per clock period, degrees 5.030285684955231
+Full slip in days 108.27684384227379

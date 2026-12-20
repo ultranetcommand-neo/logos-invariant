@@ -1,0 +1,2 @@
+F  mass in [0.0654363501345701, 0.0654363501345934]  leaf boxes 1057  depth 16  minima 36  saddles 48  maxima 14
+G  mass in [0.1399313160880695, 0.1399313160881241]  leaf boxes 829  depth 12  minima 36  saddles 48  maxima 14

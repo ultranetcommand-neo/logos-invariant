@@ -1,0 +1,8 @@
+Uniform sphere direct potential, force and force derivative max abs error 3.11972669919669e-14
+Direct gravity B, bound 0.7887926988789176 0.49887630603374483
+family, law, projected B, residual lower bound, induced Q norm, probe projection, axial counts even uncoupled_Q 0.7915840062326226 0.5006416838112018 0.0 8.46581196349098e-18 16 16 4
+family, law, projected B, residual lower bound, induced Q norm, probe projection, axial counts even pulse 0.7915840062326225 0.5006416838112017 0.039016803815910835 5.5294310796760726e-18 16 16 4
+family, law, projected B, residual lower bound, induced Q norm, probe projection, axial counts even slow_mixed 0.7915840062326227 0.5006416838112019 0.012570350077208728 7.914675859144182e-18 16 16 4
+family, law, projected B, residual lower bound, induced Q norm, probe projection, axial counts all uncoupled_Q 0.7915840062326226 0.5006416838112018 0.0 8.176691384161513e-18 16 16 4
+family, law, projected B, residual lower bound, induced Q norm, probe projection, axial counts all pulse 0.7915840062326225 0.5006416838112017 0.039016803815910835 5.240310500346605e-18 16 16 4
+family, law, projected B, residual lower bound, induced Q norm, probe projection, axial counts all slow_mixed 0.7915840062326227 0.5006416838112019 0.012570350077208742 7.815290659999677e-18 16 16 4

@@ -1,0 +1,133 @@
+{
+  "F": {
+    "frequency_ratio_squared_checks": [
+      {
+        "conjugate": 1.17925158044,
+        "distance_squared": "37/16",
+        "original": 1.19757089435,
+        "prime": 37
+      },
+      {
+        "conjugate": 0.37459608534,
+        "distance_squared": "3*sqrt(3)/10 + 21/16",
+        "original": 0.363214521,
+        "prime": 1033
+      }
+    ],
+    "geometry": {
+      "nonzero_TT_direction_tests": 36,
+      "polar_angle_from_nearest_axis_degrees": 50.768479516407744,
+      "primary_K4": "-1/10",
+      "primary_P1": "0",
+      "primary_P12": "2265551/524288",
+      "primary_P2": "0",
+      "primary_P3": "0",
+      "primary_P4": "7/16",
+      "primary_P5": "0",
+      "primary_P6": "507/128",
+      "secondary_K4": "-6/25",
+      "secondary_P1": "0",
+      "secondary_P12": "2189453463/15625000000",
+      "secondary_P2": "0",
+      "secondary_P3": "0",
+      "secondary_P4": "126/25",
+      "secondary_P5": "0",
+      "secondary_P6": "83667/15625",
+      "secondary_max_coordinate_squared": "2/5",
+      "secondary_unit_representative": [
+        "sqrt(5)/5",
+        "sqrt(10)/5",
+        "sqrt(10)/5"
+      ]
+    },
+    "hessian_axis_diagonal_primary2_secondary2": [
+      -6.12308266538,
+      -0.53621870041,
+      46.85381115654,
+      39.12403965197,
+      11.00860503798,
+      30.3088241288
+    ],
+    "radius": "3/4",
+    "rms": {
+      "10": 0.03098698797,
+      "12": 0.04956506371,
+      "14": 0.00482302291,
+      "16": 0.00920071139,
+      "4": 0.39747474341,
+      "6": 0.24009411974,
+      "8": 0.1408724426
+    },
+    "secondary_minus_primary": 0.82323120044,
+    "secondary_per_site": 0.06543635013,
+    "secondary_radius": "sqrt(3)/2",
+    "t": "2/5",
+    "tail_bound_from_degree_44": 0.0003469356
+  },
+  "G": {
+    "frequency_ratio_squared_checks": [
+      {
+        "conjugate": 1.44319445855,
+        "distance_squared": "37/16",
+        "original": 1.47806070434,
+        "prime": 37
+      },
+      {
+        "conjugate": 0.61076406455,
+        "distance_squared": "5*sqrt(3)/16 + 21/16",
+        "original": 0.60141286676,
+        "prime": 61
+      }
+    ],
+    "geometry": {
+      "nonzero_TT_direction_tests": 36,
+      "polar_angle_from_nearest_axis_degrees": 49.797034113430236,
+      "primary_K4": "-1/10",
+      "primary_P1": "0",
+      "primary_P12": "2265551/524288",
+      "primary_P2": "0",
+      "primary_P3": "0",
+      "primary_P4": "7/16",
+      "primary_P5": "0",
+      "primary_P6": "507/128",
+      "secondary_K4": "-9/40",
+      "secondary_P1": "0",
+      "secondary_P12": "55076639990807/63403380965376",
+      "secondary_P2": "0",
+      "secondary_P3": "0",
+      "secondary_P4": "567/128",
+      "secondary_P5": "0",
+      "secondary_P6": "373321/110592",
+      "secondary_max_coordinate_squared": "5/12",
+      "secondary_unit_representative": [
+        "sqrt(6)/6",
+        "sqrt(15)/6",
+        "sqrt(15)/6"
+      ]
+    },
+    "hessian_axis_diagonal_primary2_secondary2": [
+      -7.14579834907,
+      -5.76903669766,
+      49.2165354564,
+      33.29804744269,
+      37.90633614983,
+      63.02880807049
+    ],
+    "radius": "3/4",
+    "rms": {
+      "10": 0.0318593064,
+      "12": 0.03924921522,
+      "14": 0.002478093,
+      "16": 0.02583722534,
+      "4": 0.55403531207,
+      "6": 0.17014910739,
+      "8": 0.1642791346
+    },
+    "secondary_minus_primary": 0.33535725199,
+    "secondary_per_site": 0.13993131609,
+    "secondary_radius": "sqrt(3)/2",
+    "t": "5/12",
+    "tail_bound_from_degree_44": 0.00073729112
+  },
+  "midpoint_stationarity_mass_ratio_at_same_radius": -0.09389374416
+}

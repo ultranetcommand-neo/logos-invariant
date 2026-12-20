@@ -1,0 +1,3 @@
+(2, 2, 0) scaled partial sum 0.05437632902692842 scaled tail <= 1.1290058538953524e-05
+(2, 1, 1) scaled partial sum 0.115762220566584 scaled tail <= 4.76837158203125e-07
+PASS every partial sum from degree 4 is strictly positive. Abel summation applies.

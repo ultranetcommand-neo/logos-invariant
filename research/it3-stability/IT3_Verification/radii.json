@@ -1,0 +1,146 @@
+{
+  "41/50": {
+    "frequency_ratio_squared_checks": [
+      {
+        "conjugate": 1.16057806802,
+        "distance_squared": "37/16",
+        "original": 1.17788939852,
+        "prime": 37
+      },
+      {
+        "conjugate": 0.78243556944,
+        "distance_squared": "17269/10000",
+        "original": 0.77973954975,
+        "prime": 2467
+      }
+    ],
+    "geometry": {
+      "nonzero_TT_direction_tests": 36,
+      "polar_angle_from_nearest_axis_degrees": 50.768479516407744,
+      "primary_K4": "-1/10",
+      "primary_P1": "0",
+      "primary_P12": "2265551/524288",
+      "primary_P2": "0",
+      "primary_P3": "0",
+      "primary_P4": "7/16",
+      "primary_P5": "0",
+      "primary_P6": "507/128",
+      "secondary_K4": "-6/25",
+      "secondary_P1": "0",
+      "secondary_P12": "2189453463/15625000000",
+      "secondary_P2": "0",
+      "secondary_P3": "0",
+      "secondary_P4": "126/25",
+      "secondary_P5": "0",
+      "secondary_P6": "83667/15625",
+      "secondary_max_coordinate_squared": "2/5",
+      "secondary_unit_representative": [
+        "sqrt(5)/5",
+        "sqrt(10)/5",
+        "sqrt(10)/5"
+      ]
+    },
+    "hessian_axis_diagonal_primary2_secondary2": [
+      -5.96764062392,
+      -10.05074761265,
+      46.62855110581,
+      39.58652753324,
+      71.81385782165,
+      92.09980158664
+    ],
+    "inside_primary_hull": true,
+    "interval_chamber_cover": "41/50  mass in [0.04993547202249644, 0.04993547202253023]  leaf boxes 913  depth 12  minima 36  saddles 48  maxima 14",
+    "one_norm": 1.403942220845194,
+    "radius": "3/4",
+    "rms": {
+      "10": 0.04237533541,
+      "12": 0.05181535849,
+      "14": 0.0005341308,
+      "16": 0.01216114475,
+      "4": 0.39789651492,
+      "6": 0.22822487514,
+      "8": 0.14661034585
+    },
+    "saddle_orbit_sizes": [
+      24,
+      24
+    ],
+    "secondary_minus_primary": 0.65216222992,
+    "secondary_per_site": 0.04993547202,
+    "secondary_radius": "41/50",
+    "t": "2/5",
+    "tail_bound_from_degree_44": 0.00305895189
+  },
+  "43/50": {
+    "frequency_ratio_squared_checks": [
+      {
+        "conjugate": 1.17646567565,
+        "distance_squared": "37/16",
+        "original": 1.19463377636,
+        "prime": 37
+      },
+      {
+        "conjugate": 0.43029752348,
+        "distance_squared": "18181/10000",
+        "original": 0.42047525643,
+        "prime": 18181
+      }
+    ],
+    "geometry": {
+      "nonzero_TT_direction_tests": 36,
+      "polar_angle_from_nearest_axis_degrees": 50.768479516407744,
+      "primary_K4": "-1/10",
+      "primary_P1": "0",
+      "primary_P12": "2265551/524288",
+      "primary_P2": "0",
+      "primary_P3": "0",
+      "primary_P4": "7/16",
+      "primary_P5": "0",
+      "primary_P6": "507/128",
+      "secondary_K4": "-6/25",
+      "secondary_P1": "0",
+      "secondary_P12": "2189453463/15625000000",
+      "secondary_P2": "0",
+      "secondary_P3": "0",
+      "secondary_P4": "126/25",
+      "secondary_P5": "0",
+      "secondary_P6": "83667/15625",
+      "secondary_max_coordinate_squared": "2/5",
+      "secondary_unit_representative": [
+        "sqrt(5)/5",
+        "sqrt(10)/5",
+        "sqrt(10)/5"
+      ]
+    },
+    "hessian_axis_diagonal_primary2_secondary2": [
+      -6.09893496323,
+      -1.35229150172,
+      46.81958052393,
+      39.19157607162,
+      14.09898640515,
+      33.53107273173
+    ],
+    "inside_primary_hull": false,
+    "interval_chamber_cover": "43/50  mass in [0.0629496794659532, 0.06294967946597697]  leaf boxes 970  depth 14  minima 36  saddles 48  maxima 14",
+    "one_norm": 1.4724272072278863,
+    "radius": "3/4",
+    "rms": {
+      "10": 0.03211547693,
+      "12": 0.04978066432,
+      "14": 0.00432325646,
+      "16": 0.00945116392,
+      "4": 0.39687864888,
+      "6": 0.23907361373,
+      "8": 0.14143781487
+    },
+    "saddle_orbit_sizes": [
+      24,
+      24
+    ],
+    "secondary_minus_primary": 0.81132731914,
+    "secondary_per_site": 0.06294967947,
+    "secondary_radius": "43/50",
+    "t": "2/5",
+    "tail_bound_from_degree_44": 0.00045566941
+  }
+}

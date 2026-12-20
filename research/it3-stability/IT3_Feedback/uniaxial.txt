@@ -1,0 +1,7 @@
+PASS V second moment is I/3. Every V component is orthogonal to all quadratic functions of n.
+norm squared of the vector witness (averaged) 5*a0**4/18 + a0**2*a1**2/2 + a0**2*a2**2/2 + 5*a1**4/18 + a1**2*a2**2/2 + 5*a2**4/18
+PASS witness norm squared <=5/18, overlap U=1/3. RMS residual >= sqrt(2/5) B.
+B= 0.39341158980280096 + mu * 3.9538110907611625
+mu=.1, simple RMS bound 0.45540967703255427
+mu=.1, sharper RMS bound 0.49887630603374467
+previous responsive model B=.8033390209781067, sharper RMS bound 0.50807620791612077

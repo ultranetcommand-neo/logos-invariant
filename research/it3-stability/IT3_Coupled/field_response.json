@@ -1,0 +1,197 @@
+{
+  "baseline": {
+    "cut": 12,
+    "chi": 0.1,
+    "mu": 0.1,
+    "rule": 25,
+    "gradient_norm": 1.0780797453899178e-13,
+    "field_min_curvature": 4.452940263579244,
+    "anisotropic_fraction_near": [
+      0.48592981991189665,
+      0.4859298199119012
+    ],
+    "nearest_ranked_first": 24,
+    "nonzero_pairs": 288,
+    "mean_nearest_trace": -0.0972162307518234,
+    "fraction_squared_norm_nonlocal": 0.36419232921427946,
+    "nearest_norm": [
+      0.06421962955425245,
+      0.06421962955425298
+    ],
+    "others_norm": [
+      0.011299052286581688,
+      0.038488781553570224
+    ]
+  },
+  "refined": {
+    "cut": 12,
+    "chi": 0.1,
+    "mu": 0.1,
+    "rule": 31,
+    "gradient_norm": 2.0664637893058055e-13,
+    "field_min_curvature": 4.452940263579022,
+    "anisotropic_fraction_near": [
+      0.4859298199118912,
+      0.4859298199118962
+    ],
+    "nearest_ranked_first": 24,
+    "nonzero_pairs": 288,
+    "mean_nearest_trace": -0.0972162307518235,
+    "fraction_squared_norm_nonlocal": 0.3641923292142834,
+    "nearest_norm": [
+      0.06421962955425209,
+      0.06421962955425312
+    ],
+    "others_norm": [
+      0.011299052286581785,
+      0.03848878155357023
+    ]
+  },
+  "max_quadrature_difference": 2.0872192862952943e-14,
+  "variants": [
+    {
+      "cut": 8,
+      "chi": 0.1,
+      "mu": 0.1,
+      "rule": 19,
+      "gradient_norm": 2.696070886767539e-14,
+      "field_min_curvature": 4.45226881685949,
+      "anisotropic_fraction_near": [
+        0.4868810654682624,
+        0.4868810654682665
+      ],
+      "nearest_ranked_first": 24,
+      "nonzero_pairs": 288,
+      "mean_nearest_trace": -0.09739224663457896,
+      "fraction_squared_norm_nonlocal": 0.3627694792325556,
+      "nearest_norm": [
+        0.06437490793497377,
+        0.06437490793497436
+      ],
+      "others_norm": [
+        0.011387189414306031,
+        0.03827454462029542
+      ]
+    },
+    {
+      "cut": 16,
+      "chi": 0.1,
+      "mu": 0.1,
+      "rule": 35,
+      "gradient_norm": 5.3152509147907825e-14,
+      "field_min_curvature": 4.45294054976627,
+      "anisotropic_fraction_near": [
+        0.4858713640004149,
+        0.48587136400041714
+      ],
+      "nearest_ranked_first": 24,
+      "nonzero_pairs": 288,
+      "mean_nearest_trace": -0.09731373749593009,
+      "fraction_squared_norm_nonlocal": 0.3640018875613403,
+      "nearest_norm": [
+        0.06428165089347895,
+        0.06428165089347933
+      ],
+      "others_norm": [
+        0.011315743670342097,
+        0.03851439321424494
+      ]
+    },
+    {
+      "cut": 20,
+      "chi": 0.1,
+      "mu": 0.1,
+      "rule": 43,
+      "gradient_norm": 1.1058280588223496e-12,
+      "field_min_curvature": 4.452959060044667,
+      "anisotropic_fraction_near": [
+        0.48594789173029623,
+        0.48594789173030484
+      ],
+      "nearest_ranked_first": 24,
+      "nonzero_pairs": 288,
+      "mean_nearest_trace": -0.09731942645899656,
+      "fraction_squared_norm_nonlocal": 0.3639792456837681,
+      "nearest_norm": [
+        0.06428853823159109,
+        0.06428853823159172
+      ],
+      "others_norm": [
+        0.011316505425464404,
+        0.03851524013104373
+      ]
+    },
+    {
+      "cut": 12,
+      "chi": 0.01,
+      "mu": 0.1,
+      "rule": 27,
+      "gradient_norm": 1.4188334693931578e-13,
+      "field_min_curvature": 2.249437602346347,
+      "anisotropic_fraction_near": [
+        0.5820558174172934,
+        0.5820558174173016
+      ],
+      "nearest_ranked_first": 24,
+      "nonzero_pairs": 288,
+      "mean_nearest_trace": -0.1126647951353227,
+      "fraction_squared_norm_nonlocal": 0.2844566225647208,
+      "nearest_norm": [
+        0.0799940270714894,
+        0.0799940270714911
+      ],
+      "others_norm": [
+        0.01102386347507237,
+        0.04193211641651432
+      ]
+    },
+    {
+      "cut": 12,
+      "chi": 1,
+      "mu": 0.1,
+      "rule": 27,
+      "gradient_norm": 1.7500171798966572e-12,
+      "field_min_curvature": 8.002290041834204,
+      "anisotropic_fraction_near": [
+        0.28687239310471857,
+        0.2868723931047216
+      ],
+      "nearest_ranked_first": 24,
+      "nonzero_pairs": 288,
+      "mean_nearest_trace": -0.03835049991801657,
+      "fraction_squared_norm_nonlocal": 0.5748493872852484,
+      "nearest_norm": [
+        0.023113144552394858,
+        0.02311314455239502
+      ],
+      "others_norm": [
+        0.008353376176411487,
+        0.017432281446587428
+      ]
+    },
+    {
+      "cut": 12,
+      "chi": 0.1,
+      "mu": 1,
+      "rule": 27,
+      "gradient_norm": 3.299256661510025e-13,
+      "field_min_curvature": 4.478649278986726,
+      "anisotropic_fraction_near": [
+        0.49347537407592185,
+        0.49347537407593256
+      ],
+      "nearest_ranked_first": 24,
+      "nonzero_pairs": 288,
+      "mean_nearest_trace": -0.9636020983436363,
+      "fraction_squared_norm_nonlocal": 0.362112386349099,
+      "nearest_norm": [
+        0.6396432105926093,
+        0.6396432105926216
+      ],
+      "others_norm": [
+        0.1115847911311256,
+        0.38625712231139026
+      ]
+    }
+  ]
+}

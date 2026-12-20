@@ -1,0 +1,4 @@
+Critical chi4/chi2: 12/13
+flat ratio 1.0 outward inward zero [16, 16, 4]
+gradient ratio 0.46153846153846156 outward inward zero [32, 0, 4]
+bending ratio 0.1651376146788991 outward inward zero [32, 0, 4]

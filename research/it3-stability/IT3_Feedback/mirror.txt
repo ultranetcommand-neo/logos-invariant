@@ -1,0 +1,16 @@
+gravity z=0 initial 30 asymptotic 26 initial gap 0.12451406537678912
+  cutoff 3 restricted count 30 excess 4 rank 4 gap 0.12451406537678951
+  cutoff 5 restricted count 27 excess 1 rank 9 gap 0.18764654803374564
+  cutoff 7 restricted count 20 excess -6 rank 16 gap 0.2194270525941445
+gravity y=z initial 25 asymptotic 25 initial gap 0.12451406537679069
+  cutoff 3 restricted count 25 excess 0 rank 4 gap 0.12451406537678877
+  cutoff 5 restricted count 23 excess -2 rank 9 gap 0.12451406537679094
+  cutoff 7 restricted count 16 excess -9 rank 16 gap 0.12451406537678897
+solar_gravity z=0 initial 28 asymptotic 26 initial gap 0.28692047237686313
+  cutoff 3 restricted count 28 excess 2 rank 4 gap 0.28692047237686297
+  cutoff 5 restricted count 28 excess 2 rank 9 gap 0.2869410960292319
+  cutoff 7 restricted count 27 excess 1 rank 16 gap 0.05722194892242971
+solar_gravity y=z initial 31 asymptotic 25 initial gap 0.28692047237686247
+  cutoff 3 restricted count 31 excess 6 rank 4 gap 0.28692047237686297
+  cutoff 5 restricted count 31 excess 6 rank 9 gap 0.2869204723768629
+  cutoff 7 restricted count 30 excess 5 rank 16 gap 0.057221948922429204

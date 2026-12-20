@@ -1,0 +1,9 @@
+PASS mean U projection of any linear acceleration equals zero.
+PASS V dyad average equals I/3 for azimuth test.
+PASS angular gradient rank 14 of 15 on all scalar even harmonics through 4.
+PASS cubic unit field gives secondary tangent 3/sqrt(24) and inward/radius = -2 r^2/5.
+Gravity tangent coefficients (1,mu) 0.3934115898028010 3.953811090761163
+Gravity tangent at mu=.1 0.7887926988789172
+Azimuth RMS bound at mu=.1 0.4554096770325543
+Exterior 0,2,4 mismatch (1,mu,k,solar) 0.006576770967139440 2.841781796758632 1.000000000000000 -0.5396007178390020
+PASS (Phi2/r^2) derivative is 4 pi G times the interior density moment divided by r^6.

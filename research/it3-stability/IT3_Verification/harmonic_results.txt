@@ -1,0 +1,26 @@
+PASS inversion, radius bounds, Model F containment change
+  orbit 12 positive-dot transverse sums [-4, 2, 0]
+  orbit 24 positive-dot transverse sums [4, -4, 0, -4, 4, 0]
+PASS projection bins and convexity formula. See report for sign proof.
+PASS old obstruction, stationary pairing and preservation of 4, 6, 12
+Added degrees [8]
+  F = -16*u**3 + 12*u**2 + 180*u*v - 6*u - 594*v**2 - 25*v
+  X D M1 M2 P1 P2 gap = -12 -4/9 50/9 2/3 6 7 1/6
+  RMS 4 6 8 10 12 = 0.1942866317 0.0995907136 0.0489937966 0.0 0.0177807604
+  Edge derivative = -48*u**2 + 24*u - 6   Q = (6*t - 1)*(324*t**3 - 198*t**2 + 13*t + 6)
+  Saddle u,v = 47/88 - sqrt(5669)/264 1565/26136 - 5*sqrt(5669)/8712   discriminant,det = (-1117528 + 14875*sqrt(5669))/3162456 -432*sqrt(5669)
+  PASS 36 minima, 48 saddles in one orbit, 14 maxima
+Added degrees [10]
+  F = -48*u**3 + 648*u*v - u - 1512*v**2 - 118*v
+  X D M1 M2 P1 P2 gap = -2 -28/9 32/3 4 20 12 8/27
+  RMS 4 6 8 10 12 = 0.2170509496 0.1054321688 0.0 0.0532737895 0.0454718278
+  Edge derivative = -144*u**2 - 1   Q = (6*t - 1)*(792*t**3 - 624*t**2 + 124*t + 1)
+  Saddle u,v = 27/56 - sqrt(1409)/168 1361/21168 - sqrt(1409)/784   discriminant,det = (-1119477 + 30083*sqrt(1409))/8297856 -5184*sqrt(1409)
+  PASS 36 minima, 48 saddles in one orbit, 14 maxima
+Added degrees [8, 10]
+  F = -u**3 + 961049*u**2/7695800 + 2188827*u*v/274850 - 4796779*u/692622000 - 18*v**2 - 42339*v/29875 - 5149/2629000
+  X D M1 M2 P1 P2 gap = -4796779/346311000 -1375483/173155500 35945689/519466500 1532723/49473000 13059457/49473000 7662187/49473000 3964277/890514000
+  RMS 4 6 8 10 12 = 0.001844052 0.0010679648 0.0003377603 0.0005084043 0.0005717443
+  Edge derivative = -3*u**2 + 961049*u/3847900 - 4796779/692622000   Q = (6*t - 1)*(5194665000*t**3 - 3730759200*t**2 + 664390410*t + 4796779)/692622000
+  Saddle u,v = 4254593685467/12691143780000 - sqrt(8083057974959369878680801)/38073431340000 161819645813578267/4650881157244000000 - 243203*sqrt(8083057974959369878680801)/41857930415196000000   discriminant,det = (-330284780820193152997195837794470043 + 153782718587856585152843*sqrt(8083057974959369878680801))/147175252446044791999608346944000000000 -3*sqrt(8083057974959369878680801)/528797657500
+  PASS 36 minima, 48 saddles in one orbit, 14 maxima

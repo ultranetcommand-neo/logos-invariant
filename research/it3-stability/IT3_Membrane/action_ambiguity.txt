@@ -1,0 +1,2 @@
+Bulk stress per unit V* and <X1^2>: Matrix([[0, 0, 0, 0], [0, 8*lambda, 0, 0], [0, 0, 2*lambda, 0], [0, 0, 0, 2*lambda]])
+Wall traction coefficients in units sigma*/R for X1=A cos(nu t) P2: [A**2*lambda/5, -4*A**2*lambda/7, -162*A**2*lambda/35]

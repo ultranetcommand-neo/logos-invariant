@@ -1,0 +1,4 @@
+# Preserve the exact byte streams covered by each published manifest.
+* -text
+*.npz binary
+*.pdf binary

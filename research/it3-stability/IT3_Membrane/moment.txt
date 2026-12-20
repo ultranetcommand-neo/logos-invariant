@@ -1,0 +1,5 @@
+PASS traceless square norm and spin contractions
+S 1 {'K': 1, 'JJ': -2} 2*N
+S 2 {'KK': 1, 'JJK': -8, 'JJJJ': 8} 20*N/3 + T
+S 3 {'KKK': 1, 'JJKK': -12, 'JKJK': -6, 'JJJJK': 48, 'JJJJJJ': -32} 136*N/9 + 4*T + U
+PASS lower bound on (S2^2 - S1*S3)/36 is x**4 - 12*x**3 + 32*x**2 + 512 >= 352

@@ -1,0 +1,14 @@
+Minimum angular separation (deg): 30
+Largest half-angle of light-cylinder cap (deg): 8.05297699866643
+At least 34 sites outside the light cylinder for every material spin axis at Omega_latt.
+Primary RMS speed in units of c: 6.73008793884866
+Secondary RMS speed in units of c: 5.82842712474619
+Primary squared residual, divided by primary radius squared: 2*s**2/9 + (a - 2*s/3)**2
+Mean-anomaly average of cos(4 M): 0
+For a unit spin axis the squared tangential residual in units Omega^4 Rmid^2 is at least 1/9.
+Squared Frobenius norm of the traceless symmetric rotation contribution is 2 |omega|^4 / 3.
+A scalar rigid Z4 needs a zeroth or first azimuthal harmonic on every axis.
+Two integer clock harmonics have an integer resonance vector (n2,-n1).
+Sine and cosine coefficient pairs have nonzero determinant throughout the Bessel recurrence.
+Required linear traceless acceleration is omega^2 (u u^T - I/3) x for unit u.
+Normalized angular intensity of scalar Y22 contains -10/7 P2 and 3/7 P4.

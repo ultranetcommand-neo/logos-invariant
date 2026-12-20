@@ -1,0 +1,8 @@
+(2,) ranks [29, 34] smallest retained singular value 0.02222161 residual singular values [0.77987216 0.77987216 0.77987216 0.51650412 0.51650412]
+(3,) ranks [29, 34] smallest retained singular value 0.01085348 residual singular values [0.28053291 0.28053291 0.27717195 0.27717195 0.27717195]
+(4,) ranks [29, 34] smallest retained singular value 0.04312905 residual singular values [0.73995448 0.73995448 0.73995448 0.14629246 0.14629246]
+(6,) ranks [29, 34] smallest retained singular value 0.007072 residual singular values [0.76306918 0.76306918 0.76306918 0.20152855 0.20152855]
+(8,) ranks [29, 34] smallest retained singular value 0.00677699 residual singular values [0.62491458 0.62491458 0.62491458 0.12901641 0.12901641]
+(12,) ranks [29, 34] smallest retained singular value 0.01150309 residual singular values [0.33607011 0.33607011 0.33607011 0.17312458 0.17312458]
+(2, 3) ranks [40, 40] smallest retained singular value 0.01630622 residual singular values [0. 0. 0. 0. 0.]
+(2, 3, 4, 6, 8, 12) ranks [40, 40] smallest retained singular value 0.02615035 residual singular values [0. 0. 0. 0. 0.]

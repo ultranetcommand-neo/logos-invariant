@@ -1,0 +1,17 @@
+Repulsive force (x,y,y) per unit weight, y=z by reflection.
+unit primaries x,y = 3.175399904 1.246995521
+unit secondaries x,y = 12.572551577 2.862174942
+combined with mu=.1 x,y = 4.432655062 1.533213015
+Hessian of repulsive energy divided by secondary weight
+diagonal A+mu B and off-diagonal absolute row sum mu C. A, B, C = 29.628128053 -1.297309874 38.064199976
+Gershgorin bound at mu=.1 = 25.691977068 sufficient upper limit on mu = 0.752718282
+Gravity plus outward k x. Minimum k for first-order hard-wall condition = 8.200860531
+One-body edge curvature of gravitational energy at that k = -37.699257596
+Solid Z8 value and gradient at M = -1903/3072 Matrix([[-1529*sqrt(6)/576, 407*sqrt(6)/2304, 407*sqrt(6)/2304]])
+Gravity plus baseline shell, acceleration (x,y,y). x,y = -0.908371239 -1.767742694
+Total radial, angular U = -2.185037876 -1.516765062
+Separate lambda values required for tangential and radial equilibrium at the sources = 0.050812763 0.269337074
+PASS static source force test and conditional repulsive local stability
+Net repulsion coefficient required with external shell > 0.152966141 (rounded)
+Extra edge curvature from the external shell = 13.679354874
+With unit net repulsion plus shell, collective Hessian lower bound = 39.371331942

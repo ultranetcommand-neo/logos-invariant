@@ -1,0 +1,9 @@
+Flat kernel trace, omitted trace, norm 52.266666660907575 5.759094520106551e-09 2.675852664726015
+gravity 100 Re> 1.57 count 16 boxes 20 transfer bound 0.24762807304130297 reciprocal 4.038314346666202
+gravity 110 Re> 1.97 count 4 boxes 17 transfer bound 0.1277247158361806 reciprocal 7.829338225207699
+gravity 111 Re> 1.81 count 12 boxes 24 transfer bound 0.18352405509160755 reciprocal 5.448876985095179
+gravity 123 Re> 1.89 count 4 boxes 17 transfer bound 0.14473512451552795 reciprocal 6.909172900132578
+solar_gravity 100 Re> 1.17 count 8 boxes 22 transfer bound 0.00023239992194199488 reciprocal 4302.92743493086
+solar_gravity 110 Re> 1.25 count 8 boxes 24 transfer bound 0.00015919837621912065 reciprocal 6281.471103848446
+solar_gravity 111 Re> 1.33 count 6 boxes 21 transfer bound 0.00013337630103616636 reciprocal 7497.5838453402575
+solar_gravity 123 Re> 1.33 count 4 boxes 27 transfer bound 0.00015537469303135337 reciprocal 6436.054549747095

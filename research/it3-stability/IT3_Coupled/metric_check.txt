@@ -1,0 +1,3 @@
+H weights (Pz, Pr, Sr) 0.06642656443732058 0.0010789755052703438 0.0273799975257517
+Right side = -solar -a -b*mu +c*k +d*k/mu. (a,b,c,d) 1.737058605055086 4.403662282049577 0.24824125775454592 0.0547599950515034
+PASS static metric with positive solar mass excludes simultaneous minima, even with a free degree 8 in the same radial profile.
