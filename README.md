@@ -15,6 +15,8 @@ Matthew Scott Gibson · Crimson University
 
 Study V reserved DOI: [10.5281/zenodo.25440242](https://doi.org/10.5281/zenodo.25440242) (publication pending).
 
+**[Experiment 05 — Reconstruction Debt deployment pilot](research/experiment-05-reconstruction-debt/README.md)** · Reported 29.2% fewer model tokens, 60% fewer follow-up checks, 40% more endpoint reads; 30/30 reference decisions. Raw replay and independent review pending.
+
 A conclusion is determined by an observation exactly when every compatible source agrees on the conclusion. Study V brings together geometry, translation, music, statistical links and verification. It replays the ambiguity certificates, distinguishes target recovery from full reconstruction, and computes exact global, local and static query costs. It also specifies four verifier states and separates the mathematical costs from untested energy and cognitive-workload hypotheses.
 
 [**Watch The Shadow and the Source · 12D Geometry and Koine Greek**](https://github.com/ultranetcommand-neo/logos-invariant/raw/refs/heads/main/videos/The_Shadow_and_the_Source_12D_and_Koine_Greek.mp4) · 81 seconds · [Scene guide and captions](videos/README.md#12d-geometry-and-koine-greek)

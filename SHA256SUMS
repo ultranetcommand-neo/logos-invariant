@@ -4,7 +4,7 @@ b4584f182b11dd1149f3fb331ce55b3ca69811003fe456aa1a1119cd0bfb9f0e  ./.github/work
 29ee2997bc66ed3d27825513f7ffcab55f3991a670ddf584bdc18980d056b446  ./CITATION.cff
 cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30  ./LICENSE
 5f1c37625142f4f014fe7d678abc7f167fdab8b631e6149672470f62f816d3d6  ./NOTICE
-5b0db67a1cfe1c9452d1ff23ffae8ad265c98398d9e019b89ab980f39a459e42  ./README.md
+6b576fa0005874d5b869e98f49b2f1e2ee1b20c32d312f02a937697393e4bd5a  ./README.md
 7c45afdc05c4b3938e5d6774af509a3dc9dc266ffe9b2a781c0752630a5c3b1c  ./controls/check.py
 90790042e587fc2d65d05c5ea736ebc34b0499bf6947d0f57c1ef25a9fd04911  ./controls/compare.py
 eda492ed64078582dda273fcaceb6b56181b823678dcc01c0aff0869c2fb4c1b  ./controls/markers.py
@@ -60,6 +60,8 @@ b06208c3385a14206735b60b81c18d214bfddb4e8eed9464874bd1b810b1d9e1  ./research/ant
 59c0affdf72b9ba7cbfecffa67717a8c32e3f0fe7f6cc5340dc1e801d65c1a06  ./research/antipodal-projection/solid_ranks.py
 7fd9188031d583a3baecbb43093e3c0123b1137becec19e7cd92d83bf122e8bd  ./research/choice-and-ambiguity/SHA256SUMS
 da128582816167840b95e19aed02e7524abd837bb1c7d6a547d33528d49b9ab4  ./research/choice-and-ambiguity/check.py
+35e4693e9271ddb6de284dffd00e21a8c390e746753769366ac0054aa5fa71dd  ./research/experiment-05-reconstruction-debt/README.md
+ad2546a0b6b4e89a0f442ac9009901b4b96085a6883bc6cf19053950995a8f1a  ./research/experiment-05-reconstruction-debt/reported_aggregates.csv
 88396bc1a4eb3d522b6c3b958e5b753b63965f23420c401caf28fc367cb87a9a  ./research/five-layer-reconstruction/DESIGN.md
 4dff7e0da8d1451db24794c04a06ae1f014227918f21228007f9e835be0d68ea  ./research/five-layer-reconstruction/Five_Layer_Reconstruction.zip
 f9a6fa93a3bf4ad935da11d667625b9f746d49822e46a3f04624bf58b56031a2  ./research/five-layer-reconstruction/README.md
@@ -162,7 +164,7 @@ dd433152fe3b0b8996e9ddd38b9cf2a0866b79a7e47c6ec50fba3652ecb51caa  ./research/sha
 f962dbd86cae9853f4b4f07f4b266df98fecb0d661d678fbbb1ab724bdc16e41  ./research/shadow-and-source-iv/verify.py
 f2842d3c07f1f8749d5e539c335455570e9385eda8129c7400837693a65c748a  ./research/shadow-and-source-v/BENCHMARKS.csv
 2d6b1492cd6c5f2427b5981ad976109bc082f0ea98947cb830c21cf200503981  ./research/shadow-and-source-v/CRIMSON_OS_SPEC.md
-cf45b6697758cf45b939dbb49811ac7101809de7868c9853af87da1eacb822ea  ./research/shadow-and-source-v/README.md
+7047b15b14104d90be2ff75cabfd2fef16928098abb9831e2335aaa9455fee84  ./research/shadow-and-source-v/README.md
 6e0b364d2226f574bf8cbd13468c1ce37849eb7868e35c33b25eab48c7172ffd  ./research/shadow-and-source-v/RECONSTRUCTION_DEBT.md
 d503f3ce13d20259d0242a1e6974c56ad17fae6f30a10f06ecc9503ee6894bff  ./research/shadow-and-source-v/RESEARCH_INDEX.md
 ceb6ada32b548428fefd34e14023b098a25a7df2238ee893dc58e2261663f7f9  ./research/shadow-and-source-v/THEOREMS.md

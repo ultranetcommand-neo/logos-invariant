@@ -1,0 +1,8 @@
+metric,A,B,C,unit
+model_tokens,350.9,248.5,358.9,tokens_per_audit
+follow_up_checks,1.0,0.4,1.0,checks_per_audit
+all_version_reads,1.0,1.4,2.0,reads_per_audit
+elapsed,3.03,2.10,4.22,seconds_per_audit
+correct_decisions,10,10,10,count
+wrong_approvals,0,0,0,count
+invalid_records_rejected,,,10,count

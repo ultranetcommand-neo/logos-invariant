@@ -14,6 +14,8 @@ Reserved Zenodo DOI: [10.5281/zenodo.25440242](https://doi.org/10.5281/zenodo.25
 
 [Research series index](RESEARCH_INDEX.md) · [Zenodo deposit preparation](ZENODO_DEPOSIT.md)
 
+[Experiment 05 — reported empirical follow-up](../experiment-05-reconstruction-debt/README.md) (raw replay pending).
+
 ## The central criterion
 
 For permitted states X, observation I, target Q and allowed measurements M, verify the target when the nonempty fiber F(y) = {x : I(x) = y} lies in one answer class:
