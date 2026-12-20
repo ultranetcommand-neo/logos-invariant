@@ -2,6 +2,10 @@
 
 Matthew Scott Gibson · Crimson University · The Logos Invariant
 
+[**Watch What Does a Shadow Sound Like?**](https://github.com/ultranetcommand-neo/logos-invariant/raw/refs/heads/main/videos/What_Does_a_Shadow_Sound_Like.mp4) · 60 seconds · [View on GitHub](https://github.com/ultranetcommand-neo/logos-invariant/blob/main/videos/What_Does_a_Shadow_Sound_Like.mp4)
+
+Listen to the two settings of BWV 324 at 0:30. At 0:41, compare the four note names that stay fixed with the six points on the gold edge.
+
 **How much of a four-part score can you reconstruct from its harmony?** I compared the 80 Bach passages and their 80 revoicings in [Markus J. Buehler’s published collection](https://github.com/lamm-mit/Protein-Music-Listening/tree/7332dd317cbb10dab6e51f2bd7e53392d7865681/site/Chorales). All 80 pairs preserved the rhythm of each voice and the set of pitch classes sounding at each instant. Counting how many voices carried each pitch class distinguished **79 of the 80 pairs**.
 
 **BWV 324 was the exception.** The counts match throughout the eight measures. In the opening chord, the third voice moves from A3 in one setting to G3 in the other. Preserving voice assignment distinguishes every pair in this sample.

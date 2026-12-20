@@ -10,6 +10,8 @@ Matthew Scott Gibson · Crimson University
 
 How much can you reconstruct from a chord or a projection? In Markus J. Buehler’s published chorales, counting the voices on each pitch class across a passage distinguishes 79 of 80 pairs. BWV 324 preserves those counts throughout. Hear the difference and compare it with five geometries that cast the same six-point shadow.
 
+[**Watch What Does a Shadow Sound Like?**](https://github.com/ultranetcommand-neo/logos-invariant/raw/refs/heads/main/videos/What_Does_a_Shadow_Sound_Like.mp4) · 60 seconds · [Video and scene guide](videos/README.md#what-does-a-shadow-sound-like)
+
 **[Six points on the gold edge](research/shadow-and-source/gold-edge/six-points/README.md)** · [Illustrated paper, pages 13–15](research/shadow-and-source/The_Shadow_and_the_Source.pdf#page=13) · [Diagram](research/shadow-and-source/gold-edge/six-points/Six_Points.svg) · [Offline lab](research/shadow-and-source/gold-edge/six-points/Gold_Edge_Lab.html) · [Download the full study](https://github.com/ultranetcommand-neo/logos-invariant/raw/main/research/Gold_Edge_Six_Points.zip)
 
 Three pairs appear when the centers of faces with 2, 3 and 6 vertices project onto the 37-point edge. Five of 51 candidate models match the positions. Counting the hits at site 9 identifies one. The study also shows why retaining six sites gives 6,666 in 11D and how including nine-vertex faces changes that result.

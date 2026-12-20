@@ -1,3 +1,19 @@
+# What Does a Shadow Sound Like?
+
+[**Watch the film**](https://github.com/ultranetcommand-neo/logos-invariant/raw/refs/heads/main/videos/What_Does_a_Shadow_Sound_Like.mp4) · [MP4 on GitHub](What_Does_a_Shadow_Sound_Like.mp4) · [Experiment 04](../research/choice-and-ambiguity/README.md)
+
+[![A simplex projects onto six gold points beside the opening chord of BWV 324 and its four note names.](shadow-and-sound.jpg)](https://github.com/ultranetcommand-neo/logos-invariant/raw/refs/heads/main/videos/What_Does_a_Shadow_Sound_Like.mp4)
+
+At 0:30, listen to the opening of Bach’s BWV 324. At 0:33, the tenor and bass trade A and G, and the A drops an octave. The four gold note names stay fixed.
+
+At 0:41, watch both sides of the screen. Five geometric models share the same six off-center grid points on the gold edge. Two different voicings share the same pitch classes. In each example, what can I change while keeping the observation fixed? If I see only that observation, which sources still fit?
+
+Matthew Gibson · Crimson University · [MattGibson.net](https://mattgibson.net)
+
+60 seconds · 1080p at 24 fps · English captions and synthetic narration. The piano comparisons use the opening chords from [Markus J. Buehler’s published score collection](https://github.com/lamm-mit/Protein-Music-Listening/tree/7332dd317cbb10dab6e51f2bd7e53392d7865681/site/Chorales).
+
+---
+
 # Row 37 · The Fold and the Shadow
 
 [**Watch the film**](https://github.com/ultranetcommand-neo/logos-invariant/raw/refs/heads/main/videos/Row_37_The_Fold_and_the_Shadow.mp4) · [MP4 on GitHub](Row_37_The_Fold_and_the_Shadow.mp4) · 40 seconds · 1080p at 60 fps · 8.7 MB · On-screen captions and music
