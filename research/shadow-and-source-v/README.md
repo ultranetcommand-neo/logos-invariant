@@ -8,6 +8,8 @@ Research preprint · 20 December 2026
 
 [Illustrated paper](The_Shadow_and_the_Source_V.pdf) · [Theorems](THEOREMS.md) · [Reconstruction debt](RECONSTRUCTION_DEBT.md) · [Primary references](WHEELER_SHANNON_LANDAUER.md) · [Crimson OS specification](CRIMSON_OS_SPEC.md) · [Exact benchmark ledger](BENCHMARKS.csv) · [Results](results.json)
 
+[Three Physicists Walk Into an Operating System](Three_Physicists_Walk_Into_an_Operating_System.md) · [X share caption](X_SHARE_CAPTION.md)
+
 ## The central criterion
 
 For permitted states X, observation I, target Q and allowed measurements M, verify the target when the nonempty fiber F(y) = {x : I(x) = y} lies in one answer class:

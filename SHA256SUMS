@@ -4,7 +4,7 @@ b4584f182b11dd1149f3fb331ce55b3ca69811003fe456aa1a1119cd0bfb9f0e  ./.github/work
 29ee2997bc66ed3d27825513f7ffcab55f3991a670ddf584bdc18980d056b446  ./CITATION.cff
 cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30  ./LICENSE
 5f1c37625142f4f014fe7d678abc7f167fdab8b631e6149672470f62f816d3d6  ./NOTICE
-89bffedb3c0eabf6914fbdb43ee34468cfeaf8df98a474c940d0f5b9a84a9e9d  ./README.md
+539dc126e88f6111b8ae98da47395ee68cce3e497cb4a43959e2ecbe8dc6b918  ./README.md
 7c45afdc05c4b3938e5d6774af509a3dc9dc266ffe9b2a781c0752630a5c3b1c  ./controls/check.py
 90790042e587fc2d65d05c5ea736ebc34b0499bf6947d0f57c1ef25a9fd04911  ./controls/compare.py
 eda492ed64078582dda273fcaceb6b56181b823678dcc01c0aff0869c2fb4c1b  ./controls/markers.py
@@ -162,11 +162,13 @@ dd433152fe3b0b8996e9ddd38b9cf2a0866b79a7e47c6ec50fba3652ecb51caa  ./research/sha
 f962dbd86cae9853f4b4f07f4b266df98fecb0d661d678fbbb1ab724bdc16e41  ./research/shadow-and-source-iv/verify.py
 f2842d3c07f1f8749d5e539c335455570e9385eda8129c7400837693a65c748a  ./research/shadow-and-source-v/BENCHMARKS.csv
 2d6b1492cd6c5f2427b5981ad976109bc082f0ea98947cb830c21cf200503981  ./research/shadow-and-source-v/CRIMSON_OS_SPEC.md
-184dde618dab3aee606f4726f82c96d2a44ab8550914e2e3483b298f04c9b5a8  ./research/shadow-and-source-v/README.md
+3ef187956c504a10a204f258bfb69e31e2430ebf665911a2544b1cde0d062bf8  ./research/shadow-and-source-v/README.md
 d7fbd24e6c441fa89b65170c799e7981ad43d29e7db794bbee10766ee242b52f  ./research/shadow-and-source-v/RECONSTRUCTION_DEBT.md
 ceb6ada32b548428fefd34e14023b098a25a7df2238ee893dc58e2261663f7f9  ./research/shadow-and-source-v/THEOREMS.md
 b769dde6b09e1704fc0a97efde6a8722f8597513972ebdcefe595bdf287f5ff1  ./research/shadow-and-source-v/The_Shadow_and_the_Source_V.pdf
+813f7b22f36b59ae9b1905fe2d2d2110e80951c9c0906eda90945c9c6ff59572  ./research/shadow-and-source-v/Three_Physicists_Walk_Into_an_Operating_System.md
 0e390a52c1b2681db78a4733fa0cb7067835ec381a43cbb2cbb6e9a850f7cdb7  ./research/shadow-and-source-v/WHEELER_SHANNON_LANDAUER.md
+74a48401f8dac293250e3cccaa199a3c35e09c11772f2d5bb60a62c09a9415b6  ./research/shadow-and-source-v/X_SHARE_CAPTION.md
 1bf411eec528d89002e94a41bade03a67b01a9b54d4158e0ab675bfe26f98c2c  ./research/shadow-and-source-v/evidence.py
 0094eef54b8c8c0cc147035c04bb1fb545ee2cacab4e552a4073384475a989bd  ./research/shadow-and-source-v/john.csv
 9008629f94ccb151aaedecd3039144188ca069ff38a6867fa8ec4f779ae633d0  ./research/shadow-and-source-v/paper/build.py
