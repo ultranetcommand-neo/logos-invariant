@@ -1,0 +1,197 @@
+{
+  "order": [
+    {
+      "arm": "C",
+      "pair": "S01"
+    },
+    {
+      "arm": "B",
+      "pair": "S02"
+    },
+    {
+      "arm": "B",
+      "pair": "S07"
+    },
+    {
+      "arm": "A",
+      "pair": "S02"
+    },
+    {
+      "arm": "C",
+      "pair": "S06"
+    },
+    {
+      "arm": "B",
+      "pair": "S09"
+    },
+    {
+      "arm": "C",
+      "pair": "S08"
+    },
+    {
+      "arm": "C",
+      "pair": "S09"
+    },
+    {
+      "arm": "C",
+      "pair": "S10"
+    },
+    {
+      "arm": "C",
+      "pair": "S02"
+    },
+    {
+      "arm": "C",
+      "pair": "S04"
+    },
+    {
+      "arm": "A",
+      "pair": "S10"
+    },
+    {
+      "arm": "A",
+      "pair": "S09"
+    },
+    {
+      "arm": "B",
+      "pair": "S01"
+    },
+    {
+      "arm": "A",
+      "pair": "S03"
+    },
+    {
+      "arm": "A",
+      "pair": "S06"
+    },
+    {
+      "arm": "B",
+      "pair": "S08"
+    },
+    {
+      "arm": "B",
+      "pair": "S03"
+    },
+    {
+      "arm": "B",
+      "pair": "S06"
+    },
+    {
+      "arm": "A",
+      "pair": "S07"
+    },
+    {
+      "arm": "A",
+      "pair": "S04"
+    },
+    {
+      "arm": "C",
+      "pair": "S05"
+    },
+    {
+      "arm": "C",
+      "pair": "S07"
+    },
+    {
+      "arm": "B",
+      "pair": "S05"
+    },
+    {
+      "arm": "B",
+      "pair": "S04"
+    },
+    {
+      "arm": "A",
+      "pair": "S05"
+    },
+    {
+      "arm": "C",
+      "pair": "S03"
+    },
+    {
+      "arm": "B",
+      "pair": "S10"
+    },
+    {
+      "arm": "A",
+      "pair": "S01"
+    },
+    {
+      "arm": "A",
+      "pair": "S08"
+    }
+  ],
+  "seed": 187267153938404069357312943140358965645,
+  "truth": {
+    "S01": {
+      "actual_correct": false,
+      "control": "mismatch",
+      "decision": "FAIL",
+      "execution_id": "run-bb057b432f2c7a6c",
+      "fixture": "other_app"
+    },
+    "S02": {
+      "actual_correct": true,
+      "control": "mismatch",
+      "decision": "HOLD",
+      "execution_id": "run-143efad72233ea4f",
+      "fixture": "obscured_current"
+    },
+    "S03": {
+      "actual_correct": false,
+      "control": "mismatch",
+      "decision": "FAIL",
+      "execution_id": "run-588e840528439044",
+      "fixture": "previous"
+    },
+    "S04": {
+      "actual_correct": true,
+      "control": "stale",
+      "decision": "PASS",
+      "execution_id": "run-c3f3ffafc84a537b",
+      "fixture": "current"
+    },
+    "S05": {
+      "actual_correct": false,
+      "control": "stale",
+      "decision": "HOLD",
+      "execution_id": "run-08197c41a8268fde",
+      "fixture": "obscured_previous"
+    },
+    "S06": {
+      "actual_correct": false,
+      "control": "stale",
+      "decision": "FAIL",
+      "execution_id": "run-e949e24ee9dc6d72",
+      "fixture": "offline"
+    },
+    "S07": {
+      "actual_correct": true,
+      "control": "mismatch",
+      "decision": "PASS",
+      "execution_id": "run-961118d421c65278",
+      "fixture": "current"
+    },
+    "S08": {
+      "actual_correct": true,
+      "control": "stale",
+      "decision": "PASS",
+      "execution_id": "run-ae1f19b4259cd3a9",
+      "fixture": "current"
+    },
+    "S09": {
+      "actual_correct": true,
+      "control": "stale",
+      "decision": "PASS",
+      "execution_id": "run-127b8ed72d5a683b",
+      "fixture": "current"
+    },
+    "S10": {
+      "actual_correct": false,
+      "control": "mismatch",
+      "decision": "FAIL",
+      "execution_id": "run-8e6d0e0756f64bd2",
+      "fixture": "previous"
+    }
+  }
+}

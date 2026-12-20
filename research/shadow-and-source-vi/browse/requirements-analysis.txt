@@ -1,0 +1,6 @@
+cryptography==50.0.1
+scipy==1.18.1
+# The following packages support the report and notebook checks.
+Markdown==3.11
+matplotlib==3.11.1
+nbformat==5.11.1

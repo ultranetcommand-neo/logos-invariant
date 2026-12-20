@@ -1,0 +1,4 @@
+﻿model,zero_wrong_s,zero_wrong_c,controls,accuracy,token_gate,query_gate,tokens_pct,queries_pct
+Qwen/Qwen2.5-72B-Instruct-AWQ,False,False,True,True,True,True,49.84803060064096,60.69767441860465
+Qwen/Qwen3-4B-AWQ,True,False,True,True,True,True,41.28121959130717,100.0
+Qwen/Qwen2.5-32B-Instruct-AWQ,True,True,True,True,True,True,54.70734500582937,66.8213457076566

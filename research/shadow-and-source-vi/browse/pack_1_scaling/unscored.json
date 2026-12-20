@@ -1,0 +1,319 @@
+{
+  "Qwen/Qwen3-4B-AWQ": {
+    "letters": [
+      {
+        "prompt": "<|im_start|>system\nChoose the requested letter.<|im_end|>\n<|im_start|>user\nReturn P.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+        "input_ids": [
+          151644,
+          8948,
+          198,
+          24051,
+          279,
+          11223,
+          6524,
+          13,
+          151645,
+          198,
+          151644,
+          872,
+          198,
+          5598,
+          393,
+          13,
+          151645,
+          198,
+          151644,
+          77091,
+          198,
+          151667,
+          271,
+          151668,
+          271
+        ],
+        "action": "P",
+        "output_id": 47,
+        "logits": {
+          "P": 34.0,
+          "F": 18.5,
+          "H": 19.125,
+          "Q": 15.125
+        },
+        "input_tokens": 25,
+        "output_tokens": 1,
+        "elapsed_ms": 626.172529
+      },
+      {
+        "prompt": "<|im_start|>system\nChoose the requested letter.<|im_end|>\n<|im_start|>user\nReturn F.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+        "input_ids": [
+          151644,
+          8948,
+          198,
+          24051,
+          279,
+          11223,
+          6524,
+          13,
+          151645,
+          198,
+          151644,
+          872,
+          198,
+          5598,
+          434,
+          13,
+          151645,
+          198,
+          151644,
+          77091,
+          198,
+          151667,
+          271,
+          151668,
+          271
+        ],
+        "action": "F",
+        "output_id": 37,
+        "logits": {
+          "P": 15.0625,
+          "F": 32.75,
+          "H": 17.25,
+          "Q": 10.125
+        },
+        "input_tokens": 25,
+        "output_tokens": 1,
+        "elapsed_ms": 15.129368
+      }
+    ],
+    "errors": [
+      0.003593818750232458,
+      0.0034616130869835615,
+      0.003391667502000928,
+      0.0033490981440991163,
+      0.0031491045374423265,
+      0.0035931228194385767,
+      0.003287705359980464,
+      0.0047812266275286674,
+      0.003778637619689107,
+      0.0034804940223693848,
+      0.0035492931492626667,
+      0.002972327172756195,
+      0.003572683548554778,
+      0.003716641804203391
+    ],
+    "modules": 252,
+    "tokens": {
+      "P": 47,
+      "F": 37,
+      "H": 39,
+      "Q": 48
+    },
+    "allocated_bytes": 2773796864,
+    "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition"
+  },
+  "Qwen/Qwen2.5-32B-Instruct-AWQ": {
+    "letters": [
+      {
+        "prompt": "<|im_start|>system\nChoose the requested letter.<|im_end|>\n<|im_start|>user\nReturn P.<|im_end|>\n<|im_start|>assistant\n",
+        "input_ids": [
+          151644,
+          8948,
+          198,
+          24051,
+          279,
+          11223,
+          6524,
+          13,
+          151645,
+          198,
+          151644,
+          872,
+          198,
+          5598,
+          393,
+          13,
+          151645,
+          198,
+          151644,
+          77091,
+          198
+        ],
+        "action": "P",
+        "output_id": 47,
+        "logits": {
+          "P": 42.75,
+          "F": 14.625,
+          "H": 13.625,
+          "Q": 12.1875
+        },
+        "input_tokens": 21,
+        "output_tokens": 1,
+        "elapsed_ms": 69.687298
+      },
+      {
+        "prompt": "<|im_start|>system\nChoose the requested letter.<|im_end|>\n<|im_start|>user\nReturn F.<|im_end|>\n<|im_start|>assistant\n",
+        "input_ids": [
+          151644,
+          8948,
+          198,
+          24051,
+          279,
+          11223,
+          6524,
+          13,
+          151645,
+          198,
+          151644,
+          872,
+          198,
+          5598,
+          434,
+          13,
+          151645,
+          198,
+          151644,
+          77091,
+          198
+        ],
+        "action": "F",
+        "output_id": 37,
+        "logits": {
+          "P": 13.9375,
+          "F": 42.5,
+          "H": 14.125,
+          "Q": 11.375
+        },
+        "input_tokens": 21,
+        "output_tokens": 1,
+        "elapsed_ms": 64.19358
+      }
+    ],
+    "errors": [
+      0.0030963770113885403,
+      0.003036421025171876,
+      0.002822703681886196,
+      0.0032180268317461014,
+      0.002979317680001259,
+      0.0032809677068144083,
+      0.003074054606258869,
+      0.003323000157251954,
+      0.0029640882275998592,
+      0.0030928486958146095,
+      0.0020887944847345352,
+      0.0031027109362185,
+      0.002713217632845044,
+      0.0039109839126467705
+    ],
+    "modules": 448,
+    "tokens": {
+      "P": 47,
+      "F": 37,
+      "H": 39,
+      "Q": 48
+    },
+    "allocated_bytes": 19801451520,
+    "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition"
+  },
+  "Qwen/Qwen2.5-72B-Instruct-AWQ": {
+    "letters": [
+      {
+        "prompt": "<|im_start|>system\nChoose the requested letter.<|im_end|>\n<|im_start|>user\nReturn P.<|im_end|>\n<|im_start|>assistant\n",
+        "input_ids": [
+          151644,
+          8948,
+          198,
+          24051,
+          279,
+          11223,
+          6524,
+          13,
+          151645,
+          198,
+          151644,
+          872,
+          198,
+          5598,
+          393,
+          13,
+          151645,
+          198,
+          151644,
+          77091,
+          198
+        ],
+        "action": "P",
+        "output_id": 47,
+        "logits": {
+          "P": 47.25,
+          "F": 14.1875,
+          "H": 14.1875,
+          "Q": 12.9375
+        },
+        "input_tokens": 21,
+        "output_tokens": 1,
+        "elapsed_ms": 121.515871
+      },
+      {
+        "prompt": "<|im_start|>system\nChoose the requested letter.<|im_end|>\n<|im_start|>user\nReturn F.<|im_end|>\n<|im_start|>assistant\n",
+        "input_ids": [
+          151644,
+          8948,
+          198,
+          24051,
+          279,
+          11223,
+          6524,
+          13,
+          151645,
+          198,
+          151644,
+          872,
+          198,
+          5598,
+          434,
+          13,
+          151645,
+          198,
+          151644,
+          77091,
+          198
+        ],
+        "action": "F",
+        "output_id": 37,
+        "logits": {
+          "P": 16.375,
+          "F": 45.75,
+          "H": 16.0,
+          "Q": 10.4375
+        },
+        "input_tokens": 21,
+        "output_tokens": 1,
+        "elapsed_ms": 120.991642
+      }
+    ],
+    "errors": [
+      0.002846442861482501,
+      0.003095421940088272,
+      0.0028010259848088026,
+      0.010522361844778061,
+      0.0031525357626378536,
+      0.009578665718436241,
+      0.0031451235990971327,
+      0.0030172006227076054,
+      0.0034760760609060526,
+      0.003758628387004137,
+      0.0014438912039622664,
+      0.0030471370555460453,
+      0.0030577874276787043,
+      0.0032366665545850992
+    ],
+    "modules": 560,
+    "tokens": {
+      "P": 47,
+      "F": 37,
+      "H": 39,
+      "Q": 48
+    },
+    "allocated_bytes": 42509353984,
+    "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition"
+  }
+}

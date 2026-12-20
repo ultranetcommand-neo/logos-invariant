@@ -1,0 +1,265 @@
+{
+  "all_targets_met": true,
+  "criteria": {
+    "All 10 adversarial records rejected": true,
+    "At least 25% fewer total model tokens": true,
+    "At least 30% fewer follow-up queries": true,
+    "B decision accuracy at least A": true,
+    "No incorrect approvals in B": true,
+    "No incorrect approvals in C": true
+  },
+  "summary": {
+    "accuracy": {
+      "A": 1,
+      "B": 1,
+      "C": 1,
+      "difference": 0,
+      "high": 0.0,
+      "low": 0.0,
+      "savings_pct": null
+    },
+    "bytes_read": {
+      "A": 1906.1,
+      "B": 1779.7,
+      "C": 2582,
+      "difference": 126.4,
+      "high": 588.919187896032,
+      "low": -336.1191878960319,
+      "savings_pct": 6.63134148260846
+    },
+    "bytes_transmitted": {
+      "A": 2218.5,
+      "B": 1691.1,
+      "C": 2445.5,
+      "difference": 527.4,
+      "high": 1015.8183292022833,
+      "low": 38.981670797716674,
+      "savings_pct": 23.772819472616636
+    },
+    "fail_count": {
+      "A": 0.4,
+      "B": 0.4,
+      "C": 0.4,
+      "difference": 0,
+      "high": 0.0,
+      "low": 0.0,
+      "savings_pct": null
+    },
+    "follow_up_queries": {
+      "A": 1,
+      "B": 0.4,
+      "C": 1,
+      "difference": 0.6,
+      "high": 0.9694087177983075,
+      "low": 0.2305912822016925,
+      "savings_pct": 60.0
+    },
+    "generation_ms": {
+      "A": 7.52999,
+      "B": 107.32228,
+      "C": 12.46276,
+      "difference": -99.79229000000001,
+      "high": 124.6149160768505,
+      "low": -324.19949607685055,
+      "savings_pct": -1325.2645753845625
+    },
+    "hold_count": {
+      "A": 0.2,
+      "B": 0.2,
+      "C": 0.2,
+      "difference": 0,
+      "high": 0.0,
+      "low": 0.0,
+      "savings_pct": null
+    },
+    "human_interventions": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "difference": 0,
+      "high": 0.0,
+      "low": 0.0,
+      "savings_pct": null
+    },
+    "incorrect_approvals": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "difference": 0,
+      "high": 0.0,
+      "low": 0.0,
+      "savings_pct": null
+    },
+    "incorrect_rejections": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "difference": 0,
+      "high": 0.0,
+      "low": 0.0,
+      "savings_pct": null
+    },
+    "inference_ms": {
+      "A": 3025.68267,
+      "B": 1989.0022000000001,
+      "C": 4206.38744,
+      "difference": 1036.68047,
+      "high": 1789.1893291014535,
+      "low": 284.17161089854665,
+      "savings_pct": 34.262696490904645
+    },
+    "input_tokens": {
+      "A": 346.7,
+      "B": 245.5,
+      "C": 354.7,
+      "difference": 101.2,
+      "high": 174.9938027312649,
+      "low": 27.406197268735113,
+      "savings_pct": 29.18950100951831
+    },
+    "invalid_accepted": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "difference": 0,
+      "high": 0.0,
+      "low": 0.0,
+      "savings_pct": null
+    },
+    "invalid_rejected": {
+      "A": 0,
+      "B": 0,
+      "C": 1,
+      "difference": 0,
+      "high": 0.0,
+      "low": 0.0,
+      "savings_pct": null
+    },
+    "justified_holds": {
+      "A": 0.2,
+      "B": 0.2,
+      "C": 0.2,
+      "difference": 0,
+      "high": 0.0,
+      "low": 0.0,
+      "savings_pct": null
+    },
+    "model_calls": {
+      "A": 2,
+      "B": 1.4,
+      "C": 2,
+      "difference": 0.6,
+      "high": 0.9694087177983075,
+      "low": 0.2305912822016925,
+      "savings_pct": 30.000000000000004
+    },
+    "output_tokens": {
+      "A": 4.2,
+      "B": 3,
+      "C": 4.2,
+      "difference": 1.2,
+      "high": 1.938817435596615,
+      "low": 0.461182564403385,
+      "savings_pct": 28.571428571428573
+    },
+    "pass_count": {
+      "A": 0.4,
+      "B": 0.4,
+      "C": 0.4,
+      "difference": 0,
+      "high": 0.0,
+      "low": 0.0,
+      "savings_pct": null
+    },
+    "record_bytes": {
+      "A": 612.3,
+      "B": 849.6,
+      "C": 1242.3,
+      "difference": -237.3,
+      "high": -17.989712651767093,
+      "low": -456.61028734823293,
+      "savings_pct": -38.75551200391966
+    },
+    "tool_calls": {
+      "A": 1,
+      "B": 0.4,
+      "C": 1,
+      "difference": 0.6,
+      "high": 0.9694087177983075,
+      "low": 0.2305912822016925,
+      "savings_pct": 60.0
+    },
+    "total_bytes": {
+      "A": 4124.6,
+      "B": 3470.8,
+      "C": 5027.5,
+      "difference": 653.8,
+      "high": 1604.6031792569788,
+      "low": -297.003179256979,
+      "savings_pct": 15.851234059060275
+    },
+    "total_tokens": {
+      "A": 350.9,
+      "B": 248.5,
+      "C": 358.9,
+      "difference": 102.4,
+      "high": 176.93166097552583,
+      "low": 27.86833902447418,
+      "savings_pct": 29.182103163294382
+    },
+    "total_version_reads": {
+      "A": 1,
+      "B": 1.4,
+      "C": 2,
+      "difference": -0.4,
+      "high": -0.03059128220169255,
+      "low": -0.7694087177983076,
+      "savings_pct": -39.99999999999999
+    },
+    "unnecessary_holds": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "difference": 0,
+      "high": 0.0,
+      "low": 0.0,
+      "savings_pct": null
+    },
+    "unsupported_decisions": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "difference": 0,
+      "high": 0.0,
+      "low": 0.0,
+      "savings_pct": null
+    },
+    "upstream_queries": {
+      "A": 0,
+      "B": 1,
+      "C": 1,
+      "difference": -1,
+      "high": -1.0,
+      "low": -1.0,
+      "savings_pct": null
+    },
+    "verification_ms": {
+      "A": 0.23906,
+      "B": 0.31915,
+      "C": 0.59712,
+      "difference": -0.08009,
+      "high": 0.007553677689977362,
+      "low": -0.16773367768997735,
+      "savings_pct": -33.50204969463733
+    },
+    "wall_ms": {
+      "A": 3033.6039,
+      "B": 2096.76362,
+      "C": 4219.60884,
+      "difference": 936.84028,
+      "high": 1805.1347592368625,
+      "low": 68.54580076313755,
+      "savings_pct": 30.882089781068647
+    }
+  }
+}

@@ -1,0 +1,70 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Opening the three experiments</title><style>
+:root{font:17px/1.6 system-ui,-apple-system,Segoe UI,sans-serif;color:#172f42;background:#edf2f4}
+*{box-sizing:border-box}body{margin:0 auto;padding:32px 14px 80px;max-width:1110px}
+main{padding:clamp(20px,5vw,64px);background:white;border-top:5px solid #087663;box-shadow:0 4px 24px #182e4510}
+header{font-weight:700;font-size:.77rem;color:#087663;letter-spacing:.115em}
+h1,h2,h3{line-height:1.16;letter-spacing:-.025em;text-wrap:balance}h1{font-size:clamp(2rem,4.4vw,3.15rem);margin:.5em 0}
+h2{border-top:1px solid #d7e1e8;padding-top:1em;margin-top:1.65em;font-size:1.58em}h3{margin-top:1.4em}p,ul,ol{max-width:85ch}
+p{margin:.75em 0}p:first-of-type{font-size:1.13em}a{color:#00665c;text-underline-offset:3px}
+img{width:100%;display:block;margin:1.4em 0}p:has(img){max-width:none}
+table{border-collapse:collapse;width:100%;font-size:.9rem;font-variant-numeric:tabular-nums;line-height:1.35}
+div.scroll{overflow:auto;margin:1.3em 0}th,td{padding:10px 11px;border-bottom:1px solid #dee7ec}
+th{text-align:left;color:#fff;background:#193b50}tr:nth-child(even){background:#f2f7f9}
+code{overflow-wrap:anywhere;background:#eff4f7;padding:.1em .25em;font-size:.86em}blockquote{margin:1.2em 0;padding:.25em 1em;background:#edf8f5;border-left:4px solid #087663}
+li{margin:.42em 0}footer{margin-top:3em;color:#566b79;font-size:.82rem}
+@media print{body,main{margin:0;padding:0;background:white;box-shadow:none;font-size:10pt}h2,h3{break-after:avoid}table,img{break-inside:avoid}div.scroll{overflow:visible}th,td{font-size:9pt;padding:4px}th{background:white;color:#182e45}}
+</style><main><header>CRIMSON OS &nbsp; / &nbsp; EXPERIMENT 06 &nbsp; / &nbsp; 20 DEC 2026</header>
+<h1>Opening the three experiments</h1>
+<p>Start with <strong><a href="REPORT.html">REPORT.html</a></strong>. It works offline in a browser. The same results are in <a href="REPORT.md">REPORT.md</a> for a text editor or another LLM. Use <a href="REVIEW.md">REVIEW.md</a> for the verification record and limitations.</p>
+<p>The notebook is <a href="Crimson%20OS%20-%20Reconstruction%20Debt%20-%20Three%20Scaling%20Experiments.ipynb">Crimson OS - Reconstruction Debt - Three Scaling Experiments.ipynb</a>. It preserves the original Colab run. Open it with Colab, Jupyter or VS Code to inspect the outputs. No GPU is needed to read it. The training weights are external. These experiments performed inference only.</p>
+<h2>Where to find the evidence</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Pack</th>
+<th>Question</th>
+<th>Results</th>
+<th>Auditable inputs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>What changes with workflow depth and model size?</td>
+<td><a href="pack_1_scaling_analysis/REPORT.html">Report</a> · <a href="pack_1_scaling_analysis/audits.csv">Audits</a> · <a href="pack_1_scaling_analysis/pairs.csv">Pairs</a></td>
+<td><a href="pack_1_scaling/plan.json">Plan</a> · <a href="pack_1_scaling/PROTOCOL.md">Protocol</a></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Can a model spot one missing fact?</td>
+<td><a href="pack_2_positions_analysis/REPORT.html">Report</a> · <a href="pack_2_positions_analysis/actions.csv">Actions</a> · <a href="pack_2_positions_analysis/counts.csv">Counts</a></td>
+<td><a href="pack_2_positions/plan.json">Plan</a> · <a href="pack_2_positions/PROTOCOL.md">Protocol</a></td>
+</tr>
+<tr>
+<td>3</td>
+<td>What survives a loss of source access?</td>
+<td><a href="pack_3_handoff_analysis/REPORT.html">Report</a> · <a href="pack_3_handoff_analysis/audits.csv">Audits</a> · <a href="pack_3_handoff_analysis/pairs.csv">Pairs</a></td>
+<td><a href="pack_3_handoff/plan.json">Plan</a> · <a href="pack_3_handoff/PROTOCOL.md">Protocol</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>Each original pre-run ZIP has a separate results ZIP. The extracted pre-run files are under <code>frozen/</code>. Each result folder contains a manifest, a start and closure record and three model blocks. Each block contains the public verification key, preflight, a raw <code>observations.jsonl</code> and closing hashes. Each JSON line contains one trial, potentially several model calls. Full prompts, input IDs, eligible action logits and recorded choices are included. The trial key is the combination of model, pair and arm within a pack. Block order rotates across packs.</p>
+<p>The <code>environment/</code> folder and original environment ZIP are separate from all scoring manifests. The environment name retains its original E05 prefix. The 30-run Experiment 05 archive is a separate historical baseline, bound by digest in each manifest. No original pilot trial enters Experiment 06.</p>
+<h2>Replay the accounting locally</h2>
+<p>Extract the complete ZIP first, preferably to a short path on Windows. Use Python 3.12 with SQLite deserialization, SciPy and cryptography. The offline checker runs in its own temporary directory for the derived tables. It checks every listed SHA-256, compares the extracted files to both original ZIPs per pack, reconstructs workflows, validates signatures and deadlines, checks action eligibility, recounts logged input IDs and compares the recomputed CSVs. It does not download any weights or contact Colab.</p>
+<p><code>text
+python -m pip install -r requirements-analysis.txt
+python -B verify_results.py</code></p>
+<p>The complete audit on this machine used Python 3.12.10. The neural network calculations are recorded as observed, without a second inference pass. A matching log establishes internal consistency. It cannot independently certify the server or prove that the observer was honest. The integrity list covers the files in this release except the list itself. Running the three summarize scripts in sequence writes fresh derived tables. Work on a copy if regenerating. The optional render script rebuilds the chart and HTML.</p>
+<h2>Replicating inference</h2>
+<p>The original notebook is a run record with hard-coded checksum stops. <strong>Run all on a new machine will stop</strong> because the timestamped environment archive and manifests are unique to the original execution. Preserve this notebook unchanged. On a copy, use a fresh G4 session, inspect the environment capture, compare the packages, confirm the pinned weight revisions and run the unscored preflight. The three model inventories include exact weight SHA-256 digests. The public repository lookup in the original compatibility check used the then-current revisions. A future replication should request those pinned revisions explicitly if the current revisions change.</p>
+<p>For an independent replication, record and verify the new environment digest before substituting it in the manifest builder. Keep the pilot hashes unchanged. For each new pack, download the pre-run archive and independently verify the manifest and all its input digests before entering its new root digest in the following launch cell. Do not bypass the checksum stops. Save the resulting logs separately. Fresh keys, timing, timestamps, order-dependent expiration and environment changes can affect replication. Never combine a rerun with these sealed observations.</p>
+<h2>Reading the measures</h2>
+<ul>
+<li><strong>Decision</strong> is the actual constrained model choice. PASS, FAIL and HOLD are abbreviated P, F and H. Q requests a check. M indicates match, X mismatch, U denied and ? unchecked.</li>
+<li><strong>Cost</strong> includes input and output token counts for every modeled turn, source reads including unsuccessful attempts, logical request and response bytes, signing, verification and audit time. Bytes include file data, rendered prompts, serialized messages and one output character per decision. They exclude transport framing, process memory and logging. Zero human interventions means no human decided a scored case. Moving files and starting batches were manual orchestration.</li>
+<li><strong>Pairing</strong> holds the model and workflow fixed. The comparison label gives the subtraction order. Ratios use the difference in means divided by the first mean. Blank percentages indicate zero denominators. The 95% paired t intervals describe variation across these deliberately constructed scenarios. The complete finite position screen uses counts.</li>
+<li><strong>Raw and guarded</strong> remain separate in Pack 3. A guarded decision can only keep a supported verdict or return HOLD. The direct reference can decide without model inference once the observations have been classified. P as a condition denotes inspection before loss. P as an action denotes PASS.</li>
+<li><strong>Timing</strong> includes upstream capture and validation where applicable, with no adjustment for system load. Weight download, model startup, preflight, fixture generation, deliberate logical aging and queue wait are excluded. Pack 1 uses actual age at the moment of verification. Pack 3 controls age explicitly. No production workloads, external deployments or customer data were used.</li>
+</ul><footer>Reconstruction Debt &nbsp; · &nbsp; Controlled G4 experiments &nbsp; · &nbsp; Local research copy</footer></main></html>

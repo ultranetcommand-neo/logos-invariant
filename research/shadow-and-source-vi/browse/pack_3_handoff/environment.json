@@ -1,0 +1,10 @@
+{
+  "captured_utc": "20261220T064530261151Z",
+  "phase": "unscored preflight",
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "gpu": "name, memory.total [MiB], memory.free [MiB], driver_version, compute_cap\nNVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 97251 MiB, 580.82.07, 12.0",
+  "package_count": 715,
+  "packages_sha256": "5fe9d07443c8461f132ee430d7cf7919f3acae143a4f7f89d5b1852eee9b9aa6",
+  "gpu_sha256": "90c4036d0c70dc8cea199076d0f64f869110a48dc3c18811698ec1a5c1c7810b"
+}

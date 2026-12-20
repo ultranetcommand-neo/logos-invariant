@@ -15,7 +15,11 @@ Matthew Scott Gibson · Crimson University
 
 Study V reserved DOI: [10.5281/zenodo.25440242](https://doi.org/10.5281/zenodo.25440242) (publication pending).
 
-**[Experiment 05 — Reconstruction Debt deployment pilot](research/experiment-05-reconstruction-debt/README.md)** · Reported 29.2% fewer model tokens, 60% fewer follow-up checks, 40% more endpoint reads; 30/30 reference decisions. Raw replay and independent review pending.
+**[Study VI · Evidence and verification in Crimson OS](research/shadow-and-source-vi/README.md)** · [Complete Experiment 06 archive](research/shadow-and-source-vi/experiment_06.zip) · [Results](research/shadow-and-source-vi/browse/REPORT.md) · [Implications for AI reviewers](research/shadow-and-source-vi/IMPLICATIONS.md)
+
+Across 3,840 synthetic trials and 5,677 model calls, early observation saved turns. The same truthful totals pushed 4B and 72B toward opposite decisions on 17 matched lists. After simulated source loss, fresh records preserved 66 additional supported decisions per 100 workflows under the direct rule. [Replay instructions and limits](research/shadow-and-source-vi/README.md#reproduce-from-a-clone).
+
+**[Experiment 05 · Deployment pilot](research/experiment-05-reconstruction-debt/README.md)** · [Original archive](research/experiment-05-reconstruction-debt/experiment_05.zip) · 30 matched-reference decisions in 30 audits, 29.2% fewer model tokens, 60% fewer follow-up checks and 40% more endpoint reads. This separate pilot used ten scenarios.
 
 A conclusion is determined by an observation exactly when every compatible source agrees on the conclusion. Study V brings together geometry, translation, music, statistical links and verification. It replays the ambiguity certificates, distinguishes target recovery from full reconstruction, and computes exact global, local and static query costs. It also specifies four verifier states and separates the mathematical costs from untested energy and cognitive-workload hypotheses.
 

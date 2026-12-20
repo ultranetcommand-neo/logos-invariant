@@ -5,3 +5,7 @@
 *.jpg binary
 *.mp4 binary
 *.pdf binary
+
+# Preserve frozen evidence bytes, including original CSV line endings.
+research/experiment-05-reconstruction-debt/experiment_05/** -text
+research/shadow-and-source-vi/browse/** -text

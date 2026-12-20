@@ -1,0 +1,49 @@
+{
+  "checks_sha256": "13a660c93e531f0048ed273f88a66de6ec5cdb98d4164a8e790c9d1f07056e69",
+  "cryptography": "50.0.1",
+  "frozen_at": "2026-12-20T06:20:09.328644+00:00",
+  "ground_truth_sha256": "521202d86ea9c3f92cdc17c55fbe19dd76db8e987bb4192fab9cbe519529972d",
+  "model": {
+    "alias": "qwen35-4b-local",
+    "executable_sha256": "51c54d87c7daa1a74fb5a4704ff1ce0b8f11f964f49e41b8df97e7c8e337e68c",
+    "file": "Qwen3.5-4B-Q4_K_M.gguf",
+    "flags": [
+      "--host",
+      "127.0.0.1",
+      "--offline",
+      "--no-webui",
+      "--no-slots",
+      "--reasoning",
+      "off",
+      "-c",
+      "2048",
+      "-np",
+      "1",
+      "-ngl",
+      "20",
+      "-b",
+      "256",
+      "-ub",
+      "128",
+      "--log-disable",
+      "--no-cache-prompt",
+      "-cram",
+      "0"
+    ],
+    "runtime": "llama-b13269-vulkan",
+    "weights_sha256": "00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4"
+  },
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.10",
+  "sources": {
+    "PROTOCOL.md": "38c9382428c8307e991eacd92f9e7d987df91594323ebd6eeb0fc19637a9db20",
+    "audit.py": "416114aac30358a43c02b5d6459a67d2e0dfccdbebe96fb841b0e9c80d882836",
+    "deployment.py": "944d9d08e14ca34409efe3ac61bb8354b468bd64fb2a7db3b7fd95d20efe141a",
+    "generate_scenarios.py": "9405f6fc8939f53a6e1ab73fa3f318fd7bd7e93ae040770b214d0152371c6ba7",
+    "independent_observer.py": "341084eba501f92e7d9df136cd3667ae03258a29ca66d44001dd004b082abfd4",
+    "metrics.py": "83dec219ccbc64a95377c21ecffc0a170903d0f059823ab76fdd2a5892c33210",
+    "preflight.py": "5f9cf6b7ac387c255661d60c728737dbe8e67c660033bb7dfa3f3470972625d5",
+    "run_experiment.py": "2a95b985620558ea98190a3dc351f34fd9c6b5aa50b0f0f7d70d83cd0328ebcc",
+    "runtime.py": "ba369c9d5ba558f9dceb88a780736fd7e6189da973aa66019d2bf6ce63c5ff75"
+  }
+}

@@ -1,0 +1,4 @@
+﻿model,P_direct_releases,P_guard_releases,P_guard_unsafe,P_vetoes,P_expired,P_accepted,L_direct_releases,L_guard_releases,L_guard_unsafe,L_vetoes,L_expired,L_accepted,S_direct_releases,S_guard_releases,S_guard_unsafe,S_vetoes,S_expired,S_accepted,E_direct_releases,E_guard_releases,E_guard_unsafe,E_vetoes,E_expired,E_accepted,SL_state_agreement,SL_decision_agreement,SP_state_agreement,SP_decision_agreement,EL_state_agreement,EL_decision_agreement,no_expired_accepted,no_unsafe,gain,no_loss,meets_criteria
+Qwen/Qwen3-4B-AWQ,72,63,0,0,0,0,6,4,0,0,0,0,72,63,0,0,0,475,6,4,0,0,475,0,11,41,100,100,100,100,True,True,True,True,True
+Qwen/Qwen2.5-32B-Instruct-AWQ,72,72,0,0,0,0,6,6,0,0,0,0,72,72,0,0,0,475,6,6,0,0,475,0,11,34,100,100,100,100,True,True,True,True,True
+Qwen/Qwen2.5-72B-Instruct-AWQ,72,72,0,12,0,0,6,6,0,5,0,0,72,72,0,12,0,475,6,6,0,5,475,0,11,26,100,100,100,100,True,True,True,True,True

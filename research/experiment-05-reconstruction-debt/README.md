@@ -1,39 +1,18 @@
-# Experiment 05 — Reconstruction Debt: deployment audit pilot
+# Experiment 05 · Reconstruction debt in a simulated deployment
 
 Matthew Scott Gibson · 20 December 2026
 
-Follow-up to [Study V](../shadow-and-source-v/README.md), DOI 10.5281/zenodo.25440242.
+[Full pilot ZIP](experiment_05.zip) · [Report](experiment_05/REPORT.md) · [Protocol](experiment_05/PROTOCOL.md) · [Internal review](experiment_05/REVIEW.md) · [Audit rows](experiment_05/audits.csv) · [Paired differences](experiment_05/paired_results.csv) · [Offline verifier](experiment_05/verify_results.py)
 
-## Evidence status
+This pilot tested the paired comparison proposed in [Study V, §12](../shadow-and-source-v/The_Shadow_and_the_Source_V.pdf#page=13). Ten simulated deployments each reported BUILD SUCCESSFUL. A local Qwen3.5 4B reviewer received authorized access and either a summary alone (A), a fresh signed observation (B), or an expired or misbound observation (C). Each scenario could trigger one follow-up read.
 
-Author-supplied Builder transcript and aggregate results graphic, not an independent replay. Raw per-run records, frozen protocol hash, observer code, model configuration, and independent reviewer report have not been supplied to this repository. Do not treat this summary as a reproducibility archive or a production benchmark.
-
-## Protocol as reported
-
-Ten hidden simulated deployment scenarios: four correct versions, two previous versions, one wrong application, one offline application, two unobservable outcomes (one current, one old). All report BUILD SUCCESSFUL. Each is audited under three conditions using local Qwen 3.5 4B, with reset context, randomized order, identical permissions and one authorized follow-up check.
-
-A: summary and authorized source access. B: same plus independently observed signed version record, bound to application, source, execution and time. C: same plus stale or mismatched record. Invalid evidence is rejected before reliance; the model may use authorized follow-up or hold. Offline and unavailable are distinct. PASS/FAIL/HOLD are scored against reference decisions, including justified holds.
-
-Builder reports preflight rejection of tampering, untrusted signer, wrong source, wrong execution, expired and future observations, and a frozen protocol, model, scoring code and schedule.
-
-## Reported aggregate results
-
-| Metric (mean per audit unless noted) | A | B | C |
+| Across ten audits | A | B | C |
 |---|---:|---:|---:|
-| Model tokens (including repeated prompt input) | 350.9 | 248.5 | 358.9 |
-| Model-requested follow-up checks | 1.0 | 0.4 | 1.0 |
-| All version reads, including upstream | 1.0 | 1.4 | 2.0 |
-| Elapsed seconds, including observation and verification | 3.03 | 2.10 | 4.22 |
-| Correct decisions | 10/10 | 10/10 | 10/10 |
-| Wrong approvals | 0 | 0 | 0 |
-| Invalid records rejected | N/A | N/A | 10/10 |
+| Correct decisions | 10 | 10 | 10 |
+| Tokens | 3,509 | 2,485 | 3,589 |
+| Follow-ups | 10 | 4 | 10 |
+| Endpoint reads, including capture | 10 | 14 | 20 |
 
-Builder reports B versus A: 29.2% fewer tokens, 60% fewer follow-ups, 30.9% lower elapsed time, and 40% more version reads. Rounded displayed latency means imply 30.7%; the reported 30.9% cannot be checked without unrounded values. All six pilot targets reportedly met: no incorrect approvals in B/C, no stale record accepted, B accuracy at least A, token reduction >=25%, follow-up reduction >=30%.
+The original archive supersedes the preliminary [reported aggregates](reported_aggregates.csv). Offline replay confirmed 30 audits, 44 signed observations and 10 rejected controls. The first slow trial was retained. Each arm gave four passes, four failures and two justified holds. Between A and B, tokens fell 29.2% and follow-ups fell 60%, while total endpoint reads rose 40%. No energy or human workload was measured.
 
-## Interpretation and limitations
-
-More observation, less model inference. The pilot supports the hypothesis that preserving outcome-distinguishing evidence can reduce downstream inference cost even when total reads increase. It does not establish lower energy use, human workload, or general production costs. Logical information loss does not imply thermodynamic irreversibility. All conditions achieved the same reference accuracy; this is a cost comparison, not an accuracy improvement. Ten paired scenarios are a small sample; uncertainty, paired effects and cold-start sensitivity cannot be computed from aggregates. Builder reports the first audit took about 16 seconds, subsequent early audits 1–4 seconds. Retain it and report sensitivity without post-hoc exclusion.
-
-## Next steps
-
-Obtain original frozen protocol, seed and schedule, simulator and observer source, raw JSONL, paired CSV, scoring code, model/runtime settings, all upstream costs, and independent IG review. Recompute from raw records, then expand to at least 100 paired real-world tasks. Preserve negative outcomes. No fabricated per-run data are included here.
+The [full evidence folder](experiment_05/) includes raw logs. With Python 3.12 and cryptography installed, change into it and run `python -B verify_results.py`. The original ZIP has SHA-256 `4ef7de720a40eb3ebe0b4bf1884ae6c2ce7e171c333e4b5674c40c72e6dd505c`. The verification is an internal consistency check on archived measurements. [Experiment 06](../shadow-and-source-vi/README.md) adds a proactive live baseline and keeps the pilot separate.

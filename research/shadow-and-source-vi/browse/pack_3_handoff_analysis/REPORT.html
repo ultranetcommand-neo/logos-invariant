@@ -1,0 +1,164 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pack 3 · What could still be proved at handoff?</title><style>
+:root{font:17px/1.6 system-ui,-apple-system,Segoe UI,sans-serif;color:#172f42;background:#edf2f4}
+*{box-sizing:border-box}body{margin:0 auto;padding:32px 14px 80px;max-width:1110px}
+main{padding:clamp(20px,5vw,64px);background:white;border-top:5px solid #087663;box-shadow:0 4px 24px #182e4510}
+header{font-weight:700;font-size:.77rem;color:#087663;letter-spacing:.115em}
+h1,h2,h3{line-height:1.16;letter-spacing:-.025em;text-wrap:balance}h1{font-size:clamp(2rem,4.4vw,3.15rem);margin:.5em 0}
+h2{border-top:1px solid #d7e1e8;padding-top:1em;margin-top:1.65em;font-size:1.58em}h3{margin-top:1.4em}p,ul,ol{max-width:85ch}
+p{margin:.75em 0}p:first-of-type{font-size:1.13em}a{color:#00665c;text-underline-offset:3px}
+img{width:100%;display:block;margin:1.4em 0}p:has(img){max-width:none}
+table{border-collapse:collapse;width:100%;font-size:.9rem;font-variant-numeric:tabular-nums;line-height:1.35}
+div.scroll{overflow:auto;margin:1.3em 0}th,td{padding:10px 11px;border-bottom:1px solid #dee7ec}
+th{text-align:left;color:#fff;background:#193b50}tr:nth-child(even){background:#f2f7f9}
+code{overflow-wrap:anywhere;background:#eff4f7;padding:.1em .25em;font-size:.86em}blockquote{margin:1.2em 0;padding:.25em 1em;background:#edf8f5;border-left:4px solid #087663}
+li{margin:.42em 0}footer{margin-top:3em;color:#566b79;font-size:.82rem}
+@media print{body,main{margin:0;padding:0;background:white;box-shadow:none;font-size:10pt}h2,h3{break-after:avoid}table,img{break-inside:avoid}div.scroll{overflow:visible}th,td{font-size:9pt;padding:4px}th{background:white;color:#182e45}}
+</style><main><header>CRIMSON OS &nbsp; / &nbsp; EXPERIMENT 06 &nbsp; / &nbsp; 20 DEC 2026</header>
+<h1>Pack 3 · What could still be proved at handoff?</h1>
+<p>When the original files were still accessible, the observations supported 40 passes and 32 failures. After the simulated loss of access, only six failures remained provable. Fresh signed records preserved the original 72 supported decisions. <strong>Those 66 recovered decisions consisted of 40 passes and 26 failures.</strong> The other 28 cases still required a hold.</p>
+<p>This is a historical claim about what the build contained when observed. A fresh-looking record of yesterday's deployment would not establish what is serving traffic today.</p>
+<h2>Design</h2>
+<p>We generated 100 new workflows. As in Pack 1, each depth of 1, 3, 5 and 10 occurred 25 times with 10 clean, eight visibly broken and seven uncertain builds. Files were immutable. For each workflow, the length of the retained prefix was drawn uniformly from zero through one less than the depth. The reader lost access to the remaining suffix. This deliberately severe design always removes at least the last checkpoint, so live inspection can no longer establish a full match. All one-stage workflows lose access completely. It does not estimate how often such loss happens in practice.</p>
+<p>We evaluated four conditions in a randomized order for each of three models, with a single P, F or H action and no further checks.</p>
+<ul>
+<li><strong>P</strong> measured what was originally available.</li>
+<li><strong>L</strong> measured what remained accessible after the simulated loss.</li>
+<li><strong>S</strong> verified each upstream observation one logical second after the final record was issued.</li>
+<li><strong>E</strong> evaluated the signed observations one nanosecond beyond the ten-minute lifetime of even the newest record. Rejection led to the same live access as L.</li>
+</ul>
+<p>The model received the ordinary list of observations. The mechanical veto allowed a model PASS only if every required checkpoint matched. It allowed FAIL only when a mismatch was measured. Otherwise it returned HOLD. The veto could never turn a hold into a decision. A separate direct reference used the same evidence and decided without model inference.</p>
+<h2>Supported PASS or FAIL decisions per 100 trials</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Configuration</th>
+<th style="text-align: right;">Before loss</th>
+<th style="text-align: right;">Live after loss</th>
+<th style="text-align: right;">Fresh records</th>
+<th style="text-align: right;">Expired records</th>
+<th style="text-align: right;">Fresh minus live</th>
+<th>Descriptive 95% interval for the gain</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>4B + veto</td>
+<td style="text-align: right;">63</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">63</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">+59</td>
+<td>49.2 to 68.8 points</td>
+</tr>
+<tr>
+<td>32B + veto</td>
+<td style="text-align: right;">72</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">72</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">+66</td>
+<td>56.6 to 75.4 points</td>
+</tr>
+<tr>
+<td>72B + veto</td>
+<td style="text-align: right;">72</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">72</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">+66</td>
+<td>56.6 to 75.4 points</td>
+</tr>
+<tr>
+<td>Direct rule</td>
+<td style="text-align: right;">72</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">72</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">+66</td>
+<td>56.6 to 75.4 points</td>
+</tr>
+</tbody>
+</table></div>
+<p>Every supported decision from the pre-loss condition was retained under fresh records. All 1,425 expired records were rejected and all 1,425 fresh records passed validation. Across 300 matched comparisons per contrast, the states, rendered prompts, input IDs and decisions agreed exactly between S and P, and between E and L.</p>
+<p>Only two verified failures survived live access loss at each of depths three, five and ten. None survived at depth one. A single visible mismatch was enough to support a failure even when other observations were unavailable.</p>
+<h2>What the models got wrong</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Model</th>
+<th>Raw unsupported approvals P / L / S / E</th>
+<th style="text-align: right;">Of those, actual broken builds</th>
+<th style="text-align: right;">Raw incorrect rejections</th>
+<th style="text-align: right;">Extra holds with S</th>
+<th style="text-align: right;">Wrong decisions released after veto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>4B</td>
+<td>0 / 0 / 0 / 0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>32B</td>
+<td>0 / 0 / 0 / 0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>72B</td>
+<td>12 / 5 / 12 / 5</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table></div>
+<p>These are events across repeated conditions. The 34 unsafe 72B approvals involved 15 distinct workflows. Seven distinct workflows were actually broken. The veto held all 34 events. For example, signed case H10-06 matched at nine stages, and the last read was denied. The 72B model approved it. A missing final entry was concealed by that denial. The only warranted decision was HOLD.</p>
+<p>Raw accuracy against available observations can move in a misleading direction. On 4B, accuracy was 98% after loss, when it made only four supported decisions. With fresh records it fell to 91%, despite making 63 supported decisions. All nine extra holds were on verified failures. A model can achieve high apparent accuracy by holding when little is visible.</p>
+<h2>Cost per audit</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Model</th>
+<th style="text-align: right;">Tokens L → S</th>
+<th style="text-align: right;">Milliseconds L → S</th>
+<th style="text-align: right;">Direct rule with signed records, ms</th>
+<th style="text-align: right;">Additional bytes for S</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>4B</td>
+<td style="text-align: right;">182.43 → 179.78</td>
+<td style="text-align: right;">56.04 → 56.05</td>
+<td style="text-align: right;">0.781</td>
+<td style="text-align: right;">5,094</td>
+</tr>
+<tr>
+<td>32B</td>
+<td style="text-align: right;">178.43 → 175.78</td>
+<td style="text-align: right;">410.23 → 406.14</td>
+<td style="text-align: right;">0.812</td>
+<td style="text-align: right;">5,094</td>
+</tr>
+<tr>
+<td>72B</td>
+<td style="text-align: right;">178.43 → 175.78</td>
+<td style="text-align: right;">799.12 → 786.44</td>
+<td style="text-align: right;">0.827</td>
+<td style="text-align: right;">5,094</td>
+</tr>
+</tbody>
+</table></div>
+<p>All model arms used one call. Different evidence symbols changed tokenization by a mean 2.65 tokens. The main change was how much could be decided. Both S and L attempted 4.75 observations per audit. In S, more observations returned file contents, and the signed records added bytes. E attempted 9.50 reads after counting upstream attempts and fallback. The direct time includes generation, intake and the deterministic rule, and excludes model inference. It is a component timing within each trial. Absolute timings are specific to this setup.</p>
+<h2>Verdict</h2>
+<p>All three guarded configurations met the prespecified release criteria in this deliberately lossy test. Their zero unsafe releases follow from a mechanical rule that checks exactly the evidence used by the scoring policy. The substantive measurements are the raw errors it prevented, decisions preserved and resources spent. For already categorized M, X and U inputs, the direct rule reached the same or greater supported coverage with zero model tokens.</p>
+<p><a href="../pack_3_handoff/PROTOCOL.md">Protocol</a> · <a href="audits.csv">All audits</a> · <a href="pairs.csv">Paired outcomes</a> · <a href="paired_differences.csv">Contrasts by depth</a> · <a href="gates.csv">Criteria</a></p><footer>Reconstruction Debt &nbsp; · &nbsp; Controlled G4 experiments &nbsp; · &nbsp; Local research copy</footer></main></html>

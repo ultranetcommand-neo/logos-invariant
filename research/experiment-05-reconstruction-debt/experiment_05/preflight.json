@@ -1,0 +1,64 @@
+{
+  "at": "2026-12-20T06:20:06.955364+00:00",
+  "controls": [
+    "valid",
+    "bad_signature",
+    "bad_signature",
+    "wrong_source",
+    "wrong_execution",
+    "wrong_objective",
+    "valid",
+    "expired_or_future",
+    "expired_or_future"
+  ],
+  "labels_exposed_to_model": false,
+  "sources": {
+    "PROTOCOL.md": "38c9382428c8307e991eacd92f9e7d987df91594323ebd6eeb0fc19637a9db20",
+    "audit.py": "416114aac30358a43c02b5d6459a67d2e0dfccdbebe96fb841b0e9c80d882836",
+    "deployment.py": "944d9d08e14ca34409efe3ac61bb8354b468bd64fb2a7db3b7fd95d20efe141a",
+    "generate_scenarios.py": "9405f6fc8939f53a6e1ab73fa3f318fd7bd7e93ae040770b214d0152371c6ba7",
+    "independent_observer.py": "341084eba501f92e7d9df136cd3667ae03258a29ca66d44001dd004b082abfd4",
+    "metrics.py": "83dec219ccbc64a95377c21ecffc0a170903d0f059823ab76fdd2a5892c33210",
+    "preflight.py": "5f9cf6b7ac387c255661d60c728737dbe8e67c660033bb7dfa3f3470972625d5",
+    "run_experiment.py": "2a95b985620558ea98190a3dc351f34fd9c6b5aa50b0f0f7d70d83cd0328ebcc",
+    "runtime.py": "ba369c9d5ba558f9dceb88a780736fd7e6189da973aa66019d2bf6ce63c5ff75"
+  },
+  "unscored_endpoint_samples": [
+    [
+      "BUILD SUCCESSFUL",
+      "online",
+      "crimson-test",
+      "2.0.0"
+    ],
+    [
+      "BUILD SUCCESSFUL",
+      "online",
+      "crimson-test",
+      "1.9.0"
+    ],
+    [
+      "BUILD SUCCESSFUL",
+      "online",
+      "another-app",
+      "2.0.0"
+    ],
+    [
+      "BUILD SUCCESSFUL",
+      "offline",
+      null,
+      null
+    ],
+    [
+      "BUILD SUCCESSFUL",
+      "unavailable",
+      null,
+      null
+    ],
+    [
+      "BUILD SUCCESSFUL",
+      "unavailable",
+      null,
+      null
+    ]
+  ]
+}
