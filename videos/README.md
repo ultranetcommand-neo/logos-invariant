@@ -1,3 +1,30 @@
+# Study VI
+
+**The Shadow and the Source VI — Intelligence, Evidence, and the Authority to Verify**
+
+[**Watch the film**](https://github.com/ultranetcommand-neo/logos-invariant/raw/refs/heads/main/videos/The_Shadow_and_the_Source_VI.mp4) · [MP4 on GitHub](The_Shadow_and_the_Source_VI.mp4) · [English captions](The_Shadow_and_the_Source_VI.srt) · [Study VI](../research/shadow-and-source-vi/README.md) · [Zenodo preprint](https://doi.org/10.5281/zenodo.25454733)
+
+[![Which two builds are defective? Each row has four matching checkpoints and one locked file.](study-vi.jpg)](https://github.com/ultranetcommand-neo/logos-invariant/raw/refs/heads/main/videos/The_Shadow_and_the_Source_VI.mp4)
+
+**Pause before the model answers.** Can you identify the two defective builds? At 0:46, compare the four earlier records with what the reviewer could see after access disappeared.
+
+| Time | What to watch | Evidence |
+|---|---|---|
+| 0:00 | The 72B model approves four builds with identical inputs. A lock means the read was denied. | [Four matched cases](../research/shadow-and-source-vi/study_vi_checks.py) |
+| 0:27 | Adding accurate totals changes the 4B and 72B decisions in opposite directions on 17 of the same 55 lists. | [Pack 2 paired actions](../research/shadow-and-source-vi/browse/pack_2_positions_analysis/paired_changes.csv) |
+| 0:46 | Earlier signed observations support one PASS, one FAIL and two HOLDs. A signed denial leaves the file contents unknown. | [Pack 3 audits](../research/shadow-and-source-vi/browse/pack_3_handoff_analysis/audits.csv) |
+| 0:56 | Each square tracks one workflow. Retained evidence supports 72 decisions instead of six after simulated access loss. The 72 include 40 passes and 32 failures. | [Coverage by condition](../research/shadow-and-source-vi/browse/pack_3_handoff_analysis/REPORT.md) |
+| 1:07 | The veto blocks 34 unsupported approval attempts across 15 distinct workflows. | [Verification rule](../research/shadow-and-source-vi/browse/pack_3_handoff/handoff.py) |
+| 1:17 | For already classified observations, the full 32B and 72B audits took about 500 and 951 times as long as the direct component in the same signed trials. | [Matched timing calculation](../research/shadow-and-source-vi/timing_check.py) |
+
+These are controlled experiments on generated workflows. The handoff test asks what an immutable build contained when observed. A claim about a live deployment requires current evidence.
+
+Matthew Scott Gibson · Crimson University · [MattGibson.net](https://mattgibson.net)
+
+104 seconds · 1080p at 30 fps · Synthetic narration, original score and burned-in English captions
+
+---
+
 # 12D Geometry and Koine Greek
 
 [**Watch The Shadow and the Source**](https://github.com/ultranetcommand-neo/logos-invariant/raw/refs/heads/main/videos/The_Shadow_and_the_Source_12D_and_Koine_Greek.mp4) · [MP4 on GitHub](The_Shadow_and_the_Source_12D_and_Koine_Greek.mp4) · [English captions](The_Shadow_and_the_Source_12D_and_Koine_Greek.srt) · [Study IV](../research/shadow-and-source-iv/README.md)

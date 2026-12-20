@@ -1,0 +1,125 @@
+1
+00:00:00,200 --> 00:00:03,000
+Two of these four software builds are
+defective.
+
+2
+00:00:03,100 --> 00:00:05,650
+Can you tell which two?
+
+3
+00:00:06,200 --> 00:00:10,080
+I showed these results to a
+72-billion-parameter model.
+
+4
+00:00:10,180 --> 00:00:12,140
+It approved all four.
+
+5
+00:00:13,100 --> 00:00:16,900
+The fifth file was inaccessible in every
+build.
+
+6
+00:00:17,000 --> 00:00:20,550
+Two were correct. Two were defective.
+
+7
+00:00:20,900 --> 00:00:23,650
+Four histories cast the same shadow.
+
+8
+00:00:23,800 --> 00:00:26,960
+Reasoning alone couldn't recover what was
+missing.
+
+9
+00:00:27,130 --> 00:00:30,500
+In another test, I added an accurate
+summary.
+
+10
+00:00:30,700 --> 00:00:34,850
+Same checklist. Same missing observation.
+
+11
+00:00:35,150 --> 00:00:39,850
+On 55 lists, the larger model's
+unsupported approvals fell from 42 to 5.
+
+12
+00:00:40,000 --> 00:00:43,000
+The smaller model went from zero to 26.
+
+13
+00:00:43,180 --> 00:00:45,940
+On 17 lists, they flipped in opposite
+directions.
+
+14
+00:00:46,130 --> 00:00:50,350
+Now watch what happens when I save signed
+observations before access disappears.
+
+15
+00:00:50,480 --> 00:00:53,340
+One pass. One failure. Two holds.
+
+16
+00:00:53,460 --> 00:00:56,400
+You can't recover what was never observed.
+
+17
+00:00:56,600 --> 00:01:00,800
+With live access alone, I could settle six
+cases out of a hundred.
+
+18
+00:01:01,000 --> 00:01:03,740
+With the records, I could settle 72.
+
+19
+00:01:03,880 --> 00:01:06,900
+That includes 32 verified failures.
+
+20
+00:01:07,060 --> 00:01:09,970
+I let the model propose a verdict.
+
+21
+00:01:10,040 --> 00:01:13,560
+A separate rule blocked all 34 unsupported
+approvals.
+
+22
+00:01:13,680 --> 00:01:16,560
+It never turned a hold into a pass.
+
+23
+00:01:16,770 --> 00:01:20,530
+With the checks already classified, the
+rule needed zero model tokens.
+
+24
+00:01:20,680 --> 00:01:25,980
+The full audits took about 500 and 951
+times as long.
+
+25
+00:01:26,400 --> 00:01:28,990
+Intelligence can investigate.
+
+26
+00:01:29,140 --> 00:01:31,940
+Evidence determines what can be known.
+
+27
+00:01:32,000 --> 00:01:35,130
+Authority determines what can be approved.
+
+28
+00:01:35,380 --> 00:01:39,400
+I believe the future of AI depends on
+understanding the difference.
+

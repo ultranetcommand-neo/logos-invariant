@@ -6,6 +6,10 @@ Matthew Scott Gibson · Crimson University · Crimson Symphony Media LLC · 20 D
 
 [Read the 19-page preprint](The_Shadow_and_the_Source_VI.pdf) · [Manuscript source](paper/manuscript.md) · [Zenodo metadata](ZENODO_METADATA.json) · [Related studies](RELATED_EVIDENCE.md)
 
+[**Watch the Study VI film**](https://github.com/ultranetcommand-neo/logos-invariant/raw/refs/heads/main/videos/The_Shadow_and_the_Source_VI.mp4) · 1:44 · [English captions](../../videos/The_Shadow_and_the_Source_VI.srt) · [Scene guide](../../videos/README.md#study-vi)
+
+The four builds from Figure 1 return at 0:46. Earlier observations establish one pass and one failure. The other two records confirm that access was denied, so both decisions stay on hold.
+
 **When should a build reviewer keep an observation?** This follow-up to [Study V, §12](../shadow-and-source-v/The_Shadow_and_the_Source_V.pdf#page=13) tests the cost of collecting evidence, how a model acts on it, and which decisions remain justified after handoff.
 
 [Complete Experiment 06 ZIP](experiment_06.zip) · [Results](browse/REPORT.md) · [Evidence review](browse/REVIEW.md) · [What this establishes for AI verification](IMPLICATIONS.md) · [Executed notebook](browse/Crimson%20OS%20-%20Reconstruction%20Debt%20-%20Three%20Scaling%20Experiments.ipynb)
