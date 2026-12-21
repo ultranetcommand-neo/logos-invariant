@@ -3,6 +3,8 @@
 
 **Matthew Scott Gibson** · Crimson University · Crimson Symphony Media LLC · [ORCID](https://orcid.org/0009-0001-4167-201X) · Research preprint v1.0
 
+[Zenodo preprint](https://zenodo.org/records/25472014) · 21 December 2026 · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite [10.5281/zenodo.25472014](https://doi.org/10.5281/zenodo.25472014) for v1 or [10.5281/zenodo.25472013](https://doi.org/10.5281/zenodo.25472013) for all versions.
+
 [Read the paper](The_Shadow_and_the_Source_VIII.pdf) · [Accessible manuscript](manuscript/paper.md) · [8,000 audits](results/audit.csv) · [1,000 paired workflows](results/workflow_paths.csv) · [Frozen protocol](results/protocol.json) · [Replay](#reproduce-the-results)
 
 A deployment was serving two seconds ago. The record is genuine. Is the service **still** running?
@@ -83,6 +85,8 @@ The primary endpoint was recorded before scoring according to the internal freez
 
 ### Series and citation
 
-[Study V](https://doi.org/10.5281/zenodo.25440242) introduced task-specific evidence requirements. [Study VI](https://doi.org/10.5281/zenodo.25454733) studied historical evidence after source loss. Study VII asked what happens when the underlying state changes. Study VIII separates the wording of that historical evidence from its authenticity. See [CITATION.cff](CITATION.cff) for attribution and [ZENODO_METADATA.json](ZENODO_METADATA.json) for a deposit draft.
+[Study V](https://doi.org/10.5281/zenodo.25440242) introduced task-specific evidence requirements. [Study VI](https://doi.org/10.5281/zenodo.25454733) studied historical evidence after source loss. Study VII asked what happens when the underlying state changes. Study VIII separates the wording of that historical evidence from its authenticity. See [CITATION.cff](CITATION.cff) for attribution and [ZENODO_METADATA.json](ZENODO_METADATA.json) for the publication details.
 
-**Provenance.** The final archive was received as `Authority_VIII (1).zip`. The parent was `WhenTruthExpires_20261221T025747708748Z_raw.zip`. Both are preserved byte for byte under shorter filenames. Original archive times are UTC. The manuscript date uses the author's US Eastern local date. Model weights are excluded.
+**Provenance.** The final archive was received as `Authority_VIII (1).zip`. The parent was `WhenTruthExpires_20261221T025747708748Z_raw.zip`. Both are preserved byte for byte under shorter filenames. Original archive times are UTC. The manuscript is dated 20 December 2026. Zenodo published v1 on 21 December 2026. Model weights are excluded.
+
+The [original GitHub snapshot](https://github.com/ultranetcommand-neo/logos-invariant/tree/43e855a7831afa27b593c96952092dac86132eb6/research/shadow-and-source-viii) preserves the study folder as packaged for Zenodo. The standalone Zenodo PDF includes additional file metadata. Its text and rendered pages match the PDF in the archive. The publication links and citation metadata here were added after deposit. The paper, raw data and replay code are unchanged.

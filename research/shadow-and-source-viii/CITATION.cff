@@ -8,6 +8,8 @@ authors:
     affiliation: "Crimson University · Crimson Symphony Media LLC"
     orcid: "https://orcid.org/0009-0001-4167-201X"
 version: "1.0"
+date-released: 2026-12-21
+url: "https://zenodo.org/records/25472014"
 keywords:
   - AI verification
   - tool use
@@ -17,7 +19,7 @@ keywords:
   - provenance
   - reconstruction debt
 preferred-citation:
-  type: unpublished
+  type: generic
   title: "The Shadow and the Source VIII — The Authority Effect in AI Deployment Audits"
   authors:
     - family-names: Gibson
@@ -25,5 +27,9 @@ preferred-citation:
       affiliation: "Crimson University · Crimson Symphony Media LLC"
       orcid: "https://orcid.org/0009-0001-4167-201X"
   year: 2026
+  doi: "10.5281/zenodo.25472014"
+  url: "https://zenodo.org/records/25472014"
+  publisher:
+    name: Zenodo
   version: "1.0"
   notes: "Research preprint with archived experiments and verification code."

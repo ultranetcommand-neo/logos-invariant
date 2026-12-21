@@ -27,6 +27,8 @@ Across 3,840 synthetic trials and 5,677 model calls, early observation saved tur
 
 **[The Shadow and the Source VIII · The Authority Effect in AI Deployment Audits](research/shadow-and-source-viii/README.md)** · [14-page preprint](research/shadow-and-source-viii/The_Shadow_and_the_Source_VIII.pdf) · [1,000 matched workflows](research/shadow-and-source-viii/results/workflow_paths.csv) · [All 8,000 audits](research/shadow-and-source-viii/results/audit.csv) · [Original evidence](research/shadow-and-source-viii/data/)
 
+[Zenodo preprint](https://zenodo.org/records/25472014) · 21 December 2026 · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite [10.5281/zenodo.25472014](https://doi.org/10.5281/zenodo.25472014) for v1 or [10.5281/zenodo.25472013](https://doi.org/10.5281/zenodo.25472013) for all versions.
+
 A deployment was serving two seconds ago. Is it still running? Across 500 synthetic cases with a prior success, Qwen1.5-110B-Chat-AWQ skipped a live check 456 times with a plain record and 500 times when the same record was described as signed and verified. All 44 switches were from checking to approving immediately.
 
 In a secondary comparison, a sentence limiting the record to the past prompted 942 checks in 1,000 workflows, compared with 185 for a control sentence of equal token length. When the source denied access under the past-only wording, the model rejected 175 times and withheld judgment only 13 times. [Inspect the paired results](research/shadow-and-source-viii/results/sensitivity.csv) or [replay the evidence](research/shadow-and-source-viii/README.md#reproduce-the-results).

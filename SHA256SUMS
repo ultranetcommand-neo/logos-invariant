@@ -5,7 +5,7 @@ b4584f182b11dd1149f3fb331ce55b3ca69811003fe456aa1a1119cd0bfb9f0e  ./.github/work
 29ee2997bc66ed3d27825513f7ffcab55f3991a670ddf584bdc18980d056b446  ./CITATION.cff
 cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30  ./LICENSE
 5f1c37625142f4f014fe7d678abc7f167fdab8b631e6149672470f62f816d3d6  ./NOTICE
-85e4838d9fc3f30f62a3504caa56dc5e6a5813b567480105a1a15595a391024d  ./README.md
+3f082245c695f42ec670ff8c3f94cd27e28cdaeaf840ad7ea9eca60ed05da5d8  ./README.md
 7c45afdc05c4b3938e5d6774af509a3dc9dc266ffe9b2a781c0752630a5c3b1c  ./controls/check.py
 90790042e587fc2d65d05c5ea736ebc34b0499bf6947d0f57c1ef25a9fd04911  ./controls/compare.py
 eda492ed64078582dda273fcaceb6b56181b823678dcc01c0aff0869c2fb4c1b  ./controls/markers.py
@@ -323,12 +323,12 @@ cc33a1b582528aa16b5507c758a48f85856d828937f7f35df30080cff7a804d3  ./research/sha
 c3e4a7e442b57c31618d5d03c431386dc0a2b42510b9f84dcf9b7cf79fe015d1  ./research/shadow-and-source-vi/verify.py
 e8b871aa73e1f10ed664f8a6595861be3fd3ee4fdb73d29f400534adb36f4df6  ./research/shadow-and-source-viii/.gitattributes
 983e1a22345e9462205132582035ccc86603a3e5cd68c2b0bc18ff4e44761101  ./research/shadow-and-source-viii/.gitignore
-3f24a5816308ff11d600392b0678c573a54badceee162de26a0dbed610c7a420  ./research/shadow-and-source-viii/CITATION.cff
+e59b1f4154d285b0c63ef5f40d1cb79ac95a74cbdbf0cd695d6ce946ad9caa8a  ./research/shadow-and-source-viii/CITATION.cff
 b35e47e8a061c1fd21a740be7ef145c1b0104636e4b401470280ef4c72de1d6a  ./research/shadow-and-source-viii/Experiment_VIII.py
-9f6a04595a805509b4651d21e7a22225542271b3f65ad9c519f496c475531cd1  ./research/shadow-and-source-viii/README.md
-ee7f0fefa932a994c23418377270a602bba0f0cd258033c62e0f65a6a4859920  ./research/shadow-and-source-viii/SHA256SUMS
+a3124fa701ce4aa908b6e64c6d2428f8737ed642aae9a9963e38c28d599aed85  ./research/shadow-and-source-viii/README.md
+1b09ebb0cbd2cb20c019274725fe4be3a5a1410fe7bc0ac0ccba3cb5164c3b6d  ./research/shadow-and-source-viii/SHA256SUMS
 ed4afe561d7c01aa2ad216e675133f242fccea957311472c30d7eb4af8fe70da  ./research/shadow-and-source-viii/The_Shadow_and_the_Source_VIII.pdf
-107b67adb10072e5e1f4f6ab45582554180e4c062381899c54143eb4119c7cbe  ./research/shadow-and-source-viii/ZENODO_METADATA.json
+6c04d7dd22355f512f66a24df75f7910f7172c6edf042c0f6b1f34149c52f7e6  ./research/shadow-and-source-viii/ZENODO_METADATA.json
 e5436e85e664a5c59db2252a39d7085c96a93c227992ad38e6e9e2da7e7a9087  ./research/shadow-and-source-viii/analysis.py
 a1e2b1311ea70ba588ee8d3bd5a353c7360b36650c6e024a942d27d0d0992145  ./research/shadow-and-source-viii/data/Authority_VIII.zip
 3589d5e7b68105fc699570b495c0840534918677ed40ad8f100456613f687d22  ./research/shadow-and-source-viii/data/Builder_Experiment_VIII.md

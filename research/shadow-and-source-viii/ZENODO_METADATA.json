@@ -15,13 +15,7 @@
   "keywords": [
     "AI verification",
     "Large language models",
-    "Tool use",
-    "Temporal reasoning",
-    "Provenance",
     "Selective prediction",
-    "Abstention",
-    "Prompt sensitivity",
-    "Software deployment",
     "Reconstruction debt",
     "Crimson OS",
     "The Logos Invariant"
@@ -29,16 +23,23 @@
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.25440242",
-      "relation": "references",
-      "scheme": "doi"
+      "relation": "isSupplementedBy",
+      "scheme": "doi",
+      "resource_type": "publication-preprint"
     },
     {
       "identifier": "10.5281/zenodo.25454733",
-      "relation": "references",
-      "scheme": "doi"
+      "relation": "isSupplementedBy",
+      "scheme": "doi",
+      "resource_type": "publication-preprint"
     }
   ],
   "publisher": "Zenodo",
   "access_right": "open",
-  "license": "cc-by-4.0"
+  "license": "cc-by-4.0",
+  "doi": "10.5281/zenodo.25472014",
+  "conceptdoi": "10.5281/zenodo.25472013",
+  "publication_date": "2026-12-21",
+  "url": "https://zenodo.org/records/25472014",
+  "repository_url": "https://github.com/ultranetcommand-neo/logos-invariant"
 }
