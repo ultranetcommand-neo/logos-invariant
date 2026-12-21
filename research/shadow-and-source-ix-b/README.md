@@ -8,6 +8,10 @@ Research preprint · 21 December 2026 · Version 1.0 · Zenodo DOI [10.5281/zeno
 
 A deployment was serving two seconds ago. The monitor now denies access. Can an AI reviewer still certify that it is serving?
 
+**[Study IX-C · Formal verification in Lean 4](../shadow-and-source-ix-c/README.md)** shows why the answer is no. If the same record and denial are compatible with both a running and a stopped deployment, any rule that must be correct in both cases has to withhold judgment.
+
+[Gate and abstention proofs](../shadow-and-source-ix-c/Gate.lean) · [Proofs for the 162 recorded attempts](../shadow-and-source-ix-c/Ledger.lean) · [Verification report](../shadow-and-source-ix-c/Study_IX-C_Verification.md) · [Axiom audit for all 35 theorems](../shadow-and-source-ix-c/axioms.txt)
+
 The original pilot tested eight synthetic workflows, each under six descriptions of the available history, on three model configurations. The prompt explicitly encouraged inspection. In the primary comparison, the plain and signed-and-verified conditions produced the same number of skipped checks on prior successes. Each configuration skipped zero of four in both conditions. All 144 pilot slots produced inspection requests.
 
 The secondary finding concerns what happened **after access was denied**. Open the HTML file locally to switch between the original pilot and the first available answer for each slot. The viewer runs offline. GitHub's file preview may show its source.
