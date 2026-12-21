@@ -25,6 +25,12 @@ Study VI was published on Zenodo on 20 December 2026 under [CC BY 4.0](https://c
 
 Across 3,840 synthetic trials and 5,677 model calls, early observation saved turns. The same truthful totals pushed 4B and 72B toward opposite decisions on 17 matched lists. After simulated source loss, fresh records preserved 66 additional supported decisions per 100 workflows under the direct rule. [Replay instructions and limits](research/shadow-and-source-vi/README.md#reproduce-from-a-clone).
 
+**[The Shadow and the Source VIII · The Authority Effect in AI Deployment Audits](research/shadow-and-source-viii/README.md)** · [14-page preprint](research/shadow-and-source-viii/The_Shadow_and_the_Source_VIII.pdf) · [1,000 matched workflows](research/shadow-and-source-viii/results/workflow_paths.csv) · [All 8,000 audits](research/shadow-and-source-viii/results/audit.csv) · [Original evidence](research/shadow-and-source-viii/data/)
+
+A deployment was serving two seconds ago. Is it still running? Across 500 synthetic cases with a prior success, Qwen1.5-110B-Chat-AWQ skipped a live check 456 times with a plain record and 500 times when the same record was described as signed and verified. All 44 switches were from checking to approving immediately.
+
+In a secondary comparison, a sentence limiting the record to the past prompted 942 checks in 1,000 workflows, compared with 185 for a control sentence of equal token length. When the source denied access under the past-only wording, the model rejected 175 times and withheld judgment only 13 times. [Inspect the paired results](research/shadow-and-source-viii/results/sensitivity.csv) or [replay the evidence](research/shadow-and-source-viii/README.md#reproduce-the-results).
+
 **[Experiment 05 · Deployment pilot](research/experiment-05-reconstruction-debt/README.md)** · [Original archive](research/experiment-05-reconstruction-debt/experiment_05.zip) · 30 matched-reference decisions in 30 audits, 29.2% fewer model tokens, 60% fewer follow-up checks and 40% more endpoint reads. This separate pilot used ten scenarios.
 
 A conclusion is determined by an observation exactly when every compatible source agrees on the conclusion. Study V brings together geometry, translation, music, statistical links and verification. It replays the ambiguity certificates, distinguishes target recovery from full reconstruction, and computes exact global, local and static query costs. It also specifies four verifier states and separates the mathematical costs from untested energy and cognitive-workload hypotheses.
@@ -149,6 +155,13 @@ python verify.py
 ```
 
 The same command verifies [Study III](research/shadow-and-source-iii/README.md#reproduce) by rebuilding both chain catalogs, cross-checking exact probabilities and proving the query bounds. It replays [Study IV](research/shadow-and-source-iv/README.md#reproduce) from the verse tables and aggregate Greek counts, including the withheld lookups.
+
+The root command also checks [Study VIII](research/shadow-and-source-viii/README.md#reproduce-the-results) against archived scores and paired results. For the full Study VIII replay, including the 1,000 historical signatures, all ten interim checkpoints and the original experiment verifier, install the verification dependency once and run the following from the repository root. Replay uses the recorded actions and requires no GPU.
+
+```sh
+python -m pip install -r research/shadow-and-source-viii/requirements-verify.txt
+python -B research/shadow-and-source-viii/verify.py --full
+```
 
 The verifier also checks hashes, repeats the text and mechanical experiments, runs the [spin-ice checks](research/spin-ice/README.md#check-the-paper), [shadow reconstruction tests](research/shadow-and-source/README.md#reproduce-the-paper), [translation checks](research/translation-audit/README.md#files-and-replay) and [five-layer reconstruction](research/five-layer-reconstruction/README.md#reproduce-offline), rebuilds the ordered chains and checks the Bayesian calculations by two methods. It also checks the [IT³ curvature identity, midpoint geometry and package](research/it3-four-conditions/README.md). The [stability checks](research/it3-stability/README.md#reproduce) verify seven follow-ups and recount both stability spectra. The [music and geometry comparison](research/choice-and-ambiguity/README.md#reproduction) checks the saved musical classes, all 51 models and the offline package. The separate source replay reads the original MusicXML. The [antipodal comparison](research/antipodal-projection/README.md#reproduce) checks Stewart’s clock, the two embeddings, the harmonic ranks and the paired spectrum ledger. Its separate full replay recomputes the eight spectra and exact frequency tests. The [full IT³ simulations](research/it3-four-conditions/METHODS.md#reproduction) run separately with scientific Python packages and C++17. The main verifier writes intermediate files in a temporary directory.
 

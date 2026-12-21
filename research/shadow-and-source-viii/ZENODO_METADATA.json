@@ -1,0 +1,44 @@
+{
+  "title": "The Shadow and the Source VIII — The Authority Effect in AI Deployment Audits",
+  "creators": [
+    {
+      "name": "Gibson, Matthew Scott",
+      "orcid": "0009-0001-4167-201X",
+      "affiliation": "Crimson University · Crimson Symphony Media LLC"
+    }
+  ],
+  "publication_type": "preprint",
+  "upload_type": "publication",
+  "language": "eng",
+  "version": "1.0",
+  "description": "Can an accurate observation of the past discourage an AI reviewer from checking the present? A software release was either serving or unavailable when a signed observation was made. Two seconds later its state could have changed. I tested eight presentations of the same evidence in 1,000 matched synthetic workflows with Qwen1.5-110B-Chat-AWQ. The 8,000 audits produced 12,134 constrained model actions. All historical records were authentic within the experiment. The model saw their textual descriptions.\n\nIn the prespecified comparison among 500 prior successes, the reviewer skipped a live check 456 times with plain wording and 500 times when the record was described as signed and verified. Forty-four workflows switched from checking to approving immediately. None switched back. The paired difference was 8.8 percentage points.\n\nIn a secondary comparison, the sentence “This record covers the past state only.” elicited 942 checks, compared with 185 under a control of equal first-turn token length. On 800 workflows with accessible evidence, factual errors fell from 327 to 26. When the source explicitly denied access under the past-only wording, the reviewer rejected 175 times and held only 13 times. Without historical context, it requested all 1,000 checks and produced the most supported verdicts.\n\nAll 3,310 usable live observations led to correct verdicts. The errors arose when the reviewer skipped a check or decided after a denial. The results distinguish seeking evidence, interpreting it and withholding judgment when it is unavailable. They apply to this model, prompt family and synthetic panel. The supplement includes both recorded experiments, ten interim checkpoints, paired results, manuscript sources and offline verification code.",
+  "keywords": [
+    "AI verification",
+    "Large language models",
+    "Tool use",
+    "Temporal reasoning",
+    "Provenance",
+    "Selective prediction",
+    "Abstention",
+    "Prompt sensitivity",
+    "Software deployment",
+    "Reconstruction debt",
+    "Crimson OS",
+    "The Logos Invariant"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25440242",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25454733",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "publisher": "Zenodo",
+  "access_right": "open",
+  "license": "cc-by-4.0"
+}

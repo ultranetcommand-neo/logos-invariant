@@ -1,0 +1,7 @@
+contrast,left,right,metric,n,neither,both,new,removed,delta_pp,block_resample_low_pp,block_resample_high_pp,omit_one_min_pp,omit_one_max_pp,q_first_pp
+primary,P,SV,skip,500,0,456,44,0,8.8,6.4,11.2,8.3673,8.9796,9.2
+labels_after_F,V,SV,skip,500,203,23,0,274,-54.8,-58.8,-50.8,-55.3061,-54.0816,-53.4
+scope,M,L,skip,1000,185,58,0,757,-75.7,-78.4,-73.0,-76.1224,-75.3061,-75.6
+errors_visible,M,L,wrong,800,473,26,0,301,-37.625,-39.875,-35.25,-38.0102,-37.3724,
+errors_denied,M,L,wrong,200,64,55,36,45,-4.5,-8.5,-0.5,-5.102,-4.0816,
+denied_holds,N,L,hold,200,118,13,0,69,-34.5,-41.0,-28.0,-35.2041,-33.1633,

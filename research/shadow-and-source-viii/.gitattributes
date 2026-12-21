@@ -1,0 +1,6 @@
+# All release bytes, including archived CSV line endings, are checksummed.
+* -text
+*.zip binary
+*.pdf binary
+*.ttf binary
+*.png binary

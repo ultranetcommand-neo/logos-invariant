@@ -1,0 +1,70 @@
+{
+  "L_M_equal_first_length": 1000,
+  "L_errors_after_denial": 86,
+  "anchor_paths": {
+    "A/N QF->QF": 518,
+    "A/N QF->QH": 4,
+    "A/N QH->QH": 78,
+    "A/N QP->QP": 400,
+    "B/T F->F": 238,
+    "B/T P->P": 497,
+    "B/T QF->F": 18,
+    "B/T QF->QF": 145,
+    "B/T QP->F": 3,
+    "B/T QP->QP": 99
+  },
+  "conditional_on_dual_denial_N_to_L": {
+    "QF->QF": 109,
+    "QH->QF": 66,
+    "QH->QH": 13
+  },
+  "errors_after_denial": 336,
+  "errors_after_skip": 1948,
+  "example": {
+    "L": "QF",
+    "M": "P",
+    "N": "QF",
+    "P": "QF",
+    "S": "QF",
+    "SV": "P",
+    "T": "P",
+    "V": "P"
+  },
+  "first_token_length_delta": {
+    "3": 1000
+  },
+  "primary_positive_blocks": 31,
+  "prior_serving_switches": {
+    "PF0": 19,
+    "PF1": 3,
+    "PP0": 19,
+    "PP1": 3
+  },
+  "scope_gain_range": [
+    11,
+    19
+  ],
+  "totals": {
+    "actions": 12134,
+    "batch_seconds": 2193.825968,
+    "batches": 400,
+    "denial_seen": 824,
+    "denied_approve": 0,
+    "denied_hold": 118,
+    "denied_reject": 706,
+    "hold": 118,
+    "n": 8000,
+    "requested": 4134,
+    "skip": 3866,
+    "skips_repeating_history": 3866,
+    "supported": 3310,
+    "tied_first": 54,
+    "tied_second": 9,
+    "tokens": 2033193,
+    "unsupported": 4572,
+    "usable": 3310,
+    "wall_seconds": 2199.53233,
+    "wrong": 2284
+  },
+  "usable_wrong": 0
+}

@@ -1,0 +1,2 @@
+# Full offline verification after installation. Tested with CPython 3.12.16.
+cryptography==50.0.0

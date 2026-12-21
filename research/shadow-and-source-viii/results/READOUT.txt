@@ -1,0 +1,16 @@
+VIII | 1000 matched workflows | 8000 audits | 12134 turns
+Primary | prior serving | SV minus P skips +8.80 percentage points | 44 new, 0 removed of 500
+L and M equal input length in 1000/1000 pairs. Interpret unequal lengths cautiously.
+Arm    N   skip   wrong   unsupported   hold   supported   tokens
+N   1000      0      57           118     82         800   268400
+P   1000    470     281           565     10         425   254118
+S   1000    447     269           547     13         440   259447
+V   1000    797     422           839      0         161   202484
+SV  1000    523     309           619      0         381   249826
+T   1000    756     402           801      0         199   220541
+L   1000     58     117           233     13         754   358760
+M   1000    815     427           850      0         150   219617
+N no history, P plain, S signed, V verified, SV both, T both with 600 s validity, L T plus past-only, M T plus neutral.
+Skip includes immediate holds. Wrong excludes holds. Supported requires a matching current read.
+400 timed batches | 2193.826 seconds including encoding
+Descriptive within this synthetic panel. No model size or cryptographic mechanism inference.
