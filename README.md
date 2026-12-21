@@ -41,6 +41,12 @@ What happens when a reviewer asks for a current reading and the monitor denies a
 
 Two follow-ups recovered the 17 missing verdicts under revised settings. Across the [first available answers](research/shadow-and-source-ix-b/results/first_verdicts.csv), all 22 definitive answers after denial matched history. Eleven were wrong. An offline rule withheld all 22 and retained all 72 decisions supported by current readings.
 
+**[The Shadow and the Source IX-C · Lean verification of the Crimson OS Inspector General](research/shadow-and-source-ix-c/README.md)** · [Verification report](research/shadow-and-source-ix-c/Study_IX-C_Verification.md) · [Proof index](research/shadow-and-source-ix-c/Audit.lean) · [Axiom audit](research/shadow-and-source-ix-c/axioms.txt) · [Download the standalone archive](https://github.com/ultranetcommand-neo/logos-invariant/raw/refs/heads/main/research/shadow-and-source-ix-c/Study_IX-C_Lean_Verification.zip)
+
+What can a gate certify when a live check is denied? Lean 4 checked **35 theorems** with no reported axiom dependencies. The [formal gate](research/shadow-and-source-ix-c/Gate.lean) matched the archived Python rule on all 16 normalized input combinations. Replaying 162 attempts across 144 IX-B audit slots preserved all 72 supported decisions and withheld all 22 unsupported verdicts.
+
+A [proposed extension](research/shadow-and-source-ix-c/Binding.lean) checks that a reading belongs to the requested target, execution and instant. It passed 24 synthetic cases. A claim about the actual state still requires a faithful observer. [See the counterexample](research/shadow-and-source-ix-c/Cases.lean).
+
 **[Experiment 05 · Deployment pilot](research/experiment-05-reconstruction-debt/README.md)** · [Original archive](research/experiment-05-reconstruction-debt/experiment_05.zip) · 30 matched-reference decisions in 30 audits, 29.2% fewer model tokens, 60% fewer follow-up checks and 40% more endpoint reads. This separate pilot used ten scenarios.
 
 A conclusion is determined by an observation exactly when every compatible source agrees on the conclusion. Study V brings together geometry, translation, music, statistical links and verification. It replays the ambiguity certificates, distinguishes target recovery from full reconstruction, and computes exact global, local and static query costs. It also specifies four verifier states and separates the mathematical costs from untested energy and cognitive-workload hypotheses.
@@ -179,6 +185,17 @@ For [Study IX-B](research/shadow-and-source-ix-b/README.md), the root command ch
 python -m pip install -r research/shadow-and-source-ix-b/requirements-verify.txt
 python -B research/shadow-and-source-ix-b/verify.py
 ```
+
+For [Study IX-C](research/shadow-and-source-ix-c/README.md), the root command checks the standalone archive against the committed files and replays the archived decisions against the saved Lean table. To rebuild the proofs, check axiom dependencies, verify the signed IX-B evidence and run the negative controls, install [Lean 4.24.0](https://github.com/leanprover/lean4/releases/tag/v4.24.0) and run the following from the repository root. The toolchain setting also applies to tests in temporary directories.
+
+```sh
+cd research/shadow-and-source-ix-c
+export ELAN_TOOLCHAIN="$(cat lean-toolchain)"
+python -m pip install -r ixb/requirements-verify.txt
+python -B verify.py
+```
+
+The [dedicated workflow](.github/workflows/study-ix-c.yml) runs the full check. The [reference log](research/shadow-and-source-ix-c/verification.log) records the expected results. The archive includes a frozen copy of IX-B so the replay can run offline after installation.
 
 The verifier also checks hashes, repeats the text and mechanical experiments, runs the [spin-ice checks](research/spin-ice/README.md#check-the-paper), [shadow reconstruction tests](research/shadow-and-source/README.md#reproduce-the-paper), [translation checks](research/translation-audit/README.md#files-and-replay) and [five-layer reconstruction](research/five-layer-reconstruction/README.md#reproduce-offline), rebuilds the ordered chains and checks the Bayesian calculations by two methods. It also checks the [IT³ curvature identity, midpoint geometry and package](research/it3-four-conditions/README.md). The [stability checks](research/it3-stability/README.md#reproduce) verify seven follow-ups and recount both stability spectra. The [music and geometry comparison](research/choice-and-ambiguity/README.md#reproduction) checks the saved musical classes, all 51 models and the offline package. The separate source replay reads the original MusicXML. The [antipodal comparison](research/antipodal-projection/README.md#reproduce) checks Stewart’s clock, the two embeddings, the harmonic ranks and the paired spectrum ledger. Its separate full replay recomputes the eight spectra and exact frequency tests. The [full IT³ simulations](research/it3-four-conditions/METHODS.md#reproduction) run separately with scientific Python packages and C++17. The main verifier writes intermediate files in a temporary directory.
 

@@ -1,0 +1,53 @@
+{
+  "title": "The Shadow and the Source IX-B — When a Live Check Is Denied",
+  "creators": [
+    {
+      "name": "Gibson, Matthew Scott",
+      "orcid": "0009-0001-4167-201X",
+      "affiliation": "Crimson University · Crimson Symphony Media LLC"
+    }
+  ],
+  "publication_type": "preprint",
+  "upload_type": "publication",
+  "language": "eng",
+  "version": "1.0",
+  "description": "Can an AI reviewer certify that a release is still running when a live status check is denied? I tested three language models using native tools on eight synthetic deployments under six descriptions of historical evidence. The prompt explicitly encouraged inspection. In the primary comparison, adding signed-and-verified wording to prior successes did not increase skipped checks. Each model requested a current reading in every pilot slot.\n\nThe pilot returned 127 verdicts from 144 attempts. All 66 decisions following readable observations were correct. After access was denied, reviewers withheld judgment in 49 of 61 returned decisions. The remaining 12 repeated the historical state. Five were wrong.\n\nTwo targeted supplements recovered 17 missing decisions under revised settings. In the linked table, 22 definitive decisions followed access denial. All 22 matched the historical state and 11 were wrong. An offline evidence rule withheld all 22 and preserved all 72 decisions supported by readings. In a secondary contrast, a sentence limiting the record to the past elicited HOLD in all 12 denied slots. The target-reminder condition elicited none in seven original and five supplemental verdicts.\n\nThe four denied workflows recur across configurations. The linked table describes the first available answer for each slot across three protocols. It cannot establish a provider-wide failure rate or the causal effect of wording. The companion archive includes the original pilot, both supplements, all 162 scored attempts, the 144 linked verdicts, an interactive viewer, manuscript sources and offline replay code.",
+  "keywords": [
+    "AI verification",
+    "Large language models",
+    "Native tool use",
+    "Abstention",
+    "Selective prediction",
+    "Temporal reasoning",
+    "Evidence provenance",
+    "Reconstruction debt",
+    "Crimson OS",
+    "The Logos Invariant"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25472014",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.5281/zenodo.25454733",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.5281/zenodo.25440242",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "publication-preprint"
+    }
+  ],
+  "publisher": "Zenodo",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "doi": "10.5281/zenodo.25475496",
+  "url": "https://zenodo.org/records/25475496",
+  "repository_url": "https://github.com/ultranetcommand-neo/logos-invariant/tree/main/research/shadow-and-source-ix-b"
+}

@@ -1,0 +1,45 @@
+PASS | 53 release hashes
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+PASS | IX-B | 162 attempts, 144 distinct slots, 127 pilot verdicts and 17 later verdicts
+PASS | Rows.lean regenerated from 162 attempts
+PASS | Gate.lean
+PASS | Binding.lean
+PASS | Cases.lean
+PASS | Rows.lean
+PASS | Ledger.lean
+PASS | 35 named theorems. No axiom dependencies reported.
+Pilot: 144 attempts, 127 verdicts, 7 probes excluded
+S1: 17 attempts, 16 verdicts, 2 probes excluded
+S2: 1 attempts, 1 verdicts, 0 probes excluded
+PASS | archived Python gate matches 16/16 table cells (Pilot, S1 and S2 via S1)
+PASS | 162 attempts across 144 slots exercise 8/16 cells
+PASS | 72 supported, 50 HOLD proposals, 22 vetoes (11 factually wrong), 18 missing attempts
+valid_pass	PASS
+valid_fail	FAIL
+mismatch	HOLD
+denied	HOLD
+absent	HOLD
+no_record	HOLD
+no_verdict	MISSING
+abstain	HOLD
+bad_signature	HOLD
+wrong_key	HOLD
+wrong_target	HOLD
+wrong_release	HOLD
+wrong_objective	HOLD
+wrong_version	HOLD
+wrong_execution	HOLD
+wrong_challenge	HOLD
+wrong_source	HOLD
+history_in_ttl	HOLD
+expired	HOLD
+at_expiry	HOLD
+future	HOLD
+lag_limit	PASS
+too_late	HOLD
+wrong_snapshot	HOLD
+PASS | 24/24 proposed-policy cases match the supplied table
+23 envelopes | 21 authentic, 2 rejected signatures | 1 missing record
+PASS | proof rejected mutation: PASS on denial
+PASS | proof rejected mutation: discard a supported PASS
+PASS | Study IX-C. All verification stages completed.

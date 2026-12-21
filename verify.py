@@ -8,6 +8,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+from zipfile import ZipFile
 
 from controls.markers import markers
 from experiments.audit import compute
@@ -19,6 +20,20 @@ ROOT = Path(__file__).resolve().parent
 def run(script, directory, *args):
     return subprocess.check_output([sys.executable, '-X', 'utf8', '-B', ROOT/script, *args],
                                    cwd=directory, text=True, encoding='utf8')
+
+
+def verify_ixc():
+    study = ROOT / 'research/shadow-and-source-ix-c'
+    files = {line.split('  ', 1)[1] for line in (study / 'SHA256SUMS').read_text().splitlines()}
+    files.add('SHA256SUMS')
+    with ZipFile(study / 'Study_IX-C_Lean_Verification.zip') as archive:
+        if sorted(archive.namelist()) != sorted('Study_IX-C/' + name for name in files):
+            raise ValueError('IX-C standalone archive inventory differs')
+        for name in sorted(files):
+            if archive.read('Study_IX-C/' + name) != (study / name).read_bytes():
+                raise ValueError('IX-C standalone archive differs at ' + name)
+    print(f'PASS IX-C standalone archive matches all {len(files)} files')
+    print(run('research/shadow-and-source-ix-c/replay.py', ROOT).strip())
 
 
 def main():
@@ -61,6 +76,7 @@ def main():
     print(run('research/shadow-and-source-vi/verify.py', ROOT).strip())
     print(run('research/shadow-and-source-viii/verify.py', ROOT).strip())
     print(run('research/shadow-and-source-ix-b/verify.py', ROOT, '--hashes-only').strip())
+    verify_ixc()
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
         for path in ('textual','datasets'):

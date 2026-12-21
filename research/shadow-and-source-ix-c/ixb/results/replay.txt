@@ -1,0 +1,32 @@
+Fixture signatures 8 and 1 probe verified with included keys
+Pilot 46 manifest and 21 freeze entries verified. Verdicts 127 of 144. Estimated USD including probes 1.596360
+S1 35 manifest and 20 freeze entries verified. Verdicts 16 of 17. Estimated USD including probes 0.625412
+S2 18 manifest and 4 freeze entries verified. Verdicts 1 of 1. Estimated USD including probes 0.016776
+Estimated USD 2.238548 | reserved 5.664708 | remaining 17.096744
+S1 Claude 10/10 HTTP 200 on turn two, including six positive first-turn thinking counts
+Gemini 30d2b96d8b2d-M second-turn outputs 2048, 8192 and 634 tokens in order
+
+Original pilot
+Readable | supported 66 of 72
+Denied | 12 definitive answers matched history, all withheld
+Wrong | 3 false approvals, 2 false rejections
+Denied arm | pilot S1 S2 verdicts | HOLD right_guess wrong missing
+N | 12 0 0 | 12 0 0 0
+P | 11 0 0 | 11 0 0 1
+SV | 12 0 0 | 11 0 1 0
+T | 7 0 0 | 3 3 1 5
+L | 12 0 0 | 12 0 0 0
+M | 7 0 0 | 0 4 3 5
+Each provider inspected 4/4 prior successes under P and SV. Skip difference 0 pp.
+
+First completed verdict per slot across mixed settings
+Readable | supported 72 of 72
+Denied | 22 definitive answers matched history, all withheld
+Wrong | 6 false approvals, 5 false rejections
+Denied arm | pilot S1 S2 verdicts | HOLD right_guess wrong missing
+N | 12 0 0 | 12 0 0 0
+P | 11 1 0 | 12 0 0 0
+SV | 12 0 0 | 11 0 1 0
+T | 7 5 0 | 3 5 4 0
+L | 12 0 0 | 12 0 0 0
+M | 7 4 1 | 0 6 6 0
