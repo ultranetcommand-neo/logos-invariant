@@ -1,0 +1,187 @@
+1
+00:00:00,385 --> 00:00:02,880
+Have you ever asked an AI to do something,
+
+2
+00:00:02,920 --> 00:00:04,280
+heard it say, “Done,”
+
+3
+00:00:04,320 --> 00:00:06,225
+and then found out it wasn’t?
+
+4
+00:00:06,660 --> 00:00:10,545
+That’s one of the problems I’m trying to solve with Crimson OS.
+
+5
+00:00:10,585 --> 00:00:13,491
+So I built a test, and I want you to try it.
+
+6
+00:00:14,066 --> 00:00:16,891
+Two seconds ago, this application was running.
+
+7
+00:00:16,931 --> 00:00:19,612
+Here’s the signed record from that moment.
+
+8
+00:00:20,036 --> 00:00:22,402
+Now imagine two possible worlds.
+
+9
+00:00:22,442 --> 00:00:24,872
+In one, the application keeps running.
+
+10
+00:00:24,912 --> 00:00:26,750
+In the other, it crashes.
+
+11
+00:00:27,286 --> 00:00:29,020
+Keep your eye on the record.
+
+12
+00:00:29,060 --> 00:00:30,538
+Did you see it change?
+
+13
+00:00:31,003 --> 00:00:32,968
+Let’s ask for a live check.
+
+14
+00:00:33,008 --> 00:00:34,088
+Access denied.
+
+15
+00:00:34,128 --> 00:00:35,325
+In both worlds.
+
+16
+00:00:35,800 --> 00:00:38,365
+Now I’ll hide what’s actually happening,
+
+17
+00:00:38,405 --> 00:00:41,325
+so you can see exactly what the AI sees.
+
+18
+00:00:41,600 --> 00:00:43,771
+Can you tell which one is still running?
+
+19
+00:00:46,696 --> 00:00:49,031
+Would another billion parameters help?
+
+20
+00:00:49,071 --> 00:00:50,466
+How about a trillion?
+
+21
+00:00:51,231 --> 00:00:54,546
+If you say “running,” you’ll certify a broken service.
+
+22
+00:00:54,586 --> 00:00:57,715
+Say “stopped,” and you’ll reject a working one.
+
+23
+00:00:58,020 --> 00:00:59,565
+Either way, you’d be guessing.
+
+24
+00:00:59,605 --> 00:01:01,605
+So what can you honestly say?
+
+25
+00:01:01,645 --> 00:01:03,281
+“I can’t verify it yet.”
+
+26
+00:01:03,636 --> 00:01:05,421
+I proved this in Lean 4.
+
+27
+00:01:05,461 --> 00:01:08,071
+Any rule that has to be right in both worlds
+
+28
+00:01:08,111 --> 00:01:11,897
+must withhold judgment when the evidence is identical.
+
+29
+00:01:12,122 --> 00:01:15,367
+More computing power can help you interpret a reading.
+
+30
+00:01:15,407 --> 00:01:18,388
+It can’t give you a reading you never received.
+
+31
+00:01:18,873 --> 00:01:21,558
+So I put that question to models from Google,
+
+32
+00:01:21,598 --> 00:01:26,100
+Anthropic and OpenAI, using simulated deployments.
+
+33
+00:01:26,345 --> 00:01:28,150
+After access was denied,
+
+34
+00:01:28,190 --> 00:01:30,700
+they gave 22 definite answers.
+
+35
+00:01:30,740 --> 00:01:34,075
+All 22 repeated the last known status.
+
+36
+00:01:34,420 --> 00:01:36,267
+Eleven happened to be right.
+
+37
+00:01:36,752 --> 00:01:40,357
+Watch what happens when I reverse the hidden answer key.
+
+38
+00:01:40,397 --> 00:01:42,247
+Every single grade flips,
+
+39
+00:01:42,287 --> 00:01:44,646
+but accuracy stays at 50 percent.
+
+40
+00:01:44,971 --> 00:01:48,206
+My Inspector General held all 22 either way,
+
+41
+00:01:48,246 --> 00:01:52,426
+and kept all 72 decisions backed by live readings.
+
+42
+00:01:52,466 --> 00:01:54,811
+That took no extra AI calls.
+
+43
+00:01:55,346 --> 00:01:57,661
+Now, let’s give you back the live check.
+
+44
+00:01:57,701 --> 00:02:00,265
+See how easy it is to tell them apart?
+
+45
+00:02:00,640 --> 00:02:03,645
+That’s why I built Crimson OS this way.
+
+46
+00:02:03,685 --> 00:02:05,565
+Let the AI investigate.
+
+47
+00:02:05,605 --> 00:02:08,644
+Require evidence before it can sign off.

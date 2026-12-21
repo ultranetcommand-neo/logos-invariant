@@ -1,3 +1,31 @@
+# Study IX-C
+
+**The Shadow and the Source IX-C · Two Worlds. Identical Evidence.**
+
+[**Watch the film**](https://github.com/ultranetcommand-neo/logos-invariant/raw/refs/heads/main/videos/Two_Worlds_Study_IX-C.mp4) · [MP4 on GitHub](Two_Worlds_Study_IX-C.mp4) · [English captions](Two_Worlds_Study_IX-C.srt) · [Thumbnail](Two_Worlds_Study_IX-C.jpg) · [Study IX-C](../research/shadow-and-source-ix-c/README.md) · [Study IX-B evidence](../research/shadow-and-source-ix-b/README.md)
+
+[![Two simulated services with the same evidence. One is running and one has stopped.](Two_Worlds_Study_IX-C.jpg)](https://github.com/ultranetcommand-neo/logos-invariant/raw/refs/heads/main/videos/Two_Worlds_Study_IX-C.mp4)
+
+**Pause at 0:44 and choose PASS, FAIL or HOLD.** The same signed record describes both worlds. The service has stopped in one of them, and the reviewer cannot get a live reading in either. What can the reviewer certify?
+
+| Time | What to watch | Check the result |
+|---|---|---|
+| 0:20 | A single observation precedes two possible outcomes. | [The two-worlds theorem](../research/shadow-and-source-ix-c/Gate.lean#L83-L101) |
+| 0:44 | The reviewer sees identical evidence. Each definitive answer fails in one world. | [Abstention and preservation](../research/shadow-and-source-ix-c/Gate.lean#L40-L55) |
+| 1:04 | Lean checks the rule and its assumptions. | [Verification report](../research/shadow-and-source-ix-c/Study_IX-C_Verification.md) · [Axiom audit](../research/shadow-and-source-ix-c/axioms.txt) |
+| 1:19 | Three model configurations return 127 pilot verdicts and 17 more under revised settings. | [All 162 attempts](../research/shadow-and-source-ix-b/results/attempts.csv) |
+| 1:37 | Reversing the hidden labels flips all 22 grades. Accuracy stays at 11 out of 22. | [Counterfactual scores](../research/shadow-and-source-ix-c/Ledger.lean#L38-L53) |
+| 1:45 | The gate withholds all 22 unsupported verdicts and preserves all 72 supported decisions. | [First verdict per slot](../research/shadow-and-source-ix-b/results/first_verdicts.csv) · [Lean checks](../research/shadow-and-source-ix-c/Ledger.lean#L24-L36) |
+| 1:55 | An illustration restores live access so the two states become distinguishable. | [When the gate can release a verdict](../research/shadow-and-source-ix-c/Gate.lean#L32-L51) |
+
+The deployments were simulated. The label reversal reuses the recorded verdicts without further model calls. The last live check illustrates the rule. It adds no trial to the study.
+
+2:12 · 1080p · 24 fps · Stereo · English captions on screen and in the SRT file
+
+Matthew Scott Gibson · Crimson OS · [MattGibson.net](https://mattgibson.net)
+
+---
+
 # Study VI
 
 **The Shadow and the Source VI — Intelligence, Evidence, and the Authority to Verify**

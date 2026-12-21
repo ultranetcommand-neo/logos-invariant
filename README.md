@@ -43,6 +43,10 @@ Two follow-ups recovered the 17 missing verdicts under revised settings. Across 
 
 **[The Shadow and the Source IX-C · Lean verification of the Crimson OS Inspector General](research/shadow-and-source-ix-c/README.md)** · [Verification report](research/shadow-and-source-ix-c/Study_IX-C_Verification.md) · [Proof index](research/shadow-and-source-ix-c/Audit.lean) · [Axiom audit](research/shadow-and-source-ix-c/axioms.txt) · [Download the standalone archive](https://github.com/ultranetcommand-neo/logos-invariant/raw/refs/heads/main/research/shadow-and-source-ix-c/Study_IX-C_Lean_Verification.zip)
 
+[**Watch Two Worlds. Identical Evidence.**](https://github.com/ultranetcommand-neo/logos-invariant/raw/refs/heads/main/videos/Two_Worlds_Study_IX-C.mp4) · 2:12 · [English captions](videos/Two_Worlds_Study_IX-C.srt) · [Thumbnail](videos/Two_Worlds_Study_IX-C.jpg) · [Scene guide and proofs](videos/README.md#study-ix-c)
+
+**Pause at 0:44.** One simulated service has stopped. Both reviewers see the same signed record and the same denied check. Can either reviewer certify which service is still running?
+
 What can a gate certify when a live check is denied? Lean 4 checked **35 theorems** with no reported axiom dependencies. The [formal gate](research/shadow-and-source-ix-c/Gate.lean) matched the archived Python rule on all 16 normalized input combinations. Replaying 162 attempts across 144 IX-B audit slots preserved all 72 supported decisions and withheld all 22 unsupported verdicts.
 
 A [proposed extension](research/shadow-and-source-ix-c/Binding.lean) checks that a reading belongs to the requested target, execution and instant. It passed 24 synthetic cases. A claim about the actual state still requires a faithful observer. [See the counterexample](research/shadow-and-source-ix-c/Cases.lean).
