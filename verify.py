@@ -60,6 +60,7 @@ def main():
     print(run('research/shadow-and-source-v/verify.py', ROOT).strip())
     print(run('research/shadow-and-source-vi/verify.py', ROOT).strip())
     print(run('research/shadow-and-source-viii/verify.py', ROOT).strip())
+    print(run('research/shadow-and-source-ix-b/verify.py', ROOT, '--hashes-only').strip())
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
         for path in ('textual','datasets'):

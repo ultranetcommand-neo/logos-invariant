@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Please cite the preprint when using this evidence or replay code."
+title: "The Shadow and the Source IX-B — When a Live Check Is Denied"
+type: dataset
+url: "https://zenodo.org/records/25475496"
+doi: "10.5281/zenodo.25475496"
+version: "1.0"
+authors:
+  - family-names: Gibson
+    given-names: Matthew Scott
+    affiliation: "Crimson University · Crimson Symphony Media LLC"
+    orcid: "https://orcid.org/0009-0001-4167-201X"
+preferred-citation:
+  type: generic
+  title: "The Shadow and the Source IX-B — When a Live Check Is Denied"
+  authors:
+    - family-names: Gibson
+      given-names: Matthew Scott
+      orcid: "https://orcid.org/0009-0001-4167-201X"
+  year: 2026
+  doi: "10.5281/zenodo.25475496"
+  url: "https://zenodo.org/records/25475496"
+  publisher:
+    name: Zenodo
+  version: "1.0"
+  notes: "Research preprint and companion evidence."

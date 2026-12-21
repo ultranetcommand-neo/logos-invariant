@@ -1,0 +1,2 @@
+# CPython 3.11 or newer. Needed only for the full offline replay.
+cryptography==50.0.0
