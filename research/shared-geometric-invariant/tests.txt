@@ -1,0 +1,8 @@
+test_full_support_controls (test_run.TestProtocol.test_full_support_controls) ... ok
+test_full_three_qubit_lindblad (test_run.TestProtocol.test_full_three_qubit_lindblad) ... ok
+test_geometry_prediction (test_run.TestProtocol.test_geometry_prediction) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.062s
+
+OK
