@@ -1,0 +1,9 @@
+test_gram_identity_and_bound (test_run.GeometryTests.test_gram_identity_and_bound) ... ok
+test_matched_bond_disorder_and_jitter (test_run.GeometryTests.test_matched_bond_disorder_and_jitter) ... ok
+test_passive_attenuation_and_fixed_gains (test_run.GeometryTests.test_passive_attenuation_and_fixed_gains) ... ok
+test_rank12_distance_geometry (test_run.GeometryTests.test_rank12_distance_geometry) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.140s
+
+OK
