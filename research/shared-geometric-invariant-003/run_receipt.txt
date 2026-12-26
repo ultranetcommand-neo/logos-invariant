@@ -1,0 +1,197 @@
+{
+  "C0_f": 1e-09,
+  "Cb_f": 1e-09,
+  "Cc_f": 1e-09,
+  "L_h": 1e-06,
+  "ac_input_grid_max_hz": 3555000.0,
+  "ac_relative_error": 1.818020367085174e-15,
+  "ac_remote_grid_max_hz": 4855000.0,
+  "ac_remote_relative_spread": 5.555446641525743e-16,
+  "bright_hz": 4862263.826299996,
+  "controls": {
+    "L_common_minus1pct": {
+      "bright_hz": 4886759.013198441,
+      "bright_rel_error": 0.005037815259211248,
+      "dark_spread_fraction": 7.277890041429747e-15,
+      "high_dark_hz": 3576741.3580967053,
+      "joint_gate": true,
+      "low_dark_hz": 3576741.358096696,
+      "peak_remote_power_spread": 6.557254739192331e-16
+    },
+    "L_common_plus1pct": {
+      "bright_hz": 4838133.335781215,
+      "bright_rel_error": -0.0049628097900115764,
+      "dark_spread_fraction": 5.913285658661669e-15,
+      "high_dark_hz": 3541151.0064927223,
+      "joint_gate": true,
+      "low_dark_hz": 3541151.006492715,
+      "peak_remote_power_spread": 6.418476861114186e-16
+    },
+    "all_10pF_probe": {
+      "bright_hz": 4839730.870358611,
+      "bright_rel_error": -0.004634252016417436,
+      "dark_spread_fraction": 6.823021913840388e-15,
+      "high_dark_hz": 3549948.9107517484,
+      "joint_gate": true,
+      "low_dark_hz": 3549948.9107517395,
+      "peak_remote_power_spread": 7.320533068622126e-16
+    },
+    "all_C_minus5pct": {
+      "bright_hz": 4988577.427910533,
+      "bright_rel_error": 0.025978352085155497,
+      "dark_spread_fraction": 4.093813148304233e-15,
+      "high_dark_hz": 3651264.8068554704,
+      "joint_gate": false,
+      "low_dark_hz": 3651264.8068554653,
+      "peak_remote_power_spread": 5.134781488891349e-16
+    },
+    "all_C_plus5pct": {
+      "bright_hz": 4745083.622781182,
+      "bright_rel_error": -0.024099927051466546,
+      "dark_spread_fraction": 6.3681537862510285e-15,
+      "high_dark_hz": 3473045.590214289,
+      "joint_gate": false,
+      "low_dark_hz": 3473045.590214281,
+      "peak_remote_power_spread": 6.245004513516506e-16
+    },
+    "bus_10pF": {
+      "bright_hz": 4860760.611487635,
+      "bright_rel_error": -0.0003091594504250451,
+      "dark_spread_fraction": 4.548681275893592e-15,
+      "high_dark_hz": 3558812.7170858886,
+      "joint_gate": true,
+      "low_dark_hz": 3558812.7170858826,
+      "peak_remote_power_spread": 4.198030811863873e-16
+    },
+    "nominal": {
+      "bright_hz": 4862263.826299995,
+      "bright_rel_error": -2.438774968340908e-16,
+      "dark_spread_fraction": 5.913285658661669e-15,
+      "high_dark_hz": 3558812.717085891,
+      "joint_gate": true,
+      "low_dark_hz": 3558812.717085883,
+      "peak_remote_power_spread": 5.620504062164855e-16
+    },
+    "one_pair_10pF": {
+      "bright_hz": 4862263.826299994,
+      "bright_rel_error": -3.658162452511362e-16,
+      "dark_spread_fraction": 0.013549960154487893,
+      "high_dark_hz": 3558812.7170858886,
+      "joint_gate": true,
+      "low_dark_hz": 3541151.0064927144,
+      "peak_remote_power_spread": 0.0003135807289213373
+    },
+    "single_10pF_probe": {
+      "bright_hz": 4860536.513314171,
+      "bright_rel_error": -0.0003552487169622547,
+      "dark_spread_fraction": 0.0062841027539446885,
+      "high_dark_hz": 3558812.717085891,
+      "joint_gate": true,
+      "low_dark_hz": 3550621.696380846,
+      "peak_remote_power_spread": 0.0005053360706026196
+    }
+  },
+  "dark_hz": 3558812.7170858853,
+  "disconnected_remote_power": 0.0,
+  "envelope_norm_error": 4.884981308350689e-15,
+  "envelope_probability_max_error": 2.876171523169546e-15,
+  "first_peak_s": 3.8359704975928474e-07,
+  "full_modes_relative_error": 1.1662003280593849e-15,
+  "ideal_peak_remote_envelope_power": 0.023668639053254437,
+  "ideal_peak_total_remote_envelope_power": 0.28402366863905326,
+  "impulse_initial_input_v": 0.5333333333333333,
+  "impulse_initial_remote_v": 0.03333333333333332,
+  "impulse_max_voltage_error": 3.1433189384699745e-15,
+  "independent_qualification": false,
+  "loss": {
+    "0.0": {
+      "bright_damped_hz": 4862263.826299996,
+      "dark_damped_hz": 3558812.7170858853,
+      "energy_retained_at_tstar": 1.0000000000000004,
+      "max_voltage_error": 6.522560269672795e-15,
+      "maximum_energy_increase": 4.9960036108132044e-15,
+      "normalized_bus_charge_error": 3.219646771412954e-15,
+      "remote_envelope_power_at_tstar": 0.02366863905325444,
+      "remote_voltage_at_tstar": 0.10184904800013286
+    },
+    "1.8": {
+      "bright_damped_hz": 4860153.49313763,
+      "dark_damped_hz": 3555928.910369926,
+      "energy_retained_at_tstar": 0.48247007649636303,
+      "max_voltage_error": 1.7763568394002505e-15,
+      "maximum_energy_increase": -1.245500125229837e-06,
+      "normalized_bus_charge_error": 1.27675647831893e-15,
+      "remote_envelope_power_at_tstar": 0.011880292935790933,
+      "remote_voltage_at_tstar": 0.06875886102938858
+    },
+    "5.0": {
+      "bright_damped_hz": 4845956.579160024,
+      "dark_damped_hz": 3536500.191693911,
+      "energy_retained_at_tstar": 0.13323665532713477,
+      "max_voltage_error": 1.3322676295501878e-15,
+      "maximum_energy_increase": -3.579709853410509e-08,
+      "normalized_bus_charge_error": 9.992007221626409e-16,
+      "remote_envelope_power_at_tstar": 0.0035089597256489943,
+      "remote_voltage_at_tstar": 0.03246078065995175
+    }
+  },
+  "mesh_cap_scaled_error": 1.2924697071141056e-17,
+  "mesh_ground_cap_f": 1.0714285714285715e-09,
+  "mesh_modes_relative_error": 2.1658006092531433e-15,
+  "mesh_pair_cap_f": 7.142857142857143e-11,
+  "nominal_bright_cap_f": 1.0714285714285715e-09,
+  "nominal_dark_cap_f": 2e-09,
+  "numpy": "2.3.5",
+  "physical_measurements": false,
+  "protocol_sha256": "f8bca2ec72ff7e550d1779427e9ea2843f3ba747598d7721e440a56569a4c093",
+  "python": "3.12.16",
+  "schur_scaled_error": 0.0,
+  "scipy": "1.17.0",
+  "split_hz": 1303451.1092141105,
+  "tolerance": {
+    "catalog": {
+      "bright_gate_passes": 256,
+      "bright_rel_error": {
+        "max": 0.01068598698670624,
+        "median": 0.00263906480674125,
+        "p95": 0.007497599541755451
+      },
+      "dark_gate_passes": 185,
+      "dark_spread_fraction": {
+        "max": 0.13206897188497183,
+        "median": 0.08959307605942093,
+        "p95": 0.11627983706553835
+      },
+      "joint_gate_passes": 185,
+      "n": 256,
+      "peak_remote_power_spread": {
+        "max": 0.007315974234823264,
+        "median": 0.0053053800428838754,
+        "p95": 0.006695697364813133
+      },
+      "spread_gate_passes": 256
+    },
+    "precision": {
+      "bright_gate_passes": 256,
+      "bright_rel_error": {
+        "max": 0.0031109901496203657,
+        "median": 0.0006805043033309147,
+        "p95": 0.0020598622966343625
+      },
+      "dark_gate_passes": 256,
+      "dark_spread_fraction": {
+        "max": 0.044554707151991696,
+        "median": 0.029621983531526154,
+        "p95": 0.03783180761828596
+      },
+      "joint_gate_passes": 256,
+      "n": 256,
+      "peak_remote_power_spread": {
+        "max": 0.0029204437736325556,
+        "median": 0.0021311903127308775,
+        "p95": 0.0026061271165208023
+      },
+      "spread_gate_passes": 256
+    }
+  }
+}
