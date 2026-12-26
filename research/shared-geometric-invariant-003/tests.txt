@@ -1,0 +1,10 @@
+test_bus_elimination_and_rank (test_run.CircuitTests.test_bus_elimination_and_rank) ... ok
+test_ideal_generator_and_direct_mesh (test_run.CircuitTests.test_ideal_generator_and_direct_mesh) ... ok
+test_no_bus_no_transfer (test_run.CircuitTests.test_no_bus_no_transfer) ... ok
+test_physical_charge_impulse_not_local_voltage (test_run.CircuitTests.test_physical_charge_impulse_not_local_voltage) ... ok
+test_symmetric_vs_asymmetric_loading (test_run.CircuitTests.test_symmetric_vs_asymmetric_loading) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.008s
+
+OK
