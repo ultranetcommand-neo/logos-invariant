@@ -1,0 +1,11 @@
+test_disconnected_coupler_control (test_design.Design.test_disconnected_coupler_control) ... ok
+test_drc_and_erc_receipts (test_design.Design.test_drc_and_erc_receipts) ... ok
+test_expected_netlist (test_design.Design.test_expected_netlist) ... ok
+test_nominal_modes (test_design.Design.test_nominal_modes) ... ok
+test_position_file (test_design.Design.test_position_file) ... ok
+test_rotation_symmetry_of_loaded_response (test_design.Design.test_rotation_symmetry_of_loaded_response) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.103s
+
+OK

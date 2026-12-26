@@ -1,0 +1,57 @@
+{
+  "schema": "sgi004.premeasurement_prediction.v1",
+  "input": "nominal illustrative DCR; not measured",
+  "model": "lumped 14-node admittance; lossless modes separately; no EM, ESR or fixture de-embedding",
+  "modes_Hz": [
+    3558812.717085883,
+    3558812.717085883,
+    3558812.7170858844,
+    3558812.717085885,
+    3558812.717085885,
+    3558812.7170858853,
+    3558812.7170858853,
+    3558812.7170858853,
+    3558812.7170858853,
+    3558812.7170858863,
+    3558812.7170858863,
+    3558812.7170858877,
+    4862263.826299995
+  ],
+  "bright_Hz": 4862263.826299995,
+  "dark_min_Hz": 3558812.717085883,
+  "dark_max_Hz": 3558812.7170858877,
+  "first_nominal_envelope_max_s": 3.835970497592856e-07,
+  "control_Cb_F": 1e-08,
+  "control_modes_Hz": [
+    3558812.7170858844,
+    3558812.7170858844,
+    3558812.7170858844,
+    3558812.717085885,
+    3558812.7170858853,
+    3558812.7170858853,
+    3558812.7170858853,
+    3558812.7170858853,
+    3558812.7170858863,
+    3558812.7170858863,
+    3558812.7170858867,
+    3558812.7170858867,
+    4201719.727082329
+  ],
+  "source_peak_V": 1.0,
+  "source_total_series_ohm": 10050.0,
+  "probe_each_F": 1e-12,
+  "probe_each_ohm": 1000000.0,
+  "physical_measurement": false,
+  "catalog_corner_frequency_multipliers": [
+    0.971056866512432,
+    1.03114704148291
+  ],
+  "catalog_dark_interval_Hz": [
+    3455809.5255580116,
+    3669659.204414869
+  ],
+  "catalog_bright_interval_Hz": [
+    4721534.67532362,
+    5013708.959398613
+  ]
+}

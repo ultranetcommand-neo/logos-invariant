@@ -1,0 +1,22 @@
+Drill report for SGI004_RevA.kicad_pcb
+Created on 2026-12-25T19:26:15
+
+Copper Layer Stackup:
+    =============================================================
+    L1 :  F.Cu                      front
+    L2 :  B.Cu                      back
+
+
+Drill file 'SGI004_RevA-PTH.drl' contains
+    plated through holes:
+    =============================================================
+    T1  0.300mm  0.0118"  (41 holes))
+
+    Total plated holes count 41
+
+
+Drill file 'SGI004_RevA-NPTH.drl' contains
+    unplated through holes:
+    =============================================================
+
+    Total unplated holes count 0

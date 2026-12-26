@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "SGI004")(type "KiCad")(uri "${KIPRJMOD}/SGI004.pretty")(options "")(descr "SGI-004 custom inductor land pattern"))
+)
