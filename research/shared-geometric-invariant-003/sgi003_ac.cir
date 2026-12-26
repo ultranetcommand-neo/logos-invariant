@@ -1,0 +1,61 @@
+* SGI-003 passive common capacitive bus; AC sweep (not run in SPICE here)
+* Nominal ideal C,L; illustrative 1.8 ohm series resistor on each inductor.
+* Rleak anchors DC operating point only; 1 pS shunt absent from exact analytic model.
+Itest 0 n1 AC 1u
+Cbus bus 0 1n
+Rleak bus 0 1e12
+C0_1 n1 0 1n
+Cc_1 n1 bus 1n
+R_1 n1 lx1 1.8
+L_1 lx1 0 1u
+C0_2 n2 0 1n
+Cc_2 n2 bus 1n
+R_2 n2 lx2 1.8
+L_2 lx2 0 1u
+C0_3 n3 0 1n
+Cc_3 n3 bus 1n
+R_3 n3 lx3 1.8
+L_3 lx3 0 1u
+C0_4 n4 0 1n
+Cc_4 n4 bus 1n
+R_4 n4 lx4 1.8
+L_4 lx4 0 1u
+C0_5 n5 0 1n
+Cc_5 n5 bus 1n
+R_5 n5 lx5 1.8
+L_5 lx5 0 1u
+C0_6 n6 0 1n
+Cc_6 n6 bus 1n
+R_6 n6 lx6 1.8
+L_6 lx6 0 1u
+C0_7 n7 0 1n
+Cc_7 n7 bus 1n
+R_7 n7 lx7 1.8
+L_7 lx7 0 1u
+C0_8 n8 0 1n
+Cc_8 n8 bus 1n
+R_8 n8 lx8 1.8
+L_8 lx8 0 1u
+C0_9 n9 0 1n
+Cc_9 n9 bus 1n
+R_9 n9 lx9 1.8
+L_9 lx9 0 1u
+C0_10 n10 0 1n
+Cc_10 n10 bus 1n
+R_10 n10 lx10 1.8
+L_10 lx10 0 1u
+C0_11 n11 0 1n
+Cc_11 n11 bus 1n
+R_11 n11 lx11 1.8
+L_11 lx11 0 1u
+C0_12 n12 0 1n
+Cc_12 n12 bus 1n
+R_12 n12 lx12 1.8
+L_12 lx12 0 1u
+C0_13 n13 0 1n
+Cc_13 n13 bus 1n
+R_13 n13 lx13 1.8
+L_13 lx13 0 1u
+.ac lin 501 3Meg 5.5Meg
+.print ac vm(n1) vp(n1) vm(n2) vp(n2) vm(bus) vp(bus)
+.end
